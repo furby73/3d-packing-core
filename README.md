@@ -168,3 +168,41 @@ blender --background --factory-startup --python-exit-code 1 \
 
 See [benchmarks/README.md](benchmarks/README.md) for source attribution, normalization,
 independent validation, reproduction commands and the measured comparison.
+
+## FDM print-bed annealing
+
+For a filament printer, run the STL annealer with a usable plate size in
+millimetres. It keeps every part on the bed and reserves a horizontal gap between
+projected bounding boxes. Leave room at the bed edges for brim, skirts and supports.
+
+Install the Python dependencies in a virtual environment with
+`python -m pip install numpy scipy trimesh`. A recipe lists the files relative
+to its own directory and the number of copies of each:
+
+```json
+[
+  {"name": "body", "path": "body.stl"},
+  {"name": "wing", "path": "wing.stl", "copies": 2}
+]
+```
+
+```sh
+python tools/fdm_anneal.py recipe.json --plate 202 212 270 --gap 6 \
+    --seconds 600 --output layout.json
+```
+
+The search prefers fewer plates. Within a plate count it minimizes the sum of
+occupied cuboid volumes and an estimate of the support needed, normalized
+against the starting orientations. The estimate weighs downward-facing areas by
+height above the bed and penalizes small first-layer contact patches.
+`--threshold` sets the overhang angle above horizontal, `--layer` sets the
+first-layer height, and `--support-weight 0` gives a volume-only control.
+The search tests rotations and part orders for the full time budget after pose
+preparation. It is a heuristic. Concave interlocking and suspended parts fall
+outside this print-bed mode.
+
+The JSON contains the starting and best layouts, zero-based plate assignments
+and row-major 4×4 transforms. Apply any recipe `unit_mm` conversion first,
+then the transform, then translate each plate as a group onto the printer bed.
+Slice the saved project to measure support filament and check the actual
+extrusion paths against the printer preset.
