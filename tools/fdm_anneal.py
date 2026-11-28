@@ -28,27 +28,48 @@ class Pose:
     contact: float
 
 
-def orientations(mesh, plate, layer, threshold, yaw_step):
+def orientations(mesh, plate, layer, threshold, yaw_step, up_axes=None):
     vertices = np.asarray(mesh.vertices)
     hull = vertices[ConvexHull(vertices).vertices]
     tri = mesh.triangles
     area = mesh.area_faces
     normal = mesh.face_normals
     centers = tri.mean(axis=1)
-    # In addition to six cardinal directions, use normals of large planar faces.
-    # Group by direction to recognize a tessellated flat base. Opposite normals
-    # are distinct. Derive rotations from true triangle normals in each group.
-    _, inv = np.unique(np.round(normal, 2), axis=0, return_inverse=True)
-    weights = np.bincount(inv, weights=area)
-    directions = [
-        np.array(v, dtype=float)
-        for v in ((0, 0, -1), (0, 0, 1), (0, -1, 0), (0, 1, 0), (-1, 0, 0), (1, 0, 0))
-    ]
-    for idx in np.argsort(weights)[::-1][:18]:
-        fac = np.flatnonzero(inv == idx)
-        vec = normal[fac[area[fac].argmax()]]
-        if np.linalg.norm(vec) > 0.99 and all(vec @ d < 0.998 for d in directions):
-            directions.append(vec)
+    if up_axes is not None:
+        axes = np.asarray(up_axes, dtype=float)
+        if (
+            axes.ndim != 2
+            or axes.shape[0] == 0
+            or axes.shape[1] != 3
+            or not np.isfinite(axes).all()
+        ):
+            raise ValueError("up_axes must contain finite 3D vectors")
+        lengths = np.linalg.norm(axes, axis=1, keepdims=True)
+        if np.any(lengths == 0):
+            raise ValueError("up_axes contains a zero direction")
+        directions = -axes / lengths
+    else:
+        # In addition to six cardinal directions, use normals of large planar faces.
+        # Group by direction to recognize a tessellated flat base. Opposite normals
+        # are distinct. Derive rotations from true triangle normals in each group.
+        _, inv = np.unique(np.round(normal, 2), axis=0, return_inverse=True)
+        weights = np.bincount(inv, weights=area)
+        directions = [
+            np.array(v, dtype=float)
+            for v in (
+                (0, 0, -1),
+                (0, 0, 1),
+                (0, -1, 0),
+                (0, 1, 0),
+                (-1, 0, 0),
+                (1, 0, 0),
+            )
+        ]
+        for idx in np.argsort(weights)[::-1][:18]:
+            fac = np.flatnonzero(inv == idx)
+            vec = normal[fac[area[fac].argmax()]]
+            if np.linalg.norm(vec) > 0.99 and all(vec @ d < 0.998 for d in directions):
+                directions.append(vec)
     poses = []
     for down in directions:
         z = -down
@@ -286,7 +307,9 @@ def main():
             raise ValueError("Invalid unit or quantity")
         m = trimesh.load(path, force="mesh", process=False)
         m.apply_scale(unit)
-        lib = orientations(m, plate, a.layer, a.threshold, a.yaw_step)
+        lib = orientations(
+            m, plate, a.layer, a.threshold, a.yaw_step, item.get("up_axes")
+        )
         for i in range(copies):
             names.append(item["name"] + (f"-{i + 1}" if copies > 1 else ""))
             libs.append(lib)

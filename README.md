@@ -191,6 +191,10 @@ python tools/fdm_anneal.py recipe.json --plate 202 212 270 --gap 6 \
     --seconds 600 --output layout.json
 ```
 
+To keep a part on a known base, add `"up_axes": [[0, 0, 1]]` to that
+part in the recipe. Each vector is a direction in the source mesh that may point
+up on the printer. The search can still rotate the part about the vertical axis.
+
 The search prefers fewer plates. Within a plate count it minimizes the sum of
 occupied cuboid volumes and an estimate of the support needed, normalized
 against the starting orientations. The estimate weighs downward-facing areas by

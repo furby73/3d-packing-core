@@ -15,6 +15,37 @@ SCRIPT = Path(__file__).resolve().parents[1] / "tools/fdm_anneal.py"
 
 
 class PrintBedAnnealing(unittest.TestCase):
+    def test_fixed_up_axis(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            trimesh.creation.box(extents=(2, 8, 3)).export(root / "blade.stl")
+            recipe = [{"name": "blade", "path": "blade.stl", "up_axes": [[0, 2, 0]]}]
+            (root / "recipe.json").write_text(json.dumps(recipe))
+            args = [
+                sys.executable,
+                str(SCRIPT),
+                "recipe.json",
+                "--plate",
+                "4",
+                "4",
+                "8",
+                "--seconds",
+                ".02",
+                "--output",
+                "result.json",
+            ]
+            subprocess.run(args, cwd=root, check=True, capture_output=True)
+            result = json.loads((root / "result.json").read_text())
+            matrix = np.array(result["best"]["placements"][0]["matrix"])
+            np.testing.assert_allclose(matrix[2, :3], [0, 1, 0])
+            recipe[0]["up_axes"] = [[0, 0, 1]]
+            (root / "recipe.json").write_text(json.dumps(recipe))
+            failed = subprocess.run(
+                args, cwd=root, capture_output=True, text=True, check=False
+            )
+            self.assertNotEqual(failed.returncode, 0)
+            self.assertIn("No candidate orientation fits", failed.stderr)
+
     def test_plate_count_and_clearance(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
