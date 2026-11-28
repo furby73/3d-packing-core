@@ -210,3 +210,33 @@ and row-major 4×4 transforms. Apply any recipe `unit_mm` conversion first,
 then the transform, then translate each plate as a group onto the printer bed.
 Slice the saved project to measure support filament and check the actual
 extrusion paths against the printer preset.
+
+### Reducing supports in a 3D stack
+
+Given a feasible single-cuboid layout, the stack refiner moves parts in all
+three dimensions and tries new orientations. Its support estimate traces
+downward-facing surfaces to the next part or the bed. Shared support columns
+count once. Exact source meshes determine clearance. Lower estimated support
+guides the search. Use measured support and interface filament from the
+slicer to select a print.
+
+Install the additional dependencies with
+`python -m pip install 'numpy>=2' python-fcl rtree fast-simplification`.
+The starting JSON contains a `placements` list of names and row-major 4×4
+matrices in cuboid-local millimetres. A one-plate `fdm_anneal.py` result
+is also accepted when it fits the specified dimensions. Reserve space for
+supports and adhesion around the model envelope.
+
+```sh
+python tools/fdm_stack_refine.py recipe.json start.json refined.json \
+    --size 168 148 108 --gap 6 --seconds 600 --pitch 3 --seed 42
+```
+
+For a stack where nearby pieces prevent useful single-part moves, pass
+`--reinsert name1 name2 ...`. The search temporarily removes the named pieces
+and places them back in the given order around the other parts, then anneals the
+better feasible placement. The search time starts after this seed preparation.
+
+The output contains the best placement, initial and final estimated support
+volumes, and search statistics. `--pitch` is the voxel spacing in millimetres.
+Choose a pitch that fits the height into 64 samples including the bed.
