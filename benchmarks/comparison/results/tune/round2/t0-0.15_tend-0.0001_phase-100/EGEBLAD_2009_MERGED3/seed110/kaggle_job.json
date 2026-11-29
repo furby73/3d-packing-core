@@ -1,0 +1,44 @@
+{
+  "id": "tune/round2/t0-0.15_tend-0.0001_phase-100/EGEBLAD_2009_MERGED3/seed110",
+  "binary": "tune",
+  "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.0001,
+    "PACKER_PHASE_PER_ITEM": 100
+  },
+  "script": "probe_once.py",
+  "args": [
+    "--instance",
+    "{data}/strip/EGEBLAD_2009_MERGED3.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "26.371439676445732",
+    "--seconds",
+    "99.000",
+    "--seed",
+    "110",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.00021632999420166018"
+  ],
+  "meta": {
+    "instance": "EGEBLAD_2009_MERGED3",
+    "seed": 110,
+    "env": {
+      "PACKER_T0": 0.15,
+      "PACKER_T_END": 0.0001,
+      "PACKER_PHASE_PER_ITEM": 100
+    },
+    "target_height": 26.371439676445732,
+    "seconds": 99.00000000000001
+  },
+  "config": "t0-0.15_tend-0.0001_phase-100",
+  "cpu": 1,
+  "exit": 0,
+  "wall_s": 18.329,
+  "kernel": "packer-bench-r2-4",
+  "started": "2026-11-28T23:09:25+0000",
+  "finished": "2026-11-28T23:09:44+0000"
+}

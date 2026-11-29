@@ -1,0 +1,711 @@
+{
+ "name": "long",
+ "kind": "long",
+ "ratio": 1.1,
+ "jobs": [
+  {
+   "id": "strip-long/packer-long/STOYAN_2004_EX2/seed0",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2004_EX2.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "0",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.00035000000000000005"
+   ],
+   "meta": {
+    "instance": "STOYAN_2004_EX2",
+    "seed": 0,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/LAMAS_2022_CHESS/seed0",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/LAMAS_2022_CHESS.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "0",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.0005"
+   ],
+   "meta": {
+    "instance": "LAMAS_2022_CHESS",
+    "seed": 0,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/LIU_2015_EX1/seed1",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/LIU_2015_EX1.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "1",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.0002"
+   ],
+   "meta": {
+    "instance": "LIU_2015_EX1",
+    "seed": 1,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/LAMAS_2022_CHESS/seed1",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/LAMAS_2022_CHESS.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "1",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.0005"
+   ],
+   "meta": {
+    "instance": "LAMAS_2022_CHESS",
+    "seed": 1,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/STOYAN_2004_EX5/seed1",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2004_EX5.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "1",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.00035000000000000005"
+   ],
+   "meta": {
+    "instance": "STOYAN_2004_EX5",
+    "seed": 1,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/EGEBLAD_2009_MERGED3/seed0",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/EGEBLAD_2009_MERGED3.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "0",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.00021632999420166018"
+   ],
+   "meta": {
+    "instance": "EGEBLAD_2009_MERGED3",
+    "seed": 0,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/STOYAN_2005_EX3/seed1",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2005_EX3.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "1",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.00016"
+   ],
+   "meta": {
+    "instance": "STOYAN_2005_EX3",
+    "seed": 1,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/LIU_2015_EX1/seed0",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/LIU_2015_EX1.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "0",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.0002"
+   ],
+   "meta": {
+    "instance": "LIU_2015_EX1",
+    "seed": 0,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/STOYAN_2004_EX5/seed0",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2004_EX5.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "0",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.00035000000000000005"
+   ],
+   "meta": {
+    "instance": "STOYAN_2004_EX5",
+    "seed": 0,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/EGEBLAD_2009_MERGED3/seed1",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/EGEBLAD_2009_MERGED3.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "1",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.00021632999420166018"
+   ],
+   "meta": {
+    "instance": "EGEBLAD_2009_MERGED3",
+    "seed": 1,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/EGEBLAD_2009_MERGED5/seed1",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/EGEBLAD_2009_MERGED5.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "1",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.00025648757934570315"
+   ],
+   "meta": {
+    "instance": "EGEBLAD_2009_MERGED5",
+    "seed": 1,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/EGEBLAD_2009_MERGED5/seed0",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/EGEBLAD_2009_MERGED5.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "0",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.00025648757934570315"
+   ],
+   "meta": {
+    "instance": "EGEBLAD_2009_MERGED5",
+    "seed": 0,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/STOYAN_2004_EX4/seed0",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2004_EX4.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "0",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.00035000000000000005"
+   ],
+   "meta": {
+    "instance": "STOYAN_2004_EX4",
+    "seed": 0,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/STOYAN_2005_EX3/seed0",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2005_EX3.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "0",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.00016"
+   ],
+   "meta": {
+    "instance": "STOYAN_2005_EX3",
+    "seed": 0,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/STOYAN_2004_EX2/seed1",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2004_EX2.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "1",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.00035000000000000005"
+   ],
+   "meta": {
+    "instance": "STOYAN_2004_EX2",
+    "seed": 1,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  },
+  {
+   "id": "strip-long/packer-long/STOYAN_2004_EX4/seed1",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "strip_packer.py",
+   "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2004_EX4.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "1",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.00035000000000000005"
+   ],
+   "meta": {
+    "instance": "STOYAN_2004_EX4",
+    "seed": 1,
+    "env": {
+     "PACKER_T0": 0.15,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+   }
+  }
+ ]
+}

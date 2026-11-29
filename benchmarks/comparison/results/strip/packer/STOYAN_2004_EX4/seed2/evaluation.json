@@ -1,0 +1,37 @@
+{
+  "items": 40,
+  "bins": 1,
+  "total_volume": 16175.652886597973,
+  "min": [
+    -7.347880794884119e-16,
+    0.0,
+    -6.432490598706545e-16
+  ],
+  "max": [
+    35.00000000000001,
+    30.000000000000007,
+    73.47279361314615
+  ],
+  "extents": [
+    35.00000000000001,
+    30.000000000000007,
+    73.47279361314615
+  ],
+  "box_volume": 77146.4332938035,
+  "box_density": 0.20967466927466138,
+  "bounds_violation": 7.105427357601002e-15,
+  "tolerance": 0.0007347279361314615,
+  "checked_pairs": 97,
+  "colliding_pairs": 0,
+  "overlapping_pairs": 0,
+  "contained_pairs": 0,
+  "max_penetration": 0.0,
+  "min_distance": null,
+  "nonrigid": 0,
+  "violations": [],
+  "height": 73.47279361314615,
+  "strip_density": 0.20967466927466144,
+  "overlap_free": true,
+  "spacing_ok": true,
+  "valid": true
+}

@@ -1,0 +1,21 @@
+{
+  "instance": "/tmp/bench/data/strip/LIU_2015_EX1.json",
+  "target_height": 35.59757900709065,
+  "seconds": 99.0,
+  "seed": 10,
+  "gap": 0.0002,
+  "exit": 0,
+  "success": false,
+  "achieved_height": null,
+  "wall_s": 99.01097361100005,
+  "search_seconds": 99.000253279,
+  "baseline_seconds": 5.985060063,
+  "preparation_seconds": 0.00099548,
+  "iterations": 328146,
+  "restarts": 18,
+  "bin_count": 2,
+  "stderr": "",
+  "items": 36,
+  "tuning_env": {},
+  "packer_version": "3D Packing Solver v0.0.5"
+}

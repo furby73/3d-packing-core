@@ -1,0 +1,1949 @@
+{
+  "placements": [
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+      "model_id": "215ae832-210f-4561-bc5a-3029c65e0e0d",
+      "in_bounds": true,
+      "matrix": [
+        3.975506406887111e-09,
+        0.25777544194052676,
+        0.9662048548482698,
+        -4.959815529076337,
+        1.4901161657354322e-08,
+        0.9662048548482697,
+        -0.2577754419405268,
+        151.4763375868976,
+        -0.9999999999999999,
+        1.5422362657187357e-08,
+        5.916298414052833e-17,
+        10.618800942723603
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+      "model_id": "a0d1a899-91e1-40fe-830d-4ca704d0adb6",
+      "in_bounds": true,
+      "matrix": [
+        5.70936341036164e-17,
+        -0.9662049020449586,
+        0.2577752650358292,
+        195.03566026990268,
+        3.1568365322548885e-17,
+        -0.2577752650358292,
+        -0.9662049020449586,
+        308.1278026058913,
+        1.0,
+        6.330169288424329e-17,
+        1.5784182661274443e-17,
+        0.8398094177246086
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\cam_bearing_cap.obj",
+      "model_id": "066d02f5-c841-4ae1-a2ed-0edb3a0f7da0",
+      "in_bounds": true,
+      "matrix": [
+        5.96046632022104e-08,
+        1.3315804658462126e-07,
+        0.9999999999999893,
+        133.85970111478184,
+        0.9999999999999893,
+        -1.3315805452146084e-07,
+        -5.960464547114396e-08,
+        124.95796710168847,
+        1.3315804658462126e-07,
+        0.9999999999999822,
+        -1.3315805452146084e-07,
+        1.2842982390590283
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_pulley.obj",
+      "model_id": "bfbf7ad6-12fa-4262-b45b-f3b2fe1ef41e",
+      "in_bounds": true,
+      "matrix": [
+        0.5148015598611388,
+        0.8573093688771506,
+        1.2246467991473527e-16,
+        152.7514821107503,
+        0.8573093688771503,
+        -0.5148015598611386,
+        -2.5936596236356166e-08,
+        170.21477171287816,
+        -2.2235686887166974e-08,
+        1.3352200304954816e-08,
+        -0.9999999999999997,
+        31.952816541795205
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\comp_back_cover.obj",
+      "model_id": "1824b09d-e092-4806-9556-c2f4175c4a74",
+      "in_bounds": true,
+      "matrix": [
+        -0.05064735849746585,
+        0.9987165989795249,
+        1.2246467991473515e-16,
+        244.54100046165274,
+        0.9987165989795235,
+        0.05064735849746577,
+        -5.3898697478046606e-08,
+        127.28926983578111,
+        -5.3829523840903516e-08,
+        -2.7298265314095765e-09,
+        -0.9999999999999986,
+        3.2850621177254293
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\engine_stand.obj",
+      "model_id": "535bafeb-ea74-4812-b750-9e8122b5ec37",
+      "in_bounds": true,
+      "matrix": [
+        -0.9994626318546188,
+        0.00020141198058351508,
+        0.032778147590321605,
+        250.69548821576475,
+        1.145135123525176e-05,
+        -0.9999789153501881,
+        0.0064937449848191525,
+        177.38091994992308,
+        0.032778764392596985,
+        0.0064906308072009795,
+        0.9994415562285868,
+        -0.6033407620309033
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\head_brace.obj",
+      "model_id": "ad0588fe-4b56-4d7f-b5af-fae2f57244b5",
+      "in_bounds": true,
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        238.0523681640625,
+        0.0,
+        1.0,
+        0.0,
+        124.98678970336914,
+        0.0,
+        0.0,
+        1.0,
+        0.08391952514648438
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_2.obj",
+      "model_id": "ac892626-398c-4fcb-a351-317393f0d781",
+      "in_bounds": true,
+      "matrix": [
+        1.0,
+        1.2246467991473532e-16,
+        1.2246467991473532e-16,
+        241.03699493408203,
+        1.2246467991473532e-16,
+        -1.0,
+        0.0,
+        48.20101660359376,
+        1.2246467991473532e-16,
+        1.4997597826618576e-32,
+        -1.0,
+        22.259304043339846
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\ac_mount.obj",
+      "model_id": "47ed7eeb-91f3-40bb-b218-6929926c09c5",
+      "in_bounds": true,
+      "matrix": [
+        -1.0,
+        -1.2246467991473532e-16,
+        0.0,
+        307.5766448922852,
+        1.2246467991473532e-16,
+        -1.0,
+        0.0,
+        95.99550629244139,
+        0.0,
+        0.0,
+        1.0,
+        1.2840538024902344
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\exhaust_valves.obj",
+      "model_id": "f6eed858-cd9f-4f2f-bc4c-b5390ebed013",
+      "in_bounds": true,
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        113.77946472167969,
+        0.0,
+        1.0,
+        0.0,
+        55.99757385253906,
+        0.0,
+        0.0,
+        1.0,
+        0.5569114685058594
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+      "model_id": "cde24f18-8cf4-4234-9f89-61f0f8a93476",
+      "in_bounds": true,
+      "matrix": [
+        -0.7247757408457112,
+        0.6889848514165972,
+        0.0,
+        243.6644269490904,
+        -0.6889848514165972,
+        -0.7247757408457112,
+        0.0,
+        226.02034859397142,
+        0.0,
+        0.0,
+        1.0,
+        0.3958091735839844
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\stand.obj",
+      "model_id": "50968dd4-50ce-4c83-92da-47c190a09752",
+      "in_bounds": true,
+      "matrix": [
+        0.9994712572294745,
+        -0.00019922657163691222,
+        -0.03251409357350609,
+        7.043825956772935,
+        -9.709823804613157e-06,
+        0.9999793546652171,
+        -0.006425741128867253,
+        3.8525831318734447,
+        0.03251470248753443,
+        0.006422659270819861,
+        0.9994506208763082,
+        -0.5860919965584386
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\gears_helical_30x10.obj",
+      "model_id": "646f9865-eb51-4e85-acd0-43bbf0079ac4",
+      "in_bounds": true,
+      "matrix": [
+        8.745327032402763e-08,
+        1.8588486446012514e-08,
+        -0.999999999999996,
+        7.5080105167246245,
+        0.9781482374868883,
+        0.2079086951074583,
+        8.940697019092551e-08,
+        210.3507990552681,
+        0.20790869510745913,
+        -0.9781482374868922,
+        6.123233995736741e-17,
+        37.81625656499282
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\piston.obj",
+      "model_id": "531551c1-83bb-4dd5-92cb-1153c4ca49ef",
+      "in_bounds": true,
+      "matrix": [
+        -0.991807984758833,
+        -0.1277377053521102,
+        7.821678599494474e-18,
+        120.69650645519042,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        112.4739990234375,
+        -0.1277377053521102,
+        0.991807984758833,
+        -6.073072369518459e-17,
+        12.133607745552172
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\compressor.obj",
+      "model_id": "f4a47d0f-2b2e-4bed-8eb4-76be5b6def8f",
+      "in_bounds": true,
+      "matrix": [
+        0.06495653670040828,
+        0.997888094096672,
+        -6.110302301713711e-17,
+        65.45224525455056,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        138.61377143859863,
+        0.997888094096672,
+        -0.06495653670040828,
+        3.977440737692629e-18,
+        11.192305311536911
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+      "model_id": "65b2e98b-0408-4504-8200-d69f8c50d252",
+      "in_bounds": true,
+      "matrix": [
+        0.00044526931912378435,
+        -0.2503147698323246,
+        -0.9681644063582506,
+        334.8391550540049,
+        0.0001236498386770369,
+        0.9681645087151411,
+        -0.25031473942835825,
+        275.24824211717373,
+        0.9999998932229698,
+        -8.25589906713433e-06,
+        0.0004620453325036506,
+        0.8370623253373117
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+      "model_id": "07a3ad64-9321-4da9-aa3a-cbe89a4b8078",
+      "in_bounds": true,
+      "matrix": [
+        -0.6889848996714593,
+        -0.7247756949737685,
+        1.2246467991473532e-16,
+        256.9803477163921,
+        -0.7247756949737685,
+        0.6889848996714593,
+        0.0,
+        258.11242436875665,
+        -8.437631520435129e-17,
+        -8.87594234949424e-17,
+        -1.0,
+        3.0628013641894523
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_1_mirror.obj",
+      "model_id": "6be5cd7e-7d6c-4ff5-bdee-9959b28bef11",
+      "in_bounds": true,
+      "matrix": [
+        0.9476161866371176,
+        -0.31941127535409125,
+        2.0233432089375292e-08,
+        291.37499382988847,
+        0.31941127535407704,
+        0.9476161866370909,
+        2.449219162666179e-07,
+        -4.029391449828154,
+        -9.740434939600271e-08,
+        -2.2562918596797038e-07,
+        0.9999999999999698,
+        1.199312296802517
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\22RE_block.obj",
+      "model_id": "3410de1e-1e5b-4cc6-aaad-705a6797ca26",
+      "in_bounds": true,
+      "matrix": [
+        6.123233995736766e-17,
+        -1.0,
+        0.0,
+        169.07800293722656,
+        1.0,
+        6.123233995736766e-17,
+        0.0,
+        183.82198905944824,
+        0.0,
+        0.0,
+        1.0,
+        0.3903160095214844
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\22RE_block_no_support.obj",
+      "model_id": "154a3ef9-2682-4362-ad19-58dc4ff0c31c",
+      "in_bounds": true,
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        202.39798736572266,
+        0.0,
+        1.0,
+        0.0,
+        146.47399520874023,
+        0.0,
+        0.0,
+        1.0,
+        0.3903160095214844
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\cam_bearing_cap.obj",
+      "model_id": "eec0e686-9d2c-47a2-a749-3d9c5f196de3",
+      "in_bounds": true,
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        139.40596389770508,
+        0.0,
+        6.123233995736766e-17,
+        -1.0,
+        192.0122985847119,
+        0.0,
+        1.0,
+        6.123233995736766e-17,
+        1.2842979431152344
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\ac_pulley.obj",
+      "model_id": "1225f62b-eb32-47b3-b69f-d60e693612dc",
+      "in_bounds": true,
+      "matrix": [
+        0.679476319899365,
+        -0.7336974381146604,
+        1.2246467991473458e-16,
+        155.9869089640564,
+        -0.7336974381146559,
+        -0.6794763198993609,
+        1.0924006616025057e-07,
+        91.58653879144734,
+        -8.014915659803998e-08,
+        -7.422603822998223e-08,
+        -0.999999999999994,
+        29.463303974472392
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_valve.obj",
+      "model_id": "e061ec58-c2aa-4613-bbb2-a10a1a287637",
+      "in_bounds": true,
+      "matrix": [
+        0.9884690267992335,
+        -0.15142319194422044,
+        -1.2246467991473532e-16,
+        31.6171914783653,
+        -0.15142319194422044,
+        -0.9884690267992335,
+        9.051660768162237e-09,
+        56.78002538360667,
+        -1.3706314869639432e-09,
+        -8.947286291878136e-09,
+        -1.0,
+        2.6032360509819408
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rear_main.obj",
+      "model_id": "86b7a3de-0ae9-4e8f-9cea-0e81bcd209ce",
+      "in_bounds": true,
+      "matrix": [
+        -6.123233995736766e-17,
+        -1.0,
+        1.2246467991473532e-16,
+        221.1170005811621,
+        -1.0,
+        6.123233995736766e-17,
+        0.0,
+        311.26199721853516,
+        -7.498798913309288e-33,
+        -1.2246467991473532e-16,
+        -1.0,
+        37.5073060994043
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_cap.obj",
+      "model_id": "d65c3407-448b-4d92-8d2a-5b99c2c66c8f",
+      "in_bounds": true,
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        280.80799102783203,
+        0.0,
+        6.123233995736766e-17,
+        -1.0,
+        140.99350070724608,
+        0.0,
+        1.0,
+        6.123233995736766e-17,
+        1.0173606872558594
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+      "model_id": "77bfd167-fd66-4fff-b006-c2c9b9dacfa2",
+      "in_bounds": true,
+      "matrix": [
+        -0.6889850444360279,
+        -0.7247755573579208,
+        0.0,
+        281.7483455719349,
+        0.7247755573579208,
+        -0.6889850444360279,
+        0.0,
+        253.51957206658182,
+        0.0,
+        0.0,
+        1.0,
+        0.3958091735839844
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\exhaust_valves.obj",
+      "model_id": "7071ff8d-b5bf-47e1-96b8-a5f7ba3ad740",
+      "in_bounds": true,
+      "matrix": [
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        237.6295623779297,
+        -1.0,
+        6.123233995736766e-17,
+        0.0,
+        187.32453918755127,
+        0.0,
+        0.0,
+        1.0,
+        0.5569114685058594
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crankend.obj",
+      "model_id": "e53e1837-b5c2-4fb5-8b63-ea4d36a472df",
+      "in_bounds": true,
+      "matrix": [
+        0.7071067811865475,
+        0.7071067811865476,
+        -1.2246467991473512e-16,
+        293.8065267921968,
+        0.7071067811865465,
+        -0.7071067811865464,
+        5.506751600529964e-08,
+        16.392013236467847,
+        3.893861390385051e-08,
+        -3.893861407704172e-08,
+        -0.9999999999999984,
+        36.99688369643358
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\gears_helical_30x10r.obj",
+      "model_id": "ab9a5585-5d3c-48fb-a2cb-bf9c437921a1",
+      "in_bounds": true,
+      "matrix": [
+        0.9781482928562922,
+        0.207908434610819,
+        1.2730719948093814e-17,
+        235.11880189396146,
+        0.0,
+        6.123233995736766e-17,
+        -1.0,
+        292.3399963378906,
+        -0.207908434610819,
+        0.9781482928562922,
+        5.98943087968953e-17,
+        5.642328082324993
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_3mm_hole.obj",
+      "model_id": "184939f5-2f7a-4e86-af41-ac24774058de",
+      "in_bounds": true,
+      "matrix": [
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        40.728294372558594,
+        -1.0,
+        6.123233995736766e-17,
+        0.0,
+        30.616014776367194,
+        0.0,
+        0.0,
+        1.0,
+        12.83980941772461
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_3mm_hole.obj",
+      "model_id": "84c7aa1c-6ef3-4be2-91b8-c619319beb30",
+      "in_bounds": true,
+      "matrix": [
+        -1.0,
+        -1.2246467991473532e-16,
+        0.0,
+        179.2240002728882,
+        1.2246467991473532e-16,
+        -1.0,
+        0.0,
+        64.29571151398437,
+        0.0,
+        0.0,
+        1.0,
+        36.83980941772461
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\cam_bearing_cap.obj",
+      "model_id": "f19155f4-85ba-43b4-83ee-077a936668a5",
+      "in_bounds": true,
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        246.73395538330078,
+        0.0,
+        1.0,
+        0.0,
+        294.7149963378906,
+        0.0,
+        0.0,
+        1.0,
+        1.4210166931152344
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_cap.obj",
+      "model_id": "5255b78b-b651-42c1-aec5-753666c4279d",
+      "in_bounds": true,
+      "matrix": [
+        -1.0,
+        0.0,
+        1.2246467991473532e-16,
+        38.872011190468754,
+        0.0,
+        1.0,
+        0.0,
+        238.78404235839844,
+        -1.2246467991473532e-16,
+        0.0,
+        -1.0,
+        14.618801114655765
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\fan_spacer.obj",
+      "model_id": "5dcf5fee-6167-4e1a-a9a1-75be5ab6ba8b",
+      "in_bounds": true,
+      "matrix": [
+        -0.17365342306784567,
+        -0.9848068280920984,
+        -6.030202649007231e-17,
+        7.68611991042215,
+        0.0,
+        6.123233995736766e-17,
+        -1.0,
+        134.48300076037108,
+        0.9848068280920984,
+        -0.17365342306784567,
+        -1.0633205436050918e-17,
+        1.153896695370202
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_manifold_upper_part_2.obj",
+      "model_id": "f2696055-e417-4ffc-b976-f300c7389646",
+      "in_bounds": true,
+      "matrix": [
+        0.0019351650415954085,
+        -0.0003674915136504576,
+        -0.9999980600412429,
+        170.45992968637577,
+        -0.9976771370372345,
+        -0.06809330900784627,
+        -0.0019056499020789017,
+        214.72988702220047,
+        -0.06809247659946814,
+        0.9976788893318077,
+        -0.0004984096723828062,
+        57.05533849618353
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\compressor_mount.obj",
+      "model_id": "a9336eaa-1212-4adc-926e-89c3b5c71f5b",
+      "in_bounds": true,
+      "matrix": [
+        -6.123233995736766e-17,
+        1.0,
+        1.2246467991473532e-16,
+        281.11863708496094,
+        1.0,
+        6.123233995736766e-17,
+        0.0,
+        154.8402509689331,
+        -7.498798913309288e-33,
+        1.2246467991473532e-16,
+        -1.0,
+        7.35198593736328
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\piston.obj",
+      "model_id": "374a821e-0692-462e-a210-3629f1e8be68",
+      "in_bounds": true,
+      "matrix": [
+        0.12773744121766228,
+        -0.9918080187774064,
+        -6.073072577822144e-17,
+        327.2036792275943,
+        0.0,
+        6.123233995736766e-17,
+        -1.0,
+        68.91800689244141,
+        0.9918080187774064,
+        0.12773744121766228,
+        7.821662425924166e-18,
+        8.112821275756971
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\flywheel.obj",
+      "model_id": "a339e701-2e7f-4d38-b905-e586834ea8ea",
+      "in_bounds": true,
+      "matrix": [
+        0.9906819882789221,
+        0.13619544081841276,
+        8.339565532836598e-18,
+        208.03284500759446,
+        0.0,
+        6.123233995736766e-17,
+        -1.0,
+        327.02020263945315,
+        -0.13619544081841276,
+        0.9906819882789221,
+        6.066177629593589e-17,
+        7.665945175464539
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\throttle_linkage.obj",
+      "model_id": "e9fb4543-c490-43e5-9d1a-028db1684e72",
+      "in_bounds": true,
+      "matrix": [
+        5.96046632022104e-08,
+        1.3315804658462126e-07,
+        0.9999999999999893,
+        264.0409925618156,
+        0.9999999999999893,
+        -1.3315805452146084e-07,
+        -5.960464547114396e-08,
+        99.47847033666116,
+        1.3315804658462126e-07,
+        0.9999999999999822,
+        -1.3315805452146084e-07,
+        1.5063130064688461
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_valve.obj",
+      "model_id": "0b6620b4-88f3-4197-92f9-edf12216278d",
+      "in_bounds": true,
+      "matrix": [
+        -0.988469014197219,
+        0.1514232742083529,
+        1.2246467991473463e-16,
+        265.3588190971606,
+        0.15142327420835205,
+        0.9884690141972136,
+        1.0528765549473572e-07,
+        161.763981264158,
+        1.5943001407681417e-08,
+        1.0407358505256182e-07,
+        -0.9999999999999944,
+        2.6032366697062015
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\camshaft1.obj",
+      "model_id": "7a7ca985-c9de-4873-b7ac-a29151f21862",
+      "in_bounds": true,
+      "matrix": [
+        0.9853906691539946,
+        -0.17030919138929207,
+        -9.204655440936006e-05,
+        315.20131880523246,
+        0.00852356144080072,
+        0.048776605649159706,
+        0.9987733434777438,
+        205.13758583882415,
+        -0.17009579079038845,
+        -0.9841827178271685,
+        0.04951565293642572,
+        14.785301979199126
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_2.obj",
+      "model_id": "f2ca850f-fab1-432c-9377-9b9c3674e864",
+      "in_bounds": true,
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        174.98899745941162,
+        0.0,
+        1.0,
+        0.0,
+        184.79099655151367,
+        0.0,
+        0.0,
+        1.0,
+        1.1993064880371094
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\main_cap.obj",
+      "model_id": "5ca71dec-e56c-4824-b4a4-b8d5144124b5",
+      "in_bounds": true,
+      "matrix": [
+        6.123233995736766e-17,
+        -1.0,
+        0.0,
+        127.58715057297852,
+        1.0,
+        6.123233995736766e-17,
+        0.0,
+        44.972755432128906,
+        0.0,
+        0.0,
+        1.0,
+        1.7280540466308594
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\exhaust_valves.obj",
+      "model_id": "2b22288a-54b0-4a42-9bae-f33a763a3907",
+      "in_bounds": true,
+      "matrix": [
+        -6.123233995736766e-17,
+        1.0,
+        1.2246467991473532e-16,
+        266.5255584716797,
+        1.0,
+        6.123233995736766e-17,
+        0.0,
+        179.82745933532715,
+        -7.498798913309288e-33,
+        1.2246467991473532e-16,
+        -1.0,
+        2.90169906441406
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_gear.obj",
+      "model_id": "57c89327-3c81-4d85-80fb-98ee0a3eb22a",
+      "in_bounds": true,
+      "matrix": [
+        6.123233995736766e-17,
+        -1.0,
+        0.0,
+        196.81324767863282,
+        1.0,
+        6.123233995736766e-17,
+        0.0,
+        244.58119201660156,
+        0.0,
+        0.0,
+        1.0,
+        1.3015708923339844
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+      "model_id": "4759b06d-5a11-4655-8ff8-dd141ae12ee5",
+      "in_bounds": true,
+      "matrix": [
+        0.00012427064099034037,
+        0.9681646772793694,
+        -0.25031408714921016,
+        203.00823395226283,
+        0.00044524052192271627,
+        -0.25031411783987734,
+        -0.9681645749411211,
+        332.77515239294905,
+        -0.9999998931588371,
+        8.864457505150877e-06,
+        -0.00046217284209189774,
+        10.621540047408276
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+      "model_id": "fef72e6b-4db4-416f-a1c6-780292eae11e",
+      "in_bounds": true,
+      "matrix": [
+        0.6889850444360279,
+        0.7247755573579208,
+        1.2246467991473532e-16,
+        248.45964446743017,
+        0.7247755573579208,
+        -0.6889850444360279,
+        0.0,
+        243.1995723717576,
+        8.437633293289785e-17,
+        8.875940664186166e-17,
+        -1.0,
+        3.06280136418945
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_3mm_hole.obj",
+      "model_id": "96d5b27b-5568-4cfc-945d-143623ab26d8",
+      "in_bounds": true,
+      "matrix": [
+        1.0,
+        1.2246467991473532e-16,
+        1.2246467991473532e-16,
+        35.19200134277344,
+        1.2246467991473532e-16,
+        -1.0,
+        0.0,
+        204.64770888947265,
+        1.2246467991473532e-16,
+        1.4997597826618576e-32,
+        -1.0,
+        34.61880111363281
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+      "model_id": "78c5008d-c216-4e88-bded-b3f583cc36fe",
+      "in_bounds": true,
+      "matrix": [
+        -0.7247757408457112,
+        0.6889848514165972,
+        0.0,
+        262.2404233480162,
+        -0.6889848514165972,
+        -0.7247757408457112,
+        0.0,
+        277.62034706809254,
+        0.0,
+        0.0,
+        1.0,
+        0.3958091735839844
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+      "model_id": "6d5758be-1d5f-4fef-874e-47e959d51634",
+      "in_bounds": true,
+      "matrix": [
+        -0.00044504062495458104,
+        0.2503148019929454,
+        0.9681643981484108,
+        211.88082911029338,
+        -0.00012350430812800193,
+        -0.9681645004008601,
+        0.25031477165808397,
+        137.3117496455327,
+        0.9999998933427583,
+        -8.172231733405941e-06,
+        0.0004617874907515751,
+        0.8370621767009071
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\fan.obj",
+      "model_id": "6b7be3ab-61c1-4769-9236-2e985b104c33",
+      "in_bounds": true,
+      "matrix": [
+        -0.8043198894111573,
+        0.594196529355081,
+        1.2246467991473498e-16,
+        242.61422937251615,
+        0.5941965293550794,
+        0.804319889411155,
+        7.593952032869284e-08,
+        -20.985223580740467,
+        4.5122999321698127e-08,
+        6.107966666547864e-08,
+        -0.9999999999999971,
+        68.93029306786647
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\piston.obj",
+      "model_id": "b5f4e7e0-0518-4cfe-947f-4a9c12b8f732",
+      "in_bounds": true,
+      "matrix": [
+        0.9918080187774064,
+        0.12773744121766256,
+        1.2246467991473532e-16,
+        188.66349762158217,
+        0.12773744121766256,
+        -0.9918080187774064,
+        0.0,
+        112.54768862700834,
+        1.2146145155644287e-16,
+        1.5643324851848365e-17,
+        -1.0,
+        40.975307460068365
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\fan_pulley.obj",
+      "model_id": "8720261c-70bf-4b06-a388-c60e7922ba31",
+      "in_bounds": true,
+      "matrix": [
+        0.0189340770171649,
+        0.9998207342956577,
+        -1.2246467991473527e-16,
+        174.36350025044982,
+        0.9998207342956572,
+        -0.01893407701716489,
+        3.124323989841267e-08,
+        212.31452804064674,
+        3.1237639054687596e-08,
+        -5.91562032945031e-10,
+        -0.9999999999999996,
+        30.175563348870114
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\gears_helical_16r.obj",
+      "model_id": "bfbfe06e-bffa-49a7-a03f-d3e282c9412d",
+      "in_bounds": true,
+      "matrix": [
+        6.123233995736766e-17,
+        1.0,
+        6.123233995736766e-17,
+        0.5347137451171875,
+        0.0,
+        6.123233995736766e-17,
+        -1.0,
+        40.532012939453125,
+        -1.0,
+        6.123233995736766e-17,
+        3.749399456654644e-33,
+        23.4585991
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\compressor_mount.obj",
+      "model_id": "9a8abf78-e1a3-4e16-8eb2-6e79c8f8c003",
+      "in_bounds": true,
+      "matrix": [
+        -6.123233995736766e-17,
+        1.0,
+        1.2246467991473532e-16,
+        254.28663635253906,
+        1.0,
+        6.123233995736766e-17,
+        0.0,
+        208.5042495727539,
+        -7.498798913309288e-33,
+        1.2246467991473532e-16,
+        -1.0,
+        7.35198593736328
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\timing_cover.obj",
+      "model_id": "d1ccc563-5341-4e52-9d83-fba8dac28767",
+      "in_bounds": true,
+      "matrix": [
+        -0.09801714032956055,
+        -0.9951847266721969,
+        -1.2246467991473512e-16,
+        137.10115557639972,
+        -0.9951847266721954,
+        0.0980171403295604,
+        5.520516459605881e-08,
+        215.04146755752458,
+        -5.493933662741879e-08,
+        5.411052487003363e-09,
+        -0.9999999999999984,
+        102.70831346531926
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\cam_bearing_cap.obj",
+      "model_id": "a4c8d438-a9e4-4721-924a-0e9091d9f29f",
+      "in_bounds": true,
+      "matrix": [
+        -6.123233995736766e-17,
+        1.0,
+        1.2246467991473532e-16,
+        255.49899291992188,
+        1.0,
+        6.123233995736766e-17,
+        0.0,
+        170.3659610748291,
+        -7.498798913309288e-33,
+        1.2246467991473532e-16,
+        -1.0,
+        10.037593842280273
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+      "model_id": "ac242344-caa8-4826-91b5-b2d5f9e748e7",
+      "in_bounds": true,
+      "matrix": [
+        0.00012427064099034037,
+        0.9681646772793694,
+        -0.25031408714921016,
+        66.78424255821987,
+        0.00044524052192271627,
+        -0.25031411783987734,
+        -0.9681645749411211,
+        334.8391477542772,
+        -0.9999998931588371,
+        8.864457505150877e-06,
+        -0.00046217284209189774,
+        10.621540047408276
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_cap.obj",
+      "model_id": "178de60b-f9bf-4306-a082-ca93fefa5e7c",
+      "in_bounds": true,
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        2.1680145263671875,
+        0.0,
+        1.0,
+        0.0,
+        92.24005126953125,
+        0.0,
+        0.0,
+        1.0,
+        0.8398094177246094
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_manifold_upper_part_1.obj",
+      "model_id": "e360a2b2-c0c8-4796-99be-d41a9355b56d",
+      "in_bounds": true,
+      "matrix": [
+        0.9999999999999928,
+        1.093459441364268e-07,
+        4.747958840054475e-08,
+        12.531992571551939,
+        -1.0934595384510042e-07,
+        0.682733860603394,
+        0.7306671441809692,
+        1.2763151042778986,
+        4.7479566041370737e-08,
+        -0.7306671441809691,
+        0.6827338606034011,
+        109.12572206940045
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\head_scaled.obj",
+      "model_id": "bdf5ffe1-0d1a-4f9c-a6ca-39ba26faf800",
+      "in_bounds": true,
+      "matrix": [
+        -6.123233995736766e-17,
+        -7.498798913309288e-33,
+        -1.0,
+        208.65600205077146,
+        1.2246467991473532e-16,
+        -1.0,
+        0.0,
+        321.53500938312504,
+        -1.0,
+        -1.2246467991473532e-16,
+        6.123233995736766e-17,
+        108.00030136479495
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\right_motor_mount.obj",
+      "model_id": "6285d77e-649d-424d-94c4-d4d473f21eb1",
+      "in_bounds": true,
+      "matrix": [
+        1.1493955981740097e-07,
+        -0.5267153333077292,
+        -0.8500417387743467,
+        42.4510133566377,
+        -0.9999999999999641,
+        -2.663161088821074e-07,
+        2.9802322735571995e-08,
+        40.15358342066358,
+        -2.420771486107761e-07,
+        0.8500417387743128,
+        -0.5267153333077409,
+        1.1816116803896413
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\header.obj",
+      "model_id": "64d63f4b-78db-414b-9ec3-8408cb3f1ed0",
+      "in_bounds": true,
+      "matrix": [
+        -0.09128903078975091,
+        0.9496517602490877,
+        -0.2997129411841887,
+        182.63629091497947,
+        -0.9958244357957718,
+        -0.08703302460259957,
+        0.027548969137810766,
+        134.86485599359452,
+        7.70032509688214e-05,
+        0.30097638924728354,
+        0.9536315888151813,
+        -22.69293013288204
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\left_motor_mount.obj",
+      "model_id": "8096f365-bf5d-4fc3-b999-a39e76a9a46e",
+      "in_bounds": true,
+      "matrix": [
+        -6.699135705611524e-08,
+        0.6622469777810549,
+        0.7492856200540983,
+        1.4252801368402856,
+        -0.999999999999996,
+        6.123233995736741e-17,
+        -8.940697019092551e-08,
+        151.42287464702713,
+        -5.92094958473818e-08,
+        -0.7492856200541013,
+        0.6622469777810522,
+        21.950956858412674
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_1.obj",
+      "model_id": "04b3b19d-1e2c-4dff-9b25-08fd7f16504c",
+      "in_bounds": true,
+      "matrix": [
+        -0.9468940733415674,
+        -0.32154566374095994,
+        -1.224646799147353e-16,
+        290.2725229563639,
+        -0.3215456637409599,
+        0.9468940733415672,
+        -1.942524763159846e-08,
+        60.49803052966742,
+        6.246104258995917e-09,
+        -1.8393651816174915e-08,
+        -0.9999999999999998,
+        22.259307250063777
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\throttle_body.obj",
+      "model_id": "7476f157-82c8-4660-b355-a32c79380e21",
+      "in_bounds": true,
+      "matrix": [
+        0.0006238905822869623,
+        0.9999938587837385,
+        0.0034486454369615505,
+        2.1499101206006515,
+        0.0050319077048728905,
+        0.0034454631060485464,
+        -0.9999814041715148,
+        82.56773630454555,
+        -0.9999871452500732,
+        0.0006412322460702933,
+        -0.005029727210855986,
+        26.438910579183087
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\compressor_mount.obj",
+      "model_id": "4ce25610-9bc5-4b2f-b9ff-bf655d6c73c8",
+      "in_bounds": true,
+      "matrix": [
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        272.8626403808594,
+        -1.0,
+        6.123233995736766e-17,
+        0.0,
+        26.551761625664057,
+        0.0,
+        0.0,
+        1.0,
+        0.10662460327148438
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_valve.obj",
+      "model_id": "49df1db4-f3b6-492b-b7d7-72ec7f2fae23",
+      "in_bounds": true,
+      "matrix": [
+        -0.988469014197219,
+        0.1514232742083529,
+        1.2246467991473463e-16,
+        290.12681683885984,
+        0.15142327420835205,
+        0.9884690141972136,
+        1.0528765549473572e-07,
+        103.97198597721646,
+        1.5943001407681417e-08,
+        1.0407358505256182e-07,
+        -0.9999999999999944,
+        2.6032366697062015
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\fan_clutch.obj",
+      "model_id": "1a694db7-4aa5-4b76-90e0-737f4201741b",
+      "in_bounds": true,
+      "matrix": [
+        -0.9357087796925921,
+        -0.3527734111383679,
+        2.1601141438744774e-17,
+        269.50267847330895,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        107.39925003051758,
+        -0.3527734111383679,
+        0.9357087796925921,
+        -5.729563809923044e-17,
+        9.945888647287902
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_manifold_upper.obj",
+      "model_id": "275fb180-f0e1-421a-a706-050ac6c15dba",
+      "in_bounds": true,
+      "matrix": [
+        0.9999999965393938,
+        -4.804785256311282e-05,
+        -6.79162440194954e-05,
+        22.838460557495296,
+        8.164755155279747e-05,
+        0.7234701154952391,
+        0.6903556947827566,
+        4.58953046152007,
+        1.5965264265759964e-05,
+        -0.6903556979389024,
+        0.7234701169145835,
+        42.02707657589773
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\oil_filter.obj",
+      "model_id": "25a3a1dd-73fa-4e78-8496-9c5c413e440e",
+      "in_bounds": true,
+      "matrix": [
+        -4.752401760590747e-09,
+        7.622043669136528e-08,
+        -0.9999999999999971,
+        164.04550143526902,
+        -0.062229909944279606,
+        0.9980618409238583,
+        7.636845089378525e-08,
+        298.2347806343016,
+        0.9980618409238612,
+        0.062229909944279786,
+        6.123233995736749e-17,
+        0.6489517747243349
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_valve.obj",
+      "model_id": "791adf17-a965-48a4-a73f-a1cb05590e8c",
+      "in_bounds": true,
+      "matrix": [
+        -0.15142319194421913,
+        -0.9884690267992337,
+        7.947861318262259e-09,
+        126.95602025665355,
+        0.9884690267992186,
+        -0.15142319194421822,
+        -1.7375390421420813e-07,
+        21.297184200454012,
+        1.729538431311268e-07,
+        -1.845415604648765e-08,
+        0.9999999999999849,
+        0.8553735081026128
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\cam_gear.obj",
+      "model_id": "e13c1a7c-1edc-426c-8bdf-94d43f938472",
+      "in_bounds": true,
+      "matrix": [
+        -6.123233995736766e-17,
+        -1.0,
+        1.2246467991473532e-16,
+        216.85690307277343,
+        -1.0,
+        6.123233995736766e-17,
+        0.0,
+        301.5218963664844,
+        -7.498798913309288e-33,
+        -1.2246467991473532e-16,
+        -1.0,
+        27.729305267333974
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_1.obj",
+      "model_id": "6a16b8a1-aeb8-4a29-895e-c013ce399ccf",
+      "in_bounds": true,
+      "matrix": [
+        -0.3368898533922198,
+        0.9415440651830207,
+        -1.2182962826445843e-08,
+        184.78550046686706,
+        -0.9415440651830208,
+        -0.33688985339221994,
+        -8.58021156691859e-09,
+        106.81876639725465,
+        -1.218296383933111e-08,
+        8.58021012873201e-09,
+        0.9999999999999999,
+        9.199306858052712
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_spacer.obj",
+      "model_id": "d86a8e9e-9d5f-4cd3-a03c-32e0ce761205",
+      "in_bounds": true,
+      "matrix": [
+        -0.9043578359113671,
+        0.4267750046871405,
+        1.224646799147353e-16,
+        151.1969901225269,
+        0.42677500468714047,
+        0.904357835911367,
+        -1.3034363370061006e-08,
+        230.11279527798064,
+        -5.562740599103572e-09,
+        -1.1787728597565901e-08,
+        -0.9999999999999999,
+        24.735958401213807
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_cap.obj",
+      "model_id": "23f6ec00-7c9d-4962-a4df-f6f40b8904a1",
+      "in_bounds": true,
+      "matrix": [
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        125.26405334472656,
+        -1.0,
+        6.123233995736766e-17,
+        0.0,
+        121.43200111966797,
+        0.0,
+        0.0,
+        1.0,
+        0.8398094177246094
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_2.obj",
+      "model_id": "dbece85e-c7dd-4df4-8b79-30a1687e8c5c",
+      "in_bounds": true,
+      "matrix": [
+        6.123233995736766e-17,
+        -1.0,
+        -6.123233995736766e-17,
+        287.6249973164844,
+        0.0,
+        6.123233995736766e-17,
+        -1.0,
+        313.945987698125,
+        1.0,
+        6.123233995736766e-17,
+        3.749399456654644e-33,
+        0.9503135681152338
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+      "model_id": "26166962-b3db-4f39-9b46-ccff643e90f3",
+      "in_bounds": true,
+      "matrix": [
+        0.7247757408457112,
+        -0.6889848514165972,
+        1.2246467991473458e-16,
+        181.27956692569327,
+        -0.6889848514165929,
+        -0.7247757408457067,
+        1.1070350013402266e-07,
+        287.94034676291665,
+        -7.627303450237741e-08,
+        -8.023521140822588e-08,
+        -0.9999999999999939,
+        3.062802904424494
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+      "model_id": "7ce16e43-3b21-4cbc-a633-81988449566b",
+      "in_bounds": true,
+      "matrix": [
+        -0.6889848996714593,
+        -0.7247756949737685,
+        1.2246467991473532e-16,
+        285.8763438101421,
+        -0.7247756949737685,
+        0.6889848996714593,
+        0.0,
+        216.8324332188543,
+        -8.437631520435129e-17,
+        -8.87594234949424e-17,
+        -1.0,
+        3.0628013641894523
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\oil_pan.obj",
+      "model_id": "bbbd9c0a-715c-4465-a457-d6a0282d82b3",
+      "in_bounds": true,
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        2.9072723388671875,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        88.28575134277344,
+        0.0,
+        -1.0,
+        6.123233995736766e-17,
+        98.17930602969727
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_1.obj",
+      "model_id": "a6a7caf4-d521-4fb9-876c-07f643380309",
+      "in_bounds": true,
+      "matrix": [
+        -0.9415440651830208,
+        -0.3368898533922199,
+        0.0,
+        340.0507533548091,
+        0.3368898533922199,
+        -0.9415440651830208,
+        0.0,
+        120.44650204717783,
+        0.0,
+        0.0,
+        1.0,
+        1.1993064880371094
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+      "model_id": "c7f384be-7a23-43f5-a695-cb7b266405ff",
+      "in_bounds": true,
+      "matrix": [
+        6.123233995736766e-17,
+        0.9662049020449586,
+        -0.2577752650358292,
+        302.1483175007412,
+        0.0,
+        0.2577752650358292,
+        0.9662049020449586,
+        310.8321802238604,
+        1.0,
+        -5.916298703049203e-17,
+        1.5784182661274443e-17,
+        0.8398094177246105
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\cam_bearing_cap.obj",
+      "model_id": "5960683c-704e-4cf4-83a2-852c287df5e7",
+      "in_bounds": true,
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        238.47795867919922,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        30.659698486328125,
+        0.0,
+        -1.0,
+        6.123233995736766e-17,
+        10.174312581904298
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+      "model_id": "5fed4efb-f1f0-48bc-8525-b58a62821ba3",
+      "in_bounds": true,
+      "matrix": [
+        -2.966395297024161e-17,
+        -0.2577754419405268,
+        -0.9662048548482698,
+        217.3118141508914,
+        1.1832596828105666e-16,
+        -0.9662048548482698,
+        0.2577754419405268,
+        265.2116519768653,
+        -1.0,
+        -1.0668048642117229e-16,
+        5.916298414052833e-17,
+        10.618801114655763
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\piston.obj",
+      "model_id": "e8d4281e-cc81-41da-9177-bec2f66a095c",
+      "in_bounds": true,
+      "matrix": [
+        0.12773744121766228,
+        -0.9918080187774064,
+        6.073072577822144e-17,
+        197.17168726897611,
+        0.0,
+        6.123233995736766e-17,
+        1.0,
+        306.489990234375,
+        -0.9918080187774064,
+        -0.12773744121766228,
+        7.821662425924166e-18,
+        35.34579097126043
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\compressor_mount.obj",
+      "model_id": "0a3eac56-dd9a-4874-8877-5b2589bc8c53",
+      "in_bounds": true,
+      "matrix": [
+        -1.0,
+        -1.2246467991473532e-16,
+        0.0,
+        59.57574844207031,
+        1.2246467991473532e-16,
+        -1.0,
+        0.0,
+        306.88134766183595,
+        0.0,
+        0.0,
+        1.0,
+        0.10662460327148438
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_2.obj",
+      "model_id": "af8f4c8a-9709-47a9-aa3e-534e1b0b08d1",
+      "in_bounds": true,
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        42.89300537109375,
+        0.0,
+        1.0,
+        0.0,
+        96.03900146484375,
+        0.0,
+        0.0,
+        1.0,
+        9.19930648803711
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_3mm_hole.obj",
+      "model_id": "c69ab68b-c568-43ef-bf06-88054f75ca86",
+      "in_bounds": true,
+      "matrix": [
+        -6.123233995736766e-17,
+        1.0,
+        1.2246467991473532e-16,
+        131.54429244995117,
+        1.0,
+        6.123233995736766e-17,
+        0.0,
+        64.08800506591797,
+        -7.498798913309288e-33,
+        1.2246467991473532e-16,
+        -1.0,
+        42.61880111363281
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\valve_cover.obj",
+      "model_id": "edd8dc42-f1b3-4f1c-810f-61df4c31170d",
+      "in_bounds": true,
+      "matrix": [
+        -6.123233995736766e-17,
+        -7.498798913309288e-33,
+        -1.0,
+        329.2859783169922,
+        1.2246467991473532e-16,
+        -1.0,
+        0.0,
+        283.207000726875,
+        -1.0,
+        -1.2246467991473532e-16,
+        6.123233995736766e-17,
+        92.94431305004883
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\head_ported.obj",
+      "model_id": "20b177d5-90c4-4e74-8aaf-7e7ed0fb8509",
+      "in_bounds": true,
+      "matrix": [
+        -6.123233995736766e-17,
+        -1.0,
+        1.2246467991473532e-16,
+        319.4709968630078,
+        -1.0,
+        6.123233995736766e-17,
+        0.0,
+        77.49401091976564,
+        -7.498798913309288e-33,
+        -1.2246467991473532e-16,
+        -1.0,
+        108.55331040038087
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spacer.obj",
+      "model_id": "1de4c752-1220-4407-8be9-cd4663efcaf0",
+      "in_bounds": true,
+      "matrix": [
+        -0.6473824037317008,
+        -0.762165351704317,
+        1.2246467991473323e-16,
+        258.84367112060926,
+        -0.7621653517043039,
+        0.6473824037316896,
+        1.852941150690415e-07,
+        95.40142100343346,
+        -1.4122475445961768e-07,
+        1.199561495173961e-07,
+        -0.9999999999999828,
+        9.734890339977238
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\camshaft2.obj",
+      "model_id": "89d8f33d-40f5-49ac-ae7b-8607d2931bf6",
+      "in_bounds": true,
+      "matrix": [
+        -0.9641680871184602,
+        -0.26529129443569055,
+        0.000654888513336393,
+        331.8979797329223,
+        0.013256692669589181,
+        -0.05064497320878919,
+        -0.9986287332077648,
+        197.0260095012211,
+        0.26496067610457447,
+        -0.9628372737827077,
+        0.05234715209913539,
+        14.653291208596762
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\gears_helical_16.obj",
+      "model_id": "7c1010dc-5214-49ca-bb1d-6c34804e3546",
+      "in_bounds": true,
+      "matrix": [
+        6.123233995736766e-17,
+        1.0,
+        0.0,
+        178.03869915008545,
+        -1.0,
+        6.123233995736766e-17,
+        0.0,
+        191.17729950893556,
+        0.0,
+        0.0,
+        1.0,
+        8.229305267333984
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\exhaust_valves.obj",
+      "model_id": "0f23d526-ce19-4524-9dc9-4bf3438ac180",
+      "in_bounds": true,
+      "matrix": [
+        -6.123233995736766e-17,
+        1.0,
+        1.2246467991473532e-16,
+        313.99757385253906,
+        1.0,
+        6.123233995736766e-17,
+        0.0,
+        55.987464904785156,
+        -7.498798913309288e-33,
+        1.2246467991473532e-16,
+        -1.0,
+        2.90169906441406
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_manifold_lower.obj",
+      "model_id": "0193fea5-edb8-451d-b1ab-db79be3ccb24",
+      "in_bounds": true,
+      "matrix": [
+        0.9999962668863359,
+        0.0027324021689592915,
+        1.3848437478364265e-05,
+        12.754991159481591,
+        0.0027323998410041643,
+        -0.9999962533062687,
+        0.00016542228936697,
+        326.2209999407009,
+        1.4300385814770897e-05,
+        -0.00016538383235839717,
+        -0.9999999862218434,
+        83.1975367845692
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+      "model_id": "4e0e1e12-213d-472d-b437-c980465e7a31",
+      "in_bounds": true,
+      "matrix": [
+        -0.7247757408457112,
+        0.6889848514165972,
+        0.0,
+        206.51243415123884,
+        -0.6889848514165972,
+        -0.7247757408457112,
+        0.0,
+        296.19635109641285,
+        0.0,
+        0.0,
+        1.0,
+        0.3958091735839844
+      ],
+      "bin": 0
+    },
+    {
+      "input": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\oil_cap.obj",
+      "model_id": "f14d8389-7fd4-4f37-93aa-a04083add9c3",
+      "in_bounds": true,
+      "matrix": [
+        0.8659934440824195,
+        0.500055351742454,
+        1.2246467991473512e-16,
+        241.63959265008012,
+        0.5000553517424531,
+        -0.8659934440824181,
+        -5.757318386848714e-08,
+        19.772683774494396,
+        -2.87897786042357e-08,
+        4.985799984630069e-08,
+        -0.9999999999999983,
+        6.840298098139071
+      ],
+      "bin": 0
+    }
+  ],
+  "shift": [
+    165.0,
+    165.0,
+    -3.814697265625e-06
+  ]
+}

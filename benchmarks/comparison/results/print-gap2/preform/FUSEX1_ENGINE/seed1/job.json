@@ -1,0 +1,31 @@
+{
+  "solver": "preform",
+  "instance": "FUSEX1_ENGINE",
+  "seed": 1,
+  "budget_s": 0.0,
+  "workers": 4,
+  "extra": [
+    "--spacing",
+    "2"
+  ],
+  "gap_rel": null,
+  "lane": "host",
+  "command": [
+    "D:\\3d-packing-core\\benchmarks\\comparison\\.venv\\Scripts\\python.exe",
+    "D:\\3d-packing-core\\benchmarks\\comparison\\harness\\preform_run.py",
+    "--instance",
+    "print/FUSEX1_ENGINE.json",
+    "--machine",
+    "Fuse X1",
+    "--seed",
+    "1",
+    "--out",
+    "D:\\3d-packing-core\\benchmarks\\comparison\\results\\print-gap2\\preform\\FUSEX1_ENGINE\\seed1",
+    "--spacing",
+    "2"
+  ],
+  "started": "2026-11-28T18:20:00+01:00",
+  "wall_s": 456.984,
+  "finished": "2026-11-28T18:27:37+01:00",
+  "exit": 0
+}

@@ -1,0 +1,21 @@
+{
+  "instance": "/tmp/bench/data/strip/LAMAS_2022_CHESS.json",
+  "target_height": 159.7884852796515,
+  "seconds": 99.0,
+  "seed": 6,
+  "gap": 0.0005,
+  "exit": 0,
+  "success": true,
+  "achieved_height": 159.7884852796515,
+  "wall_s": 35.818816158000004,
+  "search_seconds": 35.751843891,
+  "baseline_seconds": 19.800104009,
+  "preparation_seconds": 0.006030411,
+  "iterations": 11257,
+  "restarts": 0,
+  "bin_count": 1,
+  "stderr": "",
+  "items": 32,
+  "tuning_env": {},
+  "packer_version": "3D Packing Solver v0.0.5"
+}

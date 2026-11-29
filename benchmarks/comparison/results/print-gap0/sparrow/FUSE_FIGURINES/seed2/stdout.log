@@ -1,0 +1,2262 @@
+Alpha wrapping took: 1690ms - Reduced size from 96966 triangles to 1768
+Alpha wrapping took: 0ms - Reduced size from 96966 triangles to 1768
+Alpha wrapping took: 0ms - Reduced size from 96966 triangles to 1768
+Alpha wrapping took: 0ms - Reduced size from 96966 triangles to 1768
+Alpha wrapping took: 0ms - Reduced size from 96966 triangles to 1768
+Alpha wrapping took: 0ms - Reduced size from 96966 triangles to 1768
+Alpha wrapping took: 0ms - Reduced size from 96966 triangles to 1768
+Alpha wrapping took: 0ms - Reduced size from 96966 triangles to 1768
+Alpha wrapping took: 356ms - Reduced size from 5856 triangles to 1956
+Alpha wrapping took: 0ms - Reduced size from 5856 triangles to 1956
+Alpha wrapping took: 0ms - Reduced size from 5856 triangles to 1956
+Alpha wrapping took: 0ms - Reduced size from 5856 triangles to 1956
+Alpha wrapping took: 0ms - Reduced size from 5856 triangles to 1956
+Alpha wrapping took: 0ms - Reduced size from 5856 triangles to 1956
+Alpha wrapping took: 0ms - Reduced size from 5856 triangles to 1956
+Alpha wrapping took: 0ms - Reduced size from 5856 triangles to 1956
+Alpha wrapping took: 1127ms - Reduced size from 69451 triangles to 1910
+Alpha wrapping took: 0ms - Reduced size from 69451 triangles to 1910
+Alpha wrapping took: 0ms - Reduced size from 69451 triangles to 1910
+Alpha wrapping took: 0ms - Reduced size from 69451 triangles to 1910
+Alpha wrapping took: 0ms - Reduced size from 69451 triangles to 1910
+Alpha wrapping took: 0ms - Reduced size from 69451 triangles to 1910
+Alpha wrapping took: 0ms - Reduced size from 69451 triangles to 1910
+Alpha wrapping took: 0ms - Reduced size from 69451 triangles to 1910
+Creating solution took 4243ms
+Found feasible solution with height 726.113 (1)
+
+Found feasible solution during exploration with height 726.113 (1) after 5631ms
+
+Found feasible solution with height 722.482 (0)
+
+Found feasible solution during exploration with height 722.482 (0) after 5754ms
+
+Found feasible solution with height 718.87 (1)
+
+Found feasible solution during exploration with height 718.87 (1) after 5904ms
+
+Found feasible solution with height 715.276 (1)
+
+Found feasible solution during exploration with height 715.276 (1) after 5980ms
+
+Found feasible solution with height 711.699 (1)
+
+Found feasible solution during exploration with height 711.699 (1) after 6065ms
+
+Found feasible solution with height 708.141 (1)
+
+Found feasible solution during exploration with height 708.141 (1) after 6143ms
+
+Found feasible solution with height 704.6 (1)
+
+Found feasible solution during exploration with height 704.6 (1) after 6196ms
+
+Found feasible solution with height 701.077 (1)
+
+Found feasible solution during exploration with height 701.077 (1) after 6247ms
+
+Found feasible solution with height 697.572 (1)
+
+Found feasible solution during exploration with height 697.572 (1) after 6301ms
+
+Found feasible solution with height 694.084 (1)
+
+Found feasible solution during exploration with height 694.084 (1) after 6355ms
+
+Found feasible solution with height 690.614 (1)
+
+Found feasible solution during exploration with height 690.614 (1) after 6407ms
+
+Found feasible solution with height 687.16 (1)
+
+Found feasible solution during exploration with height 687.16 (1) after 6463ms
+
+Found feasible solution with height 683.725 (1)
+
+Found feasible solution during exploration with height 683.725 (1) after 6532ms
+
+Found feasible solution with height 680.306 (1)
+
+Found feasible solution during exploration with height 680.306 (1) after 6624ms
+
+Found feasible solution with height 676.904 (1)
+
+Found feasible solution during exploration with height 676.904 (1) after 6696ms
+
+Found feasible solution with height 673.52 (1)
+
+Found feasible solution during exploration with height 673.52 (1) after 6753ms
+
+Found feasible solution with height 670.152 (1)
+
+Found feasible solution during exploration with height 670.152 (1) after 6816ms
+
+Found feasible solution with height 666.802 (1)
+
+Found feasible solution during exploration with height 666.802 (1) after 6888ms
+
+Found feasible solution with height 663.468 (1)
+
+Found feasible solution during exploration with height 663.468 (1) after 6963ms
+
+Found feasible solution with height 660.15 (1)
+
+Found feasible solution during exploration with height 660.15 (1) after 7041ms
+
+Found feasible solution with height 656.85 (1)
+
+Found feasible solution during exploration with height 656.85 (1) after 7093ms
+
+Found feasible solution with height 653.565 (1)
+
+Found feasible solution during exploration with height 653.565 (1) after 7147ms
+
+Found feasible solution with height 650.297 (1)
+
+Found feasible solution during exploration with height 650.297 (1) after 7202ms
+
+Found feasible solution with height 647.046 (1)
+
+Found feasible solution during exploration with height 647.046 (1) after 7275ms
+
+Found feasible solution with height 643.811 (1)
+
+Found feasible solution during exploration with height 643.811 (1) after 7346ms
+
+Found feasible solution with height 640.592 (1)
+
+Found feasible solution during exploration with height 640.592 (1) after 7411ms
+
+Found feasible solution with height 637.389 (1)
+
+Found feasible solution during exploration with height 637.389 (1) after 7467ms
+
+Found feasible solution with height 634.202 (1)
+
+Found feasible solution during exploration with height 634.202 (1) after 7529ms
+
+Found feasible solution with height 631.031 (1)
+
+Found feasible solution during exploration with height 631.031 (1) after 7615ms
+
+Found feasible solution with height 627.876 (1)
+
+Found feasible solution during exploration with height 627.876 (1) after 7680ms
+
+Found feasible solution with height 624.736 (1)
+
+Found feasible solution during exploration with height 624.736 (1) after 7742ms
+
+Found feasible solution with height 621.613 (1)
+
+Found feasible solution during exploration with height 621.613 (1) after 7819ms
+
+Found feasible solution with height 618.505 (1)
+
+Found feasible solution during exploration with height 618.505 (1) after 7890ms
+
+Found feasible solution with height 615.412 (1)
+
+Found feasible solution during exploration with height 615.412 (1) after 7957ms
+
+Found feasible solution with height 612.335 (1)
+
+Found feasible solution during exploration with height 612.335 (1) after 8032ms
+
+Found feasible solution with height 609.273 (1)
+
+Found feasible solution during exploration with height 609.273 (1) after 8085ms
+
+Found feasible solution with height 606.227 (1)
+
+Found feasible solution during exploration with height 606.227 (1) after 8153ms
+
+Found feasible solution with height 603.196 (1)
+
+Found feasible solution during exploration with height 603.196 (1) after 8219ms
+
+Found feasible solution with height 600.18 (1)
+
+Found feasible solution during exploration with height 600.18 (1) after 8287ms
+
+Found feasible solution with height 597.179 (1)
+
+Found feasible solution during exploration with height 597.179 (1) after 8353ms
+
+Found feasible solution with height 594.193 (1)
+
+Found feasible solution during exploration with height 594.193 (1) after 8422ms
+
+Found feasible solution with height 591.222 (1)
+
+Found feasible solution during exploration with height 591.222 (1) after 8495ms
+
+Found feasible solution with height 588.266 (1)
+
+Found feasible solution during exploration with height 588.266 (1) after 8577ms
+
+Found feasible solution with height 585.325 (1)
+
+Found feasible solution during exploration with height 585.325 (1) after 8674ms
+
+Found feasible solution with height 582.398 (1)
+
+Found feasible solution during exploration with height 582.398 (1) after 8741ms
+
+Found feasible solution with height 579.486 (1)
+
+Found feasible solution during exploration with height 579.486 (1) after 8845ms
+
+Found feasible solution with height 576.589 (1)
+
+Found feasible solution during exploration with height 576.589 (1) after 8943ms
+
+Found feasible solution with height 573.706 (1)
+
+Found feasible solution during exploration with height 573.706 (1) after 9011ms
+
+Found feasible solution with height 570.837 (1)
+
+Found feasible solution during exploration with height 570.837 (1) after 9098ms
+
+Found feasible solution with height 567.983 (1)
+
+Found feasible solution during exploration with height 567.983 (1) after 9166ms
+
+Found feasible solution with height 565.143 (1)
+
+Found feasible solution during exploration with height 565.143 (1) after 9229ms
+
+Found feasible solution with height 562.317 (1)
+
+Found feasible solution during exploration with height 562.317 (1) after 9291ms
+
+Found feasible solution with height 559.506 (1)
+
+Found feasible solution during exploration with height 559.506 (1) after 9349ms
+
+Found feasible solution with height 556.708 (1)
+
+Found feasible solution during exploration with height 556.708 (1) after 9414ms
+
+Found feasible solution with height 553.925 (1)
+
+Found feasible solution during exploration with height 553.925 (1) after 9472ms
+
+Found feasible solution with height 551.155 (1)
+
+Found feasible solution during exploration with height 551.155 (1) after 9532ms
+
+Found feasible solution with height 548.399 (1)
+
+Found feasible solution during exploration with height 548.399 (1) after 9614ms
+
+Found feasible solution with height 545.657 (1)
+
+Found feasible solution during exploration with height 545.657 (1) after 9687ms
+
+Found feasible solution with height 542.929 (1)
+
+Found feasible solution during exploration with height 542.929 (1) after 9771ms
+
+Found feasible solution with height 540.214 (1)
+
+Found feasible solution during exploration with height 540.214 (1) after 9828ms
+
+Found feasible solution with height 537.513 (1)
+
+Found feasible solution during exploration with height 537.513 (1) after 9904ms
+
+Found feasible solution with height 534.826 (1)
+
+Found feasible solution during exploration with height 534.826 (1) after 9973ms
+
+Found feasible solution with height 532.152 (1)
+
+Found feasible solution during exploration with height 532.152 (1) after 10055ms
+
+Found feasible solution with height 529.491 (1)
+
+Found feasible solution during exploration with height 529.491 (1) after 10129ms
+
+Found feasible solution with height 526.843 (1)
+
+Found feasible solution during exploration with height 526.843 (1) after 10202ms
+
+Found feasible solution with height 524.209 (1)
+
+Found feasible solution during exploration with height 524.209 (1) after 10312ms
+
+Found feasible solution with height 521.588 (1)
+
+Found feasible solution during exploration with height 521.588 (1) after 10372ms
+
+Found feasible solution with height 518.98 (1)
+
+Found feasible solution during exploration with height 518.98 (1) after 10488ms
+
+Found feasible solution with height 516.385 (1)
+
+Found feasible solution during exploration with height 516.385 (1) after 10617ms
+
+Found feasible solution with height 513.803 (1)
+
+Found feasible solution during exploration with height 513.803 (1) after 10689ms
+
+Found feasible solution with height 511.234 (1)
+
+Found feasible solution during exploration with height 511.234 (1) after 10766ms
+
+Found feasible solution with height 508.678 (1)
+
+Found feasible solution during exploration with height 508.678 (1) after 10872ms
+
+Found feasible solution with height 506.135 (1)
+
+Found feasible solution during exploration with height 506.135 (1) after 11006ms
+
+Found feasible solution with height 503.604 (1)
+
+Found feasible solution during exploration with height 503.604 (1) after 11143ms
+
+Found feasible solution with height 501.086 (1)
+
+Found feasible solution during exploration with height 501.086 (1) after 11267ms
+
+Found feasible solution with height 498.581 (1)
+
+Found feasible solution during exploration with height 498.581 (1) after 11347ms
+
+Found feasible solution with height 496.088 (1)
+
+Found feasible solution during exploration with height 496.088 (1) after 11456ms
+
+Found feasible solution with height 493.607 (1)
+
+Found feasible solution during exploration with height 493.607 (1) after 11542ms
+
+Found feasible solution with height 491.139 (1)
+
+Found feasible solution during exploration with height 491.139 (1) after 11670ms
+
+Found feasible solution with height 488.684 (1)
+
+Found feasible solution during exploration with height 488.684 (1) after 11792ms
+
+Found feasible solution with height 486.24 (1)
+
+Found feasible solution during exploration with height 486.24 (1) after 11875ms
+
+Found feasible solution with height 483.809 (1)
+
+Found feasible solution during exploration with height 483.809 (1) after 11940ms
+
+Found feasible solution with height 481.39 (1)
+
+Found feasible solution during exploration with height 481.39 (1) after 12021ms
+
+Found feasible solution with height 478.983 (1)
+
+Found feasible solution during exploration with height 478.983 (1) after 12141ms
+
+Found feasible solution with height 476.588 (1)
+
+Found feasible solution during exploration with height 476.588 (1) after 12216ms
+
+Found feasible solution with height 474.205 (1)
+
+Found feasible solution during exploration with height 474.205 (1) after 12296ms
+
+Found feasible solution with height 471.834 (1)
+
+Found feasible solution during exploration with height 471.834 (1) after 12362ms
+
+Found feasible solution with height 469.475 (1)
+
+Found feasible solution during exploration with height 469.475 (1) after 12458ms
+
+Found feasible solution with height 467.128 (1)
+
+Found feasible solution during exploration with height 467.128 (1) after 12571ms
+
+Found feasible solution with height 464.792 (1)
+
+Found feasible solution during exploration with height 464.792 (1) after 12644ms
+
+Found feasible solution with height 462.468 (1)
+
+Found feasible solution during exploration with height 462.468 (1) after 12720ms
+
+Found feasible solution with height 460.156 (1)
+
+Found feasible solution during exploration with height 460.156 (1) after 12796ms
+
+Found feasible solution with height 457.855 (1)
+
+Found feasible solution during exploration with height 457.855 (1) after 12867ms
+
+Found feasible solution with height 455.566 (1)
+
+Found feasible solution during exploration with height 455.566 (1) after 12933ms
+
+Found feasible solution with height 453.288 (1)
+
+Found feasible solution during exploration with height 453.288 (1) after 12996ms
+
+Found feasible solution with height 451.021 (1)
+
+Found feasible solution during exploration with height 451.021 (1) after 13055ms
+
+Found feasible solution with height 448.766 (1)
+
+Found feasible solution during exploration with height 448.766 (1) after 13124ms
+
+Found feasible solution with height 446.522 (1)
+
+Found feasible solution during exploration with height 446.522 (1) after 13195ms
+
+Found feasible solution with height 444.29 (1)
+
+Found feasible solution during exploration with height 444.29 (1) after 13272ms
+
+Found feasible solution with height 442.068 (1)
+
+Found feasible solution during exploration with height 442.068 (1) after 13357ms
+
+Found feasible solution with height 439.858 (1)
+
+Found feasible solution during exploration with height 439.858 (1) after 13499ms
+
+Found feasible solution with height 437.659 (1)
+
+Found feasible solution during exploration with height 437.659 (1) after 13660ms
+
+Found feasible solution with height 435.47 (1)
+
+Found feasible solution during exploration with height 435.47 (1) after 13826ms
+
+Found feasible solution with height 433.293 (1)
+
+Found feasible solution during exploration with height 433.293 (1) after 13973ms
+
+Found feasible solution with height 431.127 (1)
+
+Found feasible solution during exploration with height 431.127 (1) after 14118ms
+
+Found feasible solution with height 428.971 (1)
+
+Found feasible solution during exploration with height 428.971 (1) after 14251ms
+
+Found feasible solution with height 426.826 (1)
+
+Found feasible solution during exploration with height 426.826 (1) after 14355ms
+
+Found feasible solution with height 424.692 (1)
+
+Found feasible solution during exploration with height 424.692 (1) after 14466ms
+
+Found feasible solution with height 422.569 (1)
+
+Found feasible solution during exploration with height 422.569 (1) after 14614ms
+
+Found feasible solution with height 420.456 (1)
+
+Found feasible solution during exploration with height 420.456 (1) after 14744ms
+
+Found feasible solution with height 418.353 (1)
+
+Found feasible solution during exploration with height 418.353 (1) after 14898ms
+
+Found feasible solution with height 416.262 (1)
+
+Found feasible solution during exploration with height 416.262 (1) after 15006ms
+
+Found feasible solution with height 414.18 (1)
+
+Found feasible solution during exploration with height 414.18 (1) after 15141ms
+
+Found feasible solution with height 412.109 (1)
+
+Found feasible solution during exploration with height 412.109 (1) after 15243ms
+
+Found feasible solution with height 410.049 (1)
+
+Found feasible solution during exploration with height 410.049 (1) after 15363ms
+
+Found feasible solution with height 407.999 (1)
+
+Found feasible solution during exploration with height 407.999 (1) after 15471ms
+
+Found feasible solution with height 405.959 (1)
+
+Found feasible solution during exploration with height 405.959 (1) after 15579ms
+
+Found feasible solution with height 403.929 (1)
+
+Found feasible solution during exploration with height 403.929 (1) after 15688ms
+
+Found feasible solution with height 401.909 (1)
+
+Found feasible solution during exploration with height 401.909 (1) after 15838ms
+
+Found feasible solution with height 399.9 (1)
+
+Found feasible solution during exploration with height 399.9 (1) after 15998ms
+
+Found feasible solution with height 397.9 (1)
+
+Found feasible solution during exploration with height 397.9 (1) after 16143ms
+
+Found feasible solution with height 395.911 (1)
+
+Found feasible solution during exploration with height 395.911 (1) after 16272ms
+
+Found feasible solution with height 393.931 (1)
+
+Found feasible solution during exploration with height 393.931 (1) after 16393ms
+
+Found feasible solution with height 391.962 (1)
+
+Found feasible solution during exploration with height 391.962 (1) after 16530ms
+
+Found feasible solution with height 390.002 (1)
+
+Found feasible solution during exploration with height 390.002 (1) after 16680ms
+
+Found feasible solution with height 388.052 (1)
+
+Found feasible solution during exploration with height 388.052 (1) after 16835ms
+
+Found feasible solution with height 386.111 (1)
+
+Found feasible solution during exploration with height 386.111 (1) after 16997ms
+
+Found feasible solution with height 384.181 (1)
+
+Found feasible solution during exploration with height 384.181 (1) after 17126ms
+
+Found feasible solution with height 382.26 (1)
+
+Found feasible solution during exploration with height 382.26 (1) after 17309ms
+
+Found feasible solution with height 380.349 (1)
+
+Found feasible solution during exploration with height 380.349 (1) after 17450ms
+
+Found feasible solution with height 378.447 (1)
+
+Found feasible solution during exploration with height 378.447 (1) after 17613ms
+
+Found feasible solution with height 376.555 (1)
+
+Found feasible solution during exploration with height 376.555 (1) after 17826ms
+
+Found feasible solution with height 374.672 (1)
+
+Found feasible solution during exploration with height 374.672 (1) after 17986ms
+
+Found feasible solution with height 372.799 (1)
+
+Found feasible solution during exploration with height 372.799 (1) after 18122ms
+
+Found feasible solution with height 370.935 (1)
+
+Found feasible solution during exploration with height 370.935 (1) after 18262ms
+
+Found feasible solution with height 369.08 (1)
+
+Found feasible solution during exploration with height 369.08 (1) after 18434ms
+
+Found feasible solution with height 367.235 (1)
+
+Found feasible solution during exploration with height 367.235 (1) after 18605ms
+
+Found feasible solution with height 365.398 (1)
+
+Found feasible solution during exploration with height 365.398 (1) after 18782ms
+
+Found feasible solution with height 363.571 (1)
+
+Found feasible solution during exploration with height 363.571 (1) after 18998ms
+
+Found feasible solution with height 361.754 (1)
+
+Found feasible solution during exploration with height 361.754 (1) after 19149ms
+
+Found feasible solution with height 359.945 (1)
+
+Found feasible solution during exploration with height 359.945 (1) after 19358ms
+
+Found feasible solution with height 358.145 (1)
+
+Found feasible solution during exploration with height 358.145 (1) after 19527ms
+
+Found feasible solution with height 356.354 (0)
+
+Found feasible solution during exploration with height 356.354 (0) after 19637ms
+
+Found feasible solution with height 354.573 (1)
+
+Found feasible solution during exploration with height 354.573 (1) after 19852ms
+
+Found feasible solution with height 352.8 (1)
+
+Found feasible solution during exploration with height 352.8 (1) after 19995ms
+
+Found feasible solution with height 351.036 (1)
+
+Found feasible solution during exploration with height 351.036 (1) after 20143ms
+
+Found feasible solution with height 349.281 (1)
+
+Found feasible solution during exploration with height 349.281 (1) after 20316ms
+
+Found feasible solution with height 347.534 (1)
+
+Found feasible solution during exploration with height 347.534 (1) after 20459ms
+
+Found feasible solution with height 345.796 (1)
+
+Found feasible solution during exploration with height 345.796 (1) after 20678ms
+
+Found feasible solution with height 344.067 (1)
+
+Found feasible solution during exploration with height 344.067 (1) after 20822ms
+
+Found feasible solution with height 342.347 (1)
+
+Found feasible solution during exploration with height 342.347 (1) after 20990ms
+
+Found feasible solution with height 340.635 (1)
+
+Found feasible solution during exploration with height 340.635 (1) after 21141ms
+
+Found feasible solution with height 338.932 (1)
+
+Found feasible solution during exploration with height 338.932 (1) after 21289ms
+
+Found feasible solution with height 337.238 (1)
+
+Found feasible solution during exploration with height 337.238 (1) after 21429ms
+
+Found feasible solution with height 335.551 (1)
+
+Found feasible solution during exploration with height 335.551 (1) after 21620ms
+
+Found feasible solution with height 333.874 (1)
+
+Found feasible solution during exploration with height 333.874 (1) after 21772ms
+
+Found feasible solution with height 332.204 (1)
+
+Found feasible solution during exploration with height 332.204 (1) after 21945ms
+
+Found feasible solution with height 330.543 (1)
+
+Found feasible solution during exploration with height 330.543 (1) after 22186ms
+
+Found feasible solution with height 328.891 (1)
+
+Found feasible solution during exploration with height 328.891 (1) after 22352ms
+
+Found feasible solution with height 327.246 (1)
+
+Found feasible solution during exploration with height 327.246 (1) after 22625ms
+
+Found feasible solution with height 325.61 (1)
+
+Found feasible solution during exploration with height 325.61 (1) after 22844ms
+
+Found feasible solution with height 323.982 (1)
+
+Found feasible solution during exploration with height 323.982 (1) after 23010ms
+
+Found feasible solution with height 322.362 (1)
+
+Found feasible solution during exploration with height 322.362 (1) after 23219ms
+
+Found feasible solution with height 320.75 (1)
+
+Found feasible solution during exploration with height 320.75 (1) after 23382ms
+
+Found feasible solution with height 319.146 (1)
+
+Found feasible solution during exploration with height 319.146 (1) after 23545ms
+
+Found feasible solution with height 317.551 (1)
+
+Found feasible solution during exploration with height 317.551 (1) after 23774ms
+
+Found feasible solution with height 315.963 (1)
+
+Found feasible solution during exploration with height 315.963 (1) after 23982ms
+
+Found feasible solution with height 314.383 (1)
+
+Found feasible solution during exploration with height 314.383 (1) after 24220ms
+
+Found feasible solution with height 312.811 (1)
+
+Found feasible solution during exploration with height 312.811 (1) after 24420ms
+
+Found feasible solution with height 311.247 (1)
+
+Found feasible solution during exploration with height 311.247 (1) after 24592ms
+
+Found feasible solution with height 309.691 (1)
+
+Found feasible solution during exploration with height 309.691 (1) after 24775ms
+
+Found feasible solution with height 308.142 (1)
+
+Found feasible solution during exploration with height 308.142 (1) after 24968ms
+
+Found feasible solution with height 306.602 (1)
+
+Found feasible solution during exploration with height 306.602 (1) after 25157ms
+
+Found feasible solution with height 305.069 (1)
+
+Found feasible solution during exploration with height 305.069 (1) after 25407ms
+
+Found feasible solution with height 303.543 (1)
+
+Found feasible solution during exploration with height 303.543 (1) after 25777ms
+
+Found feasible solution with height 302.026 (1)
+
+Found feasible solution during exploration with height 302.026 (1) after 26098ms
+
+Found feasible solution with height 300.515 (1)
+
+Found feasible solution during exploration with height 300.515 (1) after 26389ms
+
+Found feasible solution with height 299.013 (1)
+
+Found feasible solution during exploration with height 299.013 (1) after 26688ms
+
+Found feasible solution with height 297.518 (1)
+
+Found feasible solution during exploration with height 297.518 (1) after 26934ms
+
+Found feasible solution with height 296.03 (1)
+
+Found feasible solution during exploration with height 296.03 (1) after 27172ms
+
+Found feasible solution with height 294.55 (1)
+
+Found feasible solution during exploration with height 294.55 (1) after 27474ms
+
+Found feasible solution with height 293.077 (1)
+
+Found feasible solution during exploration with height 293.077 (1) after 27717ms
+
+Found feasible solution with height 291.612 (1)
+
+Found feasible solution during exploration with height 291.612 (1) after 27975ms
+
+Found feasible solution with height 290.154 (1)
+
+Found feasible solution during exploration with height 290.154 (1) after 28251ms
+
+Found feasible solution with height 288.703 (1)
+
+Found feasible solution during exploration with height 288.703 (1) after 28503ms
+
+Found feasible solution with height 287.26 (1)
+
+Found feasible solution during exploration with height 287.26 (1) after 28767ms
+
+Found feasible solution with height 285.823 (0)
+
+Found feasible solution during exploration with height 285.823 (0) after 29023ms
+
+Found feasible solution with height 284.394 (1)
+
+Found feasible solution during exploration with height 284.394 (1) after 29295ms
+
+Found feasible solution with height 282.972 (1)
+
+Found feasible solution during exploration with height 282.972 (1) after 29580ms
+
+Found feasible solution with height 281.557 (1)
+
+Found feasible solution during exploration with height 281.557 (1) after 29824ms
+
+Found feasible solution with height 280.15 (1)
+
+Found feasible solution during exploration with height 280.15 (1) after 30039ms
+
+Found feasible solution with height 278.749 (0)
+
+Found feasible solution during exploration with height 278.749 (0) after 30240ms
+
+Found feasible solution with height 277.355 (1)
+
+Found feasible solution during exploration with height 277.355 (1) after 30477ms
+
+Found feasible solution with height 275.968 (1)
+
+Found feasible solution during exploration with height 275.968 (1) after 30743ms
+
+Found feasible solution with height 274.588 (1)
+
+Found feasible solution during exploration with height 274.588 (1) after 30971ms
+
+Found feasible solution with height 273.216 (1)
+
+Found feasible solution during exploration with height 273.216 (1) after 31221ms
+
+Found feasible solution with height 271.849 (1)
+
+Found feasible solution during exploration with height 271.849 (1) after 31411ms
+
+Found feasible solution with height 270.49 (1)
+
+Found feasible solution during exploration with height 270.49 (1) after 31659ms
+
+Found feasible solution with height 269.138 (0)
+
+Found feasible solution during exploration with height 269.138 (0) after 31838ms
+
+Found feasible solution with height 267.792 (1)
+
+Found feasible solution during exploration with height 267.792 (1) after 32107ms
+
+Found feasible solution with height 266.453 (1)
+
+Found feasible solution during exploration with height 266.453 (1) after 32342ms
+
+Found feasible solution with height 265.121 (1)
+
+Found feasible solution during exploration with height 265.121 (1) after 32661ms
+
+Found feasible solution with height 263.795 (1)
+
+Found feasible solution during exploration with height 263.795 (1) after 32995ms
+
+Found feasible solution with height 262.476 (1)
+
+Found feasible solution during exploration with height 262.476 (1) after 33228ms
+
+Found feasible solution with height 261.164 (1)
+
+Found feasible solution during exploration with height 261.164 (1) after 33522ms
+
+Found feasible solution with height 259.858 (1)
+
+Found feasible solution during exploration with height 259.858 (1) after 33836ms
+
+Found feasible solution with height 258.559 (1)
+
+Found feasible solution during exploration with height 258.559 (1) after 34311ms
+
+Found feasible solution with height 257.266 (1)
+
+Found feasible solution during exploration with height 257.266 (1) after 34686ms
+
+Found feasible solution with height 255.98 (1)
+
+Found feasible solution during exploration with height 255.98 (1) after 34960ms
+
+Found feasible solution with height 254.7 (1)
+
+Found feasible solution during exploration with height 254.7 (1) after 35183ms
+
+Found feasible solution with height 253.426 (1)
+
+Found feasible solution during exploration with height 253.426 (1) after 35548ms
+
+Found feasible solution with height 252.159 (1)
+
+Found feasible solution during exploration with height 252.159 (1) after 35868ms
+
+Found feasible solution with height 250.898 (1)
+
+Found feasible solution during exploration with height 250.898 (1) after 36250ms
+
+Found feasible solution with height 249.644 (1)
+
+Found feasible solution during exploration with height 249.644 (1) after 36505ms
+
+Found feasible solution with height 248.396 (1)
+
+Found feasible solution during exploration with height 248.396 (1) after 36735ms
+
+Found feasible solution with height 247.154 (1)
+
+Found feasible solution during exploration with height 247.154 (1) after 37045ms
+
+Found feasible solution with height 245.918 (1)
+
+Found feasible solution during exploration with height 245.918 (1) after 37362ms
+
+Found feasible solution with height 244.688 (0)
+
+Found feasible solution during exploration with height 244.688 (0) after 37541ms
+
+Found feasible solution with height 243.465 (0)
+
+Found feasible solution during exploration with height 243.465 (0) after 37712ms
+
+Found feasible solution with height 242.248 (0)
+
+Found feasible solution during exploration with height 242.248 (0) after 37890ms
+
+Found feasible solution with height 241.036 (0)
+
+Found feasible solution during exploration with height 241.036 (0) after 38085ms
+
+Found feasible solution with height 239.831 (1)
+
+Found feasible solution during exploration with height 239.831 (1) after 38359ms
+
+Found feasible solution with height 238.632 (1)
+
+Found feasible solution during exploration with height 238.632 (1) after 38659ms
+
+Found feasible solution with height 237.439 (1)
+
+Found feasible solution during exploration with height 237.439 (1) after 38919ms
+
+Found feasible solution with height 236.252 (1)
+
+Found feasible solution during exploration with height 236.252 (1) after 39200ms
+
+Found feasible solution with height 235.07 (1)
+
+Found feasible solution during exploration with height 235.07 (1) after 39480ms
+
+Found feasible solution with height 233.895 (1)
+
+Found feasible solution during exploration with height 233.895 (1) after 39719ms
+
+Found feasible solution with height 232.726 (1)
+
+Found feasible solution during exploration with height 232.726 (1) after 40019ms
+
+Found feasible solution with height 231.562 (1)
+
+Found feasible solution during exploration with height 231.562 (1) after 40326ms
+
+Found feasible solution with height 230.404 (1)
+
+Found feasible solution during exploration with height 230.404 (1) after 40605ms
+
+Found feasible solution with height 229.252 (1)
+
+Found feasible solution during exploration with height 229.252 (1) after 40850ms
+
+Found feasible solution with height 228.106 (1)
+
+Found feasible solution during exploration with height 228.106 (1) after 41077ms
+
+Found feasible solution with height 226.965 (1)
+
+Found feasible solution during exploration with height 226.965 (1) after 41441ms
+
+Found feasible solution with height 225.83 (1)
+
+Found feasible solution during exploration with height 225.83 (1) after 41786ms
+
+Found feasible solution with height 224.701 (1)
+
+Found feasible solution during exploration with height 224.701 (1) after 42085ms
+
+Found feasible solution with height 223.578 (1)
+
+Found feasible solution during exploration with height 223.578 (1) after 42463ms
+
+Found feasible solution with height 222.46 (1)
+
+Found feasible solution during exploration with height 222.46 (1) after 42832ms
+
+Found feasible solution with height 221.348 (1)
+
+Found feasible solution during exploration with height 221.348 (1) after 43113ms
+
+Found feasible solution with height 220.241 (1)
+
+Found feasible solution during exploration with height 220.241 (1) after 43415ms
+
+Found feasible solution with height 219.14 (1)
+
+Found feasible solution during exploration with height 219.14 (1) after 43656ms
+
+Found feasible solution with height 218.044 (1)
+
+Found feasible solution during exploration with height 218.044 (1) after 43895ms
+
+Found feasible solution with height 216.954 (1)
+
+Found feasible solution during exploration with height 216.954 (1) after 44217ms
+
+Found feasible solution with height 215.869 (1)
+
+Found feasible solution during exploration with height 215.869 (1) after 44477ms
+
+Found feasible solution with height 214.79 (1)
+
+Found feasible solution during exploration with height 214.79 (1) after 44791ms
+
+Found feasible solution with height 213.716 (1)
+
+Found feasible solution during exploration with height 213.716 (1) after 45028ms
+
+Found feasible solution with height 212.647 (1)
+
+Found feasible solution during exploration with height 212.647 (1) after 45263ms
+
+Found feasible solution with height 211.584 (1)
+
+Found feasible solution during exploration with height 211.584 (1) after 45510ms
+
+Found feasible solution with height 210.526 (1)
+
+Found feasible solution during exploration with height 210.526 (1) after 45837ms
+
+Found feasible solution with height 209.473 (1)
+
+Found feasible solution during exploration with height 209.473 (1) after 46179ms
+
+Found feasible solution with height 208.426 (1)
+
+Found feasible solution during exploration with height 208.426 (1) after 46462ms
+
+Found feasible solution with height 207.384 (1)
+
+Found feasible solution during exploration with height 207.384 (1) after 46749ms
+
+Found feasible solution with height 206.347 (1)
+
+Found feasible solution during exploration with height 206.347 (1) after 47003ms
+
+Found feasible solution with height 205.315 (1)
+
+Found feasible solution during exploration with height 205.315 (1) after 47326ms
+
+Found feasible solution with height 204.289 (1)
+
+Found feasible solution during exploration with height 204.289 (1) after 47590ms
+
+Found feasible solution with height 203.267 (1)
+
+Found feasible solution during exploration with height 203.267 (1) after 47998ms
+
+Found feasible solution with height 202.251 (1)
+
+Found feasible solution during exploration with height 202.251 (1) after 48231ms
+
+Found feasible solution with height 201.24 (1)
+
+Found feasible solution during exploration with height 201.24 (1) after 48500ms
+
+Found feasible solution with height 200.233 (1)
+
+Found feasible solution during exploration with height 200.233 (1) after 48804ms
+
+Found feasible solution with height 199.232 (1)
+
+Found feasible solution during exploration with height 199.232 (1) after 49064ms
+
+Found feasible solution with height 198.236 (1)
+
+Found feasible solution during exploration with height 198.236 (1) after 49370ms
+
+Found feasible solution with height 197.245 (0)
+
+Found feasible solution during exploration with height 197.245 (0) after 49594ms
+
+Found feasible solution with height 196.259 (1)
+
+Found feasible solution during exploration with height 196.259 (1) after 49983ms
+
+Found feasible solution with height 195.277 (1)
+
+Found feasible solution during exploration with height 195.277 (1) after 50463ms
+
+Found feasible solution with height 194.301 (1)
+
+Found feasible solution during exploration with height 194.301 (1) after 50923ms
+
+Found feasible solution with height 193.33 (1)
+
+Found feasible solution during exploration with height 193.33 (1) after 51241ms
+
+Found feasible solution with height 192.363 (1)
+
+Found feasible solution during exploration with height 192.363 (1) after 51536ms
+
+Found feasible solution with height 191.401 (1)
+
+Found feasible solution during exploration with height 191.401 (1) after 51826ms
+
+Found feasible solution with height 190.444 (1)
+
+Found feasible solution during exploration with height 190.444 (1) after 52064ms
+
+Found feasible solution with height 189.492 (1)
+
+Found feasible solution during exploration with height 189.492 (1) after 52366ms
+
+Found feasible solution with height 188.544 (1)
+
+Found feasible solution during exploration with height 188.544 (1) after 52645ms
+
+Found feasible solution with height 187.602 (1)
+
+Found feasible solution during exploration with height 187.602 (1) after 52929ms
+
+Found feasible solution with height 186.664 (1)
+
+Found feasible solution during exploration with height 186.664 (1) after 53292ms
+
+Found feasible solution with height 185.73 (1)
+
+Found feasible solution during exploration with height 185.73 (1) after 53654ms
+
+Found feasible solution with height 184.802 (1)
+
+Found feasible solution during exploration with height 184.802 (1) after 54095ms
+
+Found feasible solution with height 183.878 (1)
+
+Found feasible solution during exploration with height 183.878 (1) after 54481ms
+
+Found feasible solution with height 182.958 (1)
+
+Found feasible solution during exploration with height 182.958 (1) after 54830ms
+
+Found feasible solution with height 182.044 (1)
+
+Found feasible solution during exploration with height 182.044 (1) after 55256ms
+
+Found feasible solution with height 181.133 (1)
+
+Found feasible solution during exploration with height 181.133 (1) after 55643ms
+
+Found feasible solution with height 180.228 (0)
+
+Found feasible solution during exploration with height 180.228 (0) after 55669ms
+
+Found feasible solution with height 179.326 (0)
+
+Found feasible solution during exploration with height 179.326 (0) after 55690ms
+
+Found feasible solution with height 178.43 (0)
+
+Found feasible solution during exploration with height 178.43 (0) after 55907ms
+
+Found feasible solution with height 177.538 (0)
+
+Found feasible solution during exploration with height 177.538 (0) after 55941ms
+
+Found feasible solution with height 176.65 (0)
+
+Found feasible solution during exploration with height 176.65 (0) after 56132ms
+
+Found feasible solution with height 175.767 (0)
+
+Found feasible solution during exploration with height 175.767 (0) after 56154ms
+
+Found feasible solution with height 174.888 (0)
+
+Found feasible solution during exploration with height 174.888 (0) after 56272ms
+
+Found feasible solution with height 174.013 (0)
+
+Found feasible solution during exploration with height 174.013 (0) after 56400ms
+
+Found feasible solution with height 173.143 (0)
+
+Found feasible solution during exploration with height 173.143 (0) after 56435ms
+
+Found feasible solution with height 172.278 (0)
+
+Found feasible solution during exploration with height 172.278 (0) after 56729ms
+
+Found feasible solution with height 171.416 (0)
+
+Found feasible solution during exploration with height 171.416 (0) after 56887ms
+
+Found feasible solution with height 170.559 (0)
+
+Found feasible solution during exploration with height 170.559 (0) after 57181ms
+
+Found feasible solution with height 169.706 (0)
+
+Found feasible solution during exploration with height 169.706 (0) after 57198ms
+
+Found feasible solution with height 168.858 (0)
+
+Found feasible solution during exploration with height 168.858 (0) after 57277ms
+
+Found feasible solution with height 168.014 (0)
+
+Found feasible solution during exploration with height 168.014 (0) after 57469ms
+
+Found feasible solution with height 167.174 (0)
+
+Found feasible solution during exploration with height 167.174 (0) after 57623ms
+
+Found feasible solution with height 166.338 (0)
+
+Found feasible solution during exploration with height 166.338 (0) after 57804ms
+
+Found feasible solution with height 165.506 (0)
+
+Found feasible solution during exploration with height 165.506 (0) after 57821ms
+
+Found feasible solution with height 164.678 (0)
+
+Found feasible solution during exploration with height 164.678 (0) after 57842ms
+
+Found feasible solution with height 163.855 (0)
+
+Found feasible solution during exploration with height 163.855 (0) after 58160ms
+
+Found feasible solution with height 163.036 (0)
+
+Found feasible solution during exploration with height 163.036 (0) after 58192ms
+
+Found feasible solution with height 162.221 (0)
+
+Found feasible solution during exploration with height 162.221 (0) after 58491ms
+
+Found feasible solution with height 161.41 (0)
+
+Found feasible solution during exploration with height 161.41 (0) after 58683ms
+
+Found feasible solution with height 160.602 (0)
+
+Found feasible solution during exploration with height 160.602 (0) after 58865ms
+
+Found feasible solution with height 159.799 (0)
+
+Found feasible solution during exploration with height 159.799 (0) after 59181ms
+
+Found feasible solution with height 159 (0)
+
+Found feasible solution during exploration with height 159 (0) after 59526ms
+
+Found feasible solution with height 158.205 (0)
+
+Found feasible solution during exploration with height 158.205 (0) after 59819ms
+
+Found feasible solution with height 157.414 (0)
+
+Found feasible solution during exploration with height 157.414 (0) after 60000ms
+
+Found feasible solution with height 156.627 (0)
+
+Found feasible solution during exploration with height 156.627 (0) after 60248ms
+
+Found feasible solution with height 155.844 (0)
+
+Found feasible solution during exploration with height 155.844 (0) after 60699ms
+
+Found feasible solution with height 155.065 (0)
+
+Found feasible solution during exploration with height 155.065 (0) after 60843ms
+
+Improved total collision quantity to 122.456
+Found feasible solution with height 154.29 (1)
+
+Found feasible solution during exploration with height 154.29 (1) after 62097ms
+
+Found feasible solution with height 153.518 (0)
+
+Found feasible solution during exploration with height 153.518 (0) after 62785ms
+
+Found feasible solution with height 152.751 (0)
+
+Found feasible solution during exploration with height 152.751 (0) after 63609ms
+
+Improved total collision quantity to 120.64
+Found feasible solution with height 151.987 (0)
+
+Found feasible solution during exploration with height 151.987 (0) after 64533ms
+
+Found feasible solution with height 151.227 (0)
+
+Found feasible solution during exploration with height 151.227 (0) after 65354ms
+
+Found feasible solution with height 150.471 (0)
+
+Found feasible solution during exploration with height 150.471 (0) after 65840ms
+
+Found feasible solution with height 149.718 (0)
+
+Found feasible solution during exploration with height 149.718 (0) after 66571ms
+
+Found feasible solution with height 148.97 (0)
+
+Found feasible solution during exploration with height 148.97 (0) after 67055ms
+
+Improved total collision quantity to 109.126
+Found feasible solution with height 148.225 (0)
+
+Found feasible solution during exploration with height 148.225 (0) after 67793ms
+
+Found feasible solution with height 147.484 (0)
+
+Found feasible solution during exploration with height 147.484 (0) after 68109ms
+
+Found feasible solution with height 146.746 (0)
+
+Found feasible solution during exploration with height 146.746 (0) after 68815ms
+
+Found feasible solution with height 146.013 (1)
+
+Found feasible solution during exploration with height 146.013 (1) after 69410ms
+
+Found feasible solution with height 145.283 (1)
+
+Found feasible solution during exploration with height 145.283 (1) after 70046ms
+
+Found feasible solution with height 144.556 (0)
+
+Found feasible solution during exploration with height 144.556 (0) after 70180ms
+
+Found feasible solution with height 143.833 (0)
+
+Found feasible solution during exploration with height 143.833 (0) after 70685ms
+
+Found feasible solution with height 143.114 (0)
+
+Found feasible solution during exploration with height 143.114 (0) after 71126ms
+
+Found feasible solution with height 142.399 (1)
+
+Found feasible solution during exploration with height 142.399 (1) after 71884ms
+
+Found feasible solution with height 141.687 (1)
+
+Found feasible solution during exploration with height 141.687 (1) after 72739ms
+
+Improved total collision quantity to 119.991
+Found feasible solution with height 140.978 (1)
+
+Found feasible solution during exploration with height 140.978 (1) after 73849ms
+
+Found feasible solution with height 140.273 (0)
+
+Found feasible solution during exploration with height 140.273 (0) after 74595ms
+
+Found feasible solution with height 139.572 (0)
+
+Found feasible solution during exploration with height 139.572 (0) after 74951ms
+
+Found feasible solution with height 138.874 (0)
+
+Found feasible solution during exploration with height 138.874 (0) after 75460ms
+
+Found feasible solution with height 138.18 (0)
+
+Found feasible solution during exploration with height 138.18 (0) after 76375ms
+
+Improved total collision quantity to 119.957
+Found feasible solution with height 137.489 (0)
+
+Found feasible solution during exploration with height 137.489 (0) after 77362ms
+
+Found feasible solution with height 136.801 (1)
+
+Found feasible solution during exploration with height 136.801 (1) after 78286ms
+
+Found feasible solution with height 136.117 (0)
+
+Found feasible solution during exploration with height 136.117 (0) after 78801ms
+
+Improved total collision quantity to 132.68
+Found feasible solution with height 135.437 (1)
+
+Found feasible solution during exploration with height 135.437 (1) after 79705ms
+
+Improved total collision quantity to 103.706
+Found feasible solution with height 134.76 (1)
+
+Found feasible solution during exploration with height 134.76 (1) after 80861ms
+
+Found feasible solution with height 134.086 (1)
+
+Found feasible solution during exploration with height 134.086 (1) after 81751ms
+
+Found feasible solution with height 133.415 (1)
+
+Found feasible solution during exploration with height 133.415 (1) after 82749ms
+
+Improved total collision quantity to 132.765
+Found feasible solution with height 132.748 (1)
+
+Found feasible solution during exploration with height 132.748 (1) after 83766ms
+
+Improved total collision quantity to 112.631
+Found feasible solution with height 132.085 (1)
+
+Found feasible solution during exploration with height 132.085 (1) after 84740ms
+
+Improved total collision quantity to 134.046
+Found feasible solution with height 131.424 (1)
+
+Found feasible solution during exploration with height 131.424 (1) after 85539ms
+
+Improved total collision quantity to 142.835
+Found feasible solution with height 130.767 (0)
+
+Found feasible solution during exploration with height 130.767 (0) after 86201ms
+
+Improved total collision quantity to 136.369
+Found feasible solution with height 130.113 (0)
+
+Found feasible solution during exploration with height 130.113 (0) after 86844ms
+
+Found feasible solution with height 129.463 (0)
+
+Found feasible solution during exploration with height 129.463 (0) after 87530ms
+
+Improved total collision quantity to 133.324
+Improved total collision quantity to 115.899
+Found feasible solution with height 128.815 (0)
+
+Found feasible solution during exploration with height 128.815 (0) after 91072ms
+
+Found feasible solution with height 128.171 (0)
+
+Found feasible solution during exploration with height 128.171 (0) after 91423ms
+
+Found feasible solution with height 127.531 (0)
+
+Found feasible solution during exploration with height 127.531 (0) after 91450ms
+
+Found feasible solution with height 126.893 (0)
+
+Found feasible solution during exploration with height 126.893 (0) after 91820ms
+
+Improved total collision quantity to 123.52
+Improved total collision quantity to 119.382
+Found feasible solution with height 126.258 (0)
+
+Found feasible solution during exploration with height 126.258 (0) after 94110ms
+
+Found feasible solution with height 125.627 (0)
+
+Found feasible solution during exploration with height 125.627 (0) after 94765ms
+
+Found feasible solution with height 124.999 (0)
+
+Found feasible solution during exploration with height 124.999 (0) after 95542ms
+
+Found feasible solution with height 124.374 (0)
+
+Found feasible solution during exploration with height 124.374 (0) after 95857ms
+
+Improved total collision quantity to 103.355
+Found feasible solution with height 123.752 (0)
+
+Found feasible solution during exploration with height 123.752 (0) after 96887ms
+
+Found feasible solution with height 123.133 (0)
+
+Found feasible solution during exploration with height 123.133 (0) after 97832ms
+
+Found feasible solution with height 122.518 (0)
+
+Found feasible solution during exploration with height 122.518 (0) after 98745ms
+
+Found feasible solution with height 121.905 (0)
+
+Found feasible solution during exploration with height 121.905 (0) after 99818ms
+
+Found feasible solution with height 121.296 (0)
+
+Found feasible solution during exploration with height 121.296 (0) after 100495ms
+
+Found feasible solution with height 120.689 (0)
+
+Found feasible solution during exploration with height 120.689 (0) after 100622ms
+
+Improved total collision quantity to 233.338
+Improved total collision quantity to 98.3997
+Found feasible solution with height 120.086 (0)
+
+Found feasible solution during exploration with height 120.086 (0) after 102418ms
+
+Found feasible solution with height 119.485 (0)
+
+Found feasible solution during exploration with height 119.485 (0) after 103305ms
+
+Improved total collision quantity to 102.983
+Improved total collision quantity to 100.793
+Improved total collision quantity to 100.732
+Improved total collision quantity to 99.2992
+Improved total collision quantity to 98.343
+Found feasible solution with height 118.888 (0)
+
+Found feasible solution during exploration with height 118.888 (0) after 107344ms
+
+Improved total collision quantity to 227.584
+Found feasible solution with height 118.293 (0)
+
+Found feasible solution during exploration with height 118.293 (0) after 109242ms
+
+Improved total collision quantity to 286.182
+Improved total collision quantity to 266.494
+Improved total collision quantity to 266.473
+Improved total collision quantity to 150.867
+Improved total collision quantity to 141.229
+Improved total collision quantity to 140.622
+Improved total collision quantity to 140.62
+Improved total collision quantity to 139.936
+Found feasible solution with height 117.702 (0)
+
+Found feasible solution during exploration with height 117.702 (0) after 114847ms
+
+Improved total collision quantity to 369.367
+Improved total collision quantity to 349.64
+Improved total collision quantity to 305.701
+Improved total collision quantity to 144.057
+Improved total collision quantity to 140.232
+Improved total collision quantity to 140.146
+Found feasible solution with height 117.113 (0)
+
+Found feasible solution during exploration with height 117.113 (0) after 125417ms
+
+Found feasible solution with height 116.528 (0)
+
+Found feasible solution during exploration with height 116.528 (0) after 126555ms
+
+Improved total collision quantity to 237.473
+Improved total collision quantity to 102.797
+Found feasible solution with height 115.945 (0)
+
+Found feasible solution during exploration with height 115.945 (0) after 128264ms
+
+Found feasible solution with height 115.365 (0)
+
+Found feasible solution during exploration with height 115.365 (0) after 128790ms
+
+Improved total collision quantity to 100.689
+Found feasible solution with height 114.789 (0)
+
+Found feasible solution during exploration with height 114.789 (0) after 130027ms
+
+Found feasible solution with height 114.215 (0)
+
+Found feasible solution during exploration with height 114.215 (0) after 130295ms
+
+Found feasible solution with height 113.644 (0)
+
+Found feasible solution during exploration with height 113.644 (0) after 130939ms
+
+Improved total collision quantity to 275.503
+Improved total collision quantity to 143.662
+Found feasible solution with height 113.075 (0)
+
+Found feasible solution during exploration with height 113.075 (0) after 132539ms
+
+Improved total collision quantity to 129.664
+Found feasible solution with height 112.51 (0)
+
+Found feasible solution during exploration with height 112.51 (0) after 134768ms
+
+Found feasible solution with height 111.947 (0)
+
+Found feasible solution during exploration with height 111.947 (0) after 136025ms
+
+Improved total collision quantity to 410.302
+Improved total collision quantity to 150.086
+Improved total collision quantity to 137.94
+Improved total collision quantity to 133.878
+Found feasible solution with height 111.388 (0)
+
+Found feasible solution during exploration with height 111.388 (0) after 139318ms
+
+Improved total collision quantity to 297.391
+Improved total collision quantity to 296.72
+Improved total collision quantity to 253.058
+Improved total collision quantity to 235.746
+Improved total collision quantity to 123.3
+Improved total collision quantity to 123.3
+Improved total collision quantity to 110.008
+Improved total collision quantity to 102.999
+Improved total collision quantity to 100.829
+Found feasible solution with height 110.831 (0)
+
+Found feasible solution during exploration with height 110.831 (0) after 168138ms
+
+Improved total collision quantity to 237.851
+Improved total collision quantity to 232.138
+Improved total collision quantity to 151.853
+Improved total collision quantity to 151.824
+Improved total collision quantity to 131.376
+Improved total collision quantity to 118.844
+Improved total collision quantity to 109.708
+Improved total collision quantity to 107.143
+Improved total collision quantity to 101.834
+Found feasible solution with height 110.277 (0)
+
+Found feasible solution during exploration with height 110.277 (0) after 215678ms
+
+Improved total collision quantity to 246.873
+Improved total collision quantity to 218.472
+Improved total collision quantity to 215.924
+Improved total collision quantity to 198.933
+Improved total collision quantity to 117.619
+Improved total collision quantity to 117.554
+Improved total collision quantity to 113.059
+Improved total collision quantity to 95.4668
+Found feasible solution with height 109.725 (0)
+
+Found feasible solution during exploration with height 109.725 (0) after 293866ms
+
+Found feasible solution with height 109.177 (0)
+
+Found feasible solution during exploration with height 109.177 (0) after 296165ms
+
+Improved total collision quantity to 212.138
+Improved total collision quantity to 118.792
+Found feasible solution with height 108.631 (0)
+
+Found feasible solution during exploration with height 108.631 (0) after 298861ms
+
+Improved total collision quantity to 208.202
+Found feasible solution with height 108.088 (0)
+
+Found feasible solution during exploration with height 108.088 (0) after 300854ms
+
+Improved total collision quantity to 258.556
+Improved total collision quantity to 138.306
+Found feasible solution with height 107.547 (0)
+
+Found feasible solution during exploration with height 107.547 (0) after 304366ms
+
+Improved total collision quantity to 227.457
+Improved total collision quantity to 109.855
+Found feasible solution with height 107.009 (0)
+
+Found feasible solution during exploration with height 107.009 (0) after 309110ms
+
+Improved total collision quantity to 367.447
+Improved total collision quantity to 258.894
+Improved total collision quantity to 241.794
+Improved total collision quantity to 104.999
+Improved total collision quantity to 88.9354
+Found feasible solution with height 106.474 (0)
+
+Found feasible solution during exploration with height 106.474 (0) after 344151ms
+
+Improved total collision quantity to 471.74
+Improved total collision quantity to 423.74
+Improved total collision quantity to 211.99
+Improved total collision quantity to 120.918
+Improved total collision quantity to 102.775
+Improved total collision quantity to 102.775
+Improved total collision quantity to 102.775
+Improved total collision quantity to 95.4572
+Improved total collision quantity to 95.2296
+100 iterations without improvement, restarting with best solution
+Improved total collision quantity to 95.2226
+Found feasible solution with height 105.942 (0)
+
+Found feasible solution during exploration with height 105.942 (0) after 473840ms
+
+Improved total collision quantity to 265.752
+Improved total collision quantity to 138.361
+Improved total collision quantity to 124.63
+Improved total collision quantity to 107.911
+Improved total collision quantity to 107.831
+Found feasible solution with height 105.412 (0)
+
+Found feasible solution during exploration with height 105.412 (0) after 530805ms
+
+Found feasible solution with height 105.377 (0)
+
+Found feasible solution during compression with height 105.377 (0) after 531168ms
+
+Found feasible solution with height 105.343 (0)
+
+Found feasible solution during compression with height 105.343 (0) after 531484ms
+
+Found feasible solution with height 105.308 (0)
+
+Found feasible solution during compression with height 105.308 (0) after 531697ms
+
+Found feasible solution with height 105.274 (0)
+
+Found feasible solution during compression with height 105.274 (0) after 531860ms
+
+Found feasible solution with height 105.239 (0)
+
+Found feasible solution during compression with height 105.239 (0) after 532333ms
+
+Improved total collision quantity to 137.66
+Improved total collision quantity to 136.518
+Improved total collision quantity to 136.371
+50 iterations without improvement, restarting with best solution
+Found feasible solution with height 105.205 (0)
+
+Found feasible solution during compression with height 105.205 (0) after 574359ms
+
+Found feasible solution with height 105.185 (0)
+
+Found feasible solution during compression with height 105.185 (0) after 574765ms
+
+Found feasible solution with height 105.166 (0)
+
+Found feasible solution during compression with height 105.166 (0) after 575079ms
+
+Found feasible solution with height 105.147 (0)
+
+Found feasible solution during compression with height 105.147 (0) after 575586ms
+
+Found feasible solution with height 105.128 (0)
+
+Found feasible solution during compression with height 105.128 (0) after 575780ms
+
+Found feasible solution with height 105.109 (0)
+
+Found feasible solution during compression with height 105.109 (0) after 575819ms
+
+Found feasible solution with height 105.09 (0)
+
+Found feasible solution during compression with height 105.09 (0) after 575856ms
+
+Found feasible solution with height 105.071 (0)
+
+Found feasible solution during compression with height 105.071 (0) after 576490ms
+
+Found feasible solution with height 105.052 (0)
+
+Found feasible solution during compression with height 105.052 (0) after 576524ms
+
+Found feasible solution with height 105.033 (0)
+
+Found feasible solution during compression with height 105.033 (0) after 576563ms
+
+Found feasible solution with height 105.015 (0)
+
+Found feasible solution during compression with height 105.015 (0) after 577054ms
+
+Found feasible solution with height 104.996 (0)
+
+Found feasible solution during compression with height 104.996 (0) after 577397ms
+
+Found feasible solution with height 104.978 (0)
+
+Found feasible solution during compression with height 104.978 (0) after 577988ms
+
+Found feasible solution with height 104.959 (0)
+
+Found feasible solution during compression with height 104.959 (0) after 578331ms
+
+Found feasible solution with height 104.941 (0)
+
+Found feasible solution during compression with height 104.941 (0) after 578376ms
+
+Found feasible solution with height 104.923 (0)
+
+Found feasible solution during compression with height 104.923 (0) after 578408ms
+
+Found feasible solution with height 104.905 (0)
+
+Found feasible solution during compression with height 104.905 (0) after 578446ms
+
+Found feasible solution with height 104.887 (0)
+
+Found feasible solution during compression with height 104.887 (0) after 578483ms
+
+Found feasible solution with height 104.869 (0)
+
+Found feasible solution during compression with height 104.869 (0) after 578520ms
+
+Found feasible solution with height 104.851 (0)
+
+Found feasible solution during compression with height 104.851 (0) after 578575ms
+
+Found feasible solution with height 104.833 (0)
+
+Found feasible solution during compression with height 104.833 (0) after 578610ms
+
+Found feasible solution with height 104.815 (0)
+
+Found feasible solution during compression with height 104.815 (0) after 578967ms
+
+Found feasible solution with height 104.797 (0)
+
+Found feasible solution during compression with height 104.797 (0) after 579004ms
+
+Found feasible solution with height 104.78 (0)
+
+Found feasible solution during compression with height 104.78 (0) after 579386ms
+
+Improved total collision quantity to 99.5829
+Found feasible solution with height 104.762 (0)
+
+Found feasible solution during compression with height 104.762 (0) after 580497ms
+
+Found feasible solution with height 104.745 (0)
+
+Found feasible solution during compression with height 104.745 (0) after 580535ms
+
+Improved total collision quantity to 103.388
+Found feasible solution with height 104.727 (0)
+
+Found feasible solution during compression with height 104.727 (0) after 581022ms
+
+Found feasible solution with height 104.71 (0)
+
+Found feasible solution during compression with height 104.71 (0) after 581060ms
+
+Found feasible solution with height 104.693 (0)
+
+Found feasible solution during compression with height 104.693 (0) after 581098ms
+
+Found feasible solution with height 104.676 (0)
+
+Found feasible solution during compression with height 104.676 (0) after 581133ms
+
+Found feasible solution with height 104.659 (0)
+
+Found feasible solution during compression with height 104.659 (0) after 581177ms
+
+Found feasible solution with height 104.642 (0)
+
+Found feasible solution during compression with height 104.642 (0) after 581396ms
+
+Improved total collision quantity to 109.73
+Improved total collision quantity to 108.602
+Found feasible solution with height 104.625 (0)
+
+Found feasible solution during compression with height 104.625 (0) after 584151ms
+
+Found feasible solution with height 104.609 (0)
+
+Found feasible solution during compression with height 104.609 (0) after 584185ms
+
+Found feasible solution with height 104.593 (0)
+
+Found feasible solution during compression with height 104.593 (0) after 584230ms
+
+Found feasible solution with height 104.577 (0)
+
+Found feasible solution during compression with height 104.577 (0) after 584459ms
+
+Found feasible solution with height 104.561 (0)
+
+Found feasible solution during compression with height 104.561 (0) after 584505ms
+
+Found feasible solution with height 104.545 (0)
+
+Found feasible solution during compression with height 104.545 (0) after 584785ms
+
+Found feasible solution with height 104.53 (0)
+
+Found feasible solution during compression with height 104.53 (0) after 585247ms
+
+Found feasible solution with height 104.514 (0)
+
+Found feasible solution during compression with height 104.514 (0) after 585288ms
+
+Found feasible solution with height 104.498 (0)
+
+Found feasible solution during compression with height 104.498 (0) after 585334ms
+
+Found feasible solution with height 104.483 (0)
+
+Found feasible solution during compression with height 104.483 (0) after 585533ms
+
+Found feasible solution with height 104.467 (0)
+
+Found feasible solution during compression with height 104.467 (0) after 585564ms
+
+Found feasible solution with height 104.452 (0)
+
+Found feasible solution during compression with height 104.452 (0) after 585601ms
+
+Found feasible solution with height 104.436 (0)
+
+Found feasible solution during compression with height 104.436 (0) after 585646ms
+
+Found feasible solution with height 104.421 (0)
+
+Found feasible solution during compression with height 104.421 (0) after 586149ms
+
+Found feasible solution with height 104.406 (0)
+
+Found feasible solution during compression with height 104.406 (0) after 586212ms
+
+Improved total collision quantity to 96.7754
+Found feasible solution with height 104.391 (0)
+
+Found feasible solution during compression with height 104.391 (0) after 586830ms
+
+Found feasible solution with height 104.376 (0)
+
+Found feasible solution during compression with height 104.376 (0) after 586864ms
+
+Found feasible solution with height 104.36 (0)
+
+Found feasible solution during compression with height 104.36 (0) after 586900ms
+
+Found feasible solution with height 104.345 (0)
+
+Found feasible solution during compression with height 104.345 (0) after 586944ms
+
+Found feasible solution with height 104.331 (0)
+
+Found feasible solution during compression with height 104.331 (0) after 587231ms
+
+Found feasible solution with height 104.316 (0)
+
+Found feasible solution during compression with height 104.316 (0) after 587486ms
+
+Found feasible solution with height 104.301 (0)
+
+Found feasible solution during compression with height 104.301 (0) after 587740ms
+
+Found feasible solution with height 104.286 (0)
+
+Found feasible solution during compression with height 104.286 (0) after 587776ms
+
+Found feasible solution with height 104.271 (0)
+
+Found feasible solution during compression with height 104.271 (0) after 587973ms
+
+Found feasible solution with height 104.257 (0)
+
+Found feasible solution during compression with height 104.257 (0) after 588015ms
+
+Found feasible solution with height 104.242 (0)
+
+Found feasible solution during compression with height 104.242 (0) after 588065ms
+
+Found feasible solution with height 104.228 (0)
+
+Found feasible solution during compression with height 104.228 (0) after 588297ms
+
+Found feasible solution with height 104.213 (0)
+
+Found feasible solution during compression with height 104.213 (0) after 588348ms
+
+Found feasible solution with height 104.199 (0)
+
+Found feasible solution during compression with height 104.199 (0) after 588384ms
+
+Found feasible solution with height 104.184 (0)
+
+Found feasible solution during compression with height 104.184 (0) after 588425ms
+
+Found feasible solution with height 104.17 (0)
+
+Found feasible solution during compression with height 104.17 (0) after 588920ms
+
+Improved total collision quantity to 97.095
+Found feasible solution with height 104.156 (0)
+
+Found feasible solution during compression with height 104.156 (0) after 590250ms
+
+Found feasible solution with height 104.142 (0)
+
+Found feasible solution during compression with height 104.142 (0) after 590291ms
+
+Found feasible solution with height 104.128 (0)
+
+Found feasible solution during compression with height 104.128 (0) after 590603ms
+
+Found feasible solution with height 104.114 (0)
+
+Found feasible solution during compression with height 104.114 (0) after 591031ms
+
+Found feasible solution with height 104.101 (0)
+
+Found feasible solution during compression with height 104.101 (0) after 591452ms
+
+Found feasible solution with height 104.087 (0)
+
+Found feasible solution during compression with height 104.087 (0) after 591502ms
+
+Found feasible solution with height 104.074 (0)
+
+Found feasible solution during compression with height 104.074 (0) after 591770ms
+
+Found feasible solution with height 104.061 (0)
+
+Found feasible solution during compression with height 104.061 (0) after 591805ms
+
+Found feasible solution with height 104.048 (0)
+
+Found feasible solution during compression with height 104.048 (0) after 591859ms
+
+Found feasible solution with height 104.034 (0)
+
+Found feasible solution during compression with height 104.034 (0) after 591907ms
+
+Found feasible solution with height 104.021 (0)
+
+Found feasible solution during compression with height 104.021 (0) after 592419ms
+
+Found feasible solution with height 104.008 (0)
+
+Found feasible solution during compression with height 104.008 (0) after 592459ms
+
+Found feasible solution with height 103.995 (0)
+
+Found feasible solution during compression with height 103.995 (0) after 592664ms
+
+Found feasible solution with height 103.982 (0)
+
+Found feasible solution during compression with height 103.982 (0) after 592712ms
+
+Found feasible solution with height 103.969 (0)
+
+Found feasible solution during compression with height 103.969 (0) after 592967ms
+
+Found feasible solution with height 103.956 (0)
+
+Found feasible solution during compression with height 103.956 (0) after 593007ms
+
+Found feasible solution with height 103.944 (0)
+
+Found feasible solution during compression with height 103.944 (0) after 593328ms
+
+Found feasible solution with height 103.931 (0)
+
+Found feasible solution during compression with height 103.931 (0) after 593369ms
+
+Found feasible solution with height 103.918 (0)
+
+Found feasible solution during compression with height 103.918 (0) after 593425ms
+
+Found feasible solution with height 103.905 (0)
+
+Found feasible solution during compression with height 103.905 (0) after 593706ms
+
+Found feasible solution with height 103.893 (0)
+
+Found feasible solution during compression with height 103.893 (0) after 593907ms
+
+Found feasible solution with height 103.88 (0)
+
+Found feasible solution during compression with height 103.88 (0) after 593944ms
+
+Found feasible solution with height 103.868 (0)
+
+Found feasible solution during compression with height 103.868 (0) after 594008ms
+
+Found feasible solution with height 103.855 (0)
+
+Found feasible solution during compression with height 103.855 (0) after 594051ms
+
+Found feasible solution with height 103.843 (0)
+
+Found feasible solution during compression with height 103.843 (0) after 594301ms
+
+Found feasible solution with height 103.831 (0)
+
+Found feasible solution during compression with height 103.831 (0) after 594345ms
+
+Found feasible solution with height 103.818 (0)
+
+Found feasible solution during compression with height 103.818 (0) after 594396ms
+
+Found feasible solution with height 103.806 (0)
+
+Found feasible solution during compression with height 103.806 (0) after 594451ms
+
+Found feasible solution with height 103.794 (0)
+
+Found feasible solution during compression with height 103.794 (0) after 594486ms
+
+Found feasible solution with height 103.781 (0)
+
+Found feasible solution during compression with height 103.781 (0) after 594529ms
+
+Found feasible solution with height 103.769 (0)
+
+Found feasible solution during compression with height 103.769 (0) after 594577ms
+
+Found feasible solution with height 103.757 (0)
+
+Found feasible solution during compression with height 103.757 (0) after 594823ms
+
+Found feasible solution with height 103.745 (0)
+
+Found feasible solution during compression with height 103.745 (0) after 594872ms
+
+Found feasible solution with height 103.733 (0)
+
+Found feasible solution during compression with height 103.733 (0) after 594915ms
+
+Found feasible solution with height 103.72 (0)
+
+Found feasible solution during compression with height 103.72 (0) after 594964ms
+
+Found feasible solution with height 103.708 (0)
+
+Found feasible solution during compression with height 103.708 (0) after 595014ms
+
+Found feasible solution with height 103.696 (0)
+
+Found feasible solution during compression with height 103.696 (0) after 595053ms
+
+Found feasible solution with height 103.684 (0)
+
+Found feasible solution during compression with height 103.684 (0) after 595092ms
+
+Found feasible solution with height 103.672 (0)
+
+Found feasible solution during compression with height 103.672 (0) after 595311ms
+
+Found feasible solution with height 103.66 (0)
+
+Found feasible solution during compression with height 103.66 (0) after 595353ms
+
+Found feasible solution with height 103.648 (0)
+
+Found feasible solution during compression with height 103.648 (0) after 595417ms
+
+Found feasible solution with height 103.636 (0)
+
+Found feasible solution during compression with height 103.636 (0) after 595676ms
+
+Found feasible solution with height 103.624 (0)
+
+Found feasible solution during compression with height 103.624 (0) after 596020ms
+
+Found feasible solution with height 103.613 (0)
+
+Found feasible solution during compression with height 103.613 (0) after 596057ms
+
+Found feasible solution with height 103.601 (0)
+
+Found feasible solution during compression with height 103.601 (0) after 596093ms
+
+Found feasible solution with height 103.589 (0)
+
+Found feasible solution during compression with height 103.589 (0) after 596139ms
+
+Found feasible solution with height 103.577 (0)
+
+Found feasible solution during compression with height 103.577 (0) after 596197ms
+
+Found feasible solution with height 103.566 (0)
+
+Found feasible solution during compression with height 103.566 (0) after 596274ms
+
+Found feasible solution with height 103.554 (0)
+
+Found feasible solution during compression with height 103.554 (0) after 596346ms
+
+Found feasible solution with height 103.542 (0)
+
+Found feasible solution during compression with height 103.542 (0) after 596420ms
+
+Found feasible solution with height 103.531 (0)
+
+Found feasible solution during compression with height 103.531 (0) after 596504ms
+
+Found feasible solution with height 103.519 (0)
+
+Found feasible solution during compression with height 103.519 (0) after 596591ms
+
+Found feasible solution with height 103.508 (0)
+
+Found feasible solution during compression with height 103.508 (0) after 596670ms
+
+Found feasible solution with height 103.496 (0)
+
+Found feasible solution during compression with height 103.496 (0) after 596758ms
+
+Found feasible solution with height 103.485 (0)
+
+Found feasible solution during compression with height 103.485 (0) after 596848ms
+
+Found feasible solution with height 103.473 (0)
+
+Found feasible solution during compression with height 103.473 (0) after 596944ms
+
+Found feasible solution with height 103.462 (0)
+
+Found feasible solution during compression with height 103.462 (0) after 597198ms
+
+Found feasible solution with height 103.451 (0)
+
+Found feasible solution during compression with height 103.451 (0) after 597600ms
+
+Found feasible solution with height 103.439 (0)
+
+Found feasible solution during compression with height 103.439 (0) after 597650ms
+
+Found feasible solution with height 103.428 (0)
+
+Found feasible solution during compression with height 103.428 (0) after 597693ms
+
+Found feasible solution with height 103.417 (0)
+
+Found feasible solution during compression with height 103.417 (0) after 597747ms
+
+Found feasible solution with height 103.406 (0)
+
+Found feasible solution during compression with height 103.406 (0) after 597957ms
+
+Found feasible solution with height 103.395 (0)
+
+Found feasible solution during compression with height 103.395 (0) after 598386ms
+
+Found feasible solution with height 103.384 (0)
+
+Found feasible solution during compression with height 103.384 (0) after 598429ms
+
+Found feasible solution with height 103.373 (0)
+
+Found feasible solution during compression with height 103.373 (0) after 598705ms
+
+Found feasible solution with height 103.362 (0)
+
+Found feasible solution during compression with height 103.362 (0) after 599306ms
+
+Found feasible solution with height 103.352 (0)
+
+Found feasible solution during compression with height 103.352 (0) after 599352ms
+
+Found feasible solution with height 103.341 (0)
+
+Found feasible solution during compression with height 103.341 (0) after 599581ms
+
+Found feasible solution with height 103.331 (0)
+
+Found feasible solution during compression with height 103.331 (0) after 599619ms
+
+Found feasible solution with height 103.32 (0)
+
+Found feasible solution during compression with height 103.32 (0) after 599684ms
+
+Found feasible solution with height 103.31 (0)
+
+Found feasible solution during compression with height 103.31 (0) after 599726ms
+
+Found feasible solution with height 103.3 (0)
+
+Found feasible solution during compression with height 103.3 (0) after 599769ms
+
+Found feasible solution with height 103.289 (0)
+
+Found feasible solution during compression with height 103.289 (0) after 599818ms
+
+Found feasible solution with height 103.279 (0)
+
+Found feasible solution during compression with height 103.279 (0) after 599864ms
+
+Found feasible solution with height 103.268 (0)
+
+Found feasible solution during compression with height 103.268 (0) after 599905ms
+
+Found feasible solution with height 103.258 (0)
+
+Found feasible solution during compression with height 103.258 (0) after 599944ms
+
+Found feasible solution with height 103.248 (0)
+
+Found feasible solution during compression with height 103.248 (0) after 600187ms
+

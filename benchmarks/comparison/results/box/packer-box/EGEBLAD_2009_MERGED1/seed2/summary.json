@@ -1,0 +1,38 @@
+{
+  "solver": "packer-box",
+  "mode": "box",
+  "instance": "/data/strip/EGEBLAD_2009_MERGED1.json",
+  "seed": 2,
+  "budget_s": 600.0,
+  "items": 15,
+  "total_volume": 1687.3255378355097,
+  "elapsed_s": 599.232073883999,
+  "probes": 21,
+  "successful_probes": 15,
+  "overhead_s_estimate": 1.0,
+  "best_box_volume": 4101.567675630449,
+  "best_extents": [
+    16.00724629534861,
+    16.00724629534861,
+    16.00724629534861
+  ],
+  "best_found_s": 484.9324133659975,
+  "box_density": 0.41138551677710694,
+  "settings": {
+    "instance": "/data/strip/EGEBLAD_2009_MERGED1.json",
+    "data_root": "/data",
+    "budget": 600.0,
+    "seed": 2,
+    "out": "/out",
+    "gap": 0.0001499948501586914,
+    "algorithm": "anneal",
+    "initial_step": 0.05,
+    "min_step": 0.002,
+    "reset_step": 0.02,
+    "probe_fraction": 0.15,
+    "min_probe": 5.0,
+    "max_probe": 120.0,
+    "kill_grace": 30.0
+  },
+  "packer_version": "3D Packing Solver v0.0.5"
+}

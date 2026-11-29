@@ -1,0 +1,38 @@
+{
+  "solver": "packer-box",
+  "mode": "box",
+  "instance": "/data/strip/LAMAS_2022_CHESS.json",
+  "seed": 1,
+  "budget_s": 600.0,
+  "items": 32,
+  "total_volume": 95632.73259217183,
+  "elapsed_s": 598.7270323940029,
+  "probes": 31,
+  "successful_probes": 16,
+  "overhead_s_estimate": 1.70742306699649,
+  "best_box_volume": 378271.28287421184,
+  "best_extents": [
+    72.32156088741209,
+    72.32156088741209,
+    72.32156088741209
+  ],
+  "best_found_s": 535.8202587060005,
+  "box_density": 0.2528152067625313,
+  "settings": {
+    "instance": "/data/strip/LAMAS_2022_CHESS.json",
+    "data_root": "/data",
+    "budget": 600.0,
+    "seed": 1,
+    "out": "/out",
+    "gap": 0.0005,
+    "algorithm": "anneal",
+    "initial_step": 0.05,
+    "min_step": 0.002,
+    "reset_step": 0.02,
+    "probe_fraction": 0.15,
+    "min_probe": 5.0,
+    "max_probe": 120.0,
+    "kill_grace": 30.0
+  },
+  "packer_version": "3D Packing Solver v0.0.5"
+}

@@ -1,0 +1,347 @@
+{
+ "name": "calib",
+ "kind": "calibrate",
+ "ratio": 1.0,
+ "jobs": [
+  {
+   "id": "calibrate/release/LAMAS_2022_CHESS",
+   "binary": "release",
+   "env": {},
+   "script": "probe_once.py",
+   "args": [
+    "--instance",
+    "{data}/strip/LAMAS_2022_CHESS.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "159.7884852796515",
+    "--seconds",
+    "40.000",
+    "--seed",
+    "999",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.0005"
+   ],
+   "meta": {
+    "instance": "LAMAS_2022_CHESS",
+    "seed": 999,
+    "env": null,
+    "target_height": 159.7884852796515,
+    "seconds": 40.0
+   },
+   "config": "release"
+  },
+  {
+   "id": "calibrate/default/STOYAN_2004_EX4",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.5,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "probe_once.py",
+   "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2004_EX4.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "70.24493846542873",
+    "--seconds",
+    "40.000",
+    "--seed",
+    "999",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.00035000000000000005"
+   ],
+   "meta": {
+    "instance": "STOYAN_2004_EX4",
+    "seed": 999,
+    "env": {
+     "PACKER_T0": 0.5,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "target_height": 70.24493846542873,
+    "seconds": 40.0
+   },
+   "config": "default"
+  },
+  {
+   "id": "calibrate/default/EGEBLAD_2009_MERGED3",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.5,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "probe_once.py",
+   "args": [
+    "--instance",
+    "{data}/strip/EGEBLAD_2009_MERGED3.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "26.371439676445732",
+    "--seconds",
+    "40.000",
+    "--seed",
+    "999",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.00021632999420166018"
+   ],
+   "meta": {
+    "instance": "EGEBLAD_2009_MERGED3",
+    "seed": 999,
+    "env": {
+     "PACKER_T0": 0.5,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "target_height": 26.371439676445732,
+    "seconds": 40.0
+   },
+   "config": "default"
+  },
+  {
+   "id": "calibrate/default/LIU_2015_EX1",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.5,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "probe_once.py",
+   "args": [
+    "--instance",
+    "{data}/strip/LIU_2015_EX1.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "35.59757900709065",
+    "--seconds",
+    "40.000",
+    "--seed",
+    "999",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.0002"
+   ],
+   "meta": {
+    "instance": "LIU_2015_EX1",
+    "seed": 999,
+    "env": {
+     "PACKER_T0": 0.5,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "target_height": 35.59757900709065,
+    "seconds": 40.0
+   },
+   "config": "default"
+  },
+  {
+   "id": "calibrate/default/STOYAN_2005_EX3",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.5,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "probe_once.py",
+   "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2005_EX3.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "30.801635447776533",
+    "--seconds",
+    "40.000",
+    "--seed",
+    "999",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.00016"
+   ],
+   "meta": {
+    "instance": "STOYAN_2005_EX3",
+    "seed": 999,
+    "env": {
+     "PACKER_T0": 0.5,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "target_height": 30.801635447776533,
+    "seconds": 40.0
+   },
+   "config": "default"
+  },
+  {
+   "id": "calibrate/release/EGEBLAD_2009_MERGED3",
+   "binary": "release",
+   "env": {},
+   "script": "probe_once.py",
+   "args": [
+    "--instance",
+    "{data}/strip/EGEBLAD_2009_MERGED3.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "26.371439676445732",
+    "--seconds",
+    "40.000",
+    "--seed",
+    "999",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.00021632999420166018"
+   ],
+   "meta": {
+    "instance": "EGEBLAD_2009_MERGED3",
+    "seed": 999,
+    "env": null,
+    "target_height": 26.371439676445732,
+    "seconds": 40.0
+   },
+   "config": "release"
+  },
+  {
+   "id": "calibrate/default/LAMAS_2022_CHESS",
+   "binary": "tune",
+   "env": {
+    "PACKER_T0": 0.5,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+   },
+   "script": "probe_once.py",
+   "args": [
+    "--instance",
+    "{data}/strip/LAMAS_2022_CHESS.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "159.7884852796515",
+    "--seconds",
+    "40.000",
+    "--seed",
+    "999",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.0005"
+   ],
+   "meta": {
+    "instance": "LAMAS_2022_CHESS",
+    "seed": 999,
+    "env": {
+     "PACKER_T0": 0.5,
+     "PACKER_T_END": 0.001,
+     "PACKER_PHASE_PER_ITEM": 500
+    },
+    "target_height": 159.7884852796515,
+    "seconds": 40.0
+   },
+   "config": "default"
+  },
+  {
+   "id": "calibrate/release/LIU_2015_EX1",
+   "binary": "release",
+   "env": {},
+   "script": "probe_once.py",
+   "args": [
+    "--instance",
+    "{data}/strip/LIU_2015_EX1.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "35.59757900709065",
+    "--seconds",
+    "40.000",
+    "--seed",
+    "999",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.0002"
+   ],
+   "meta": {
+    "instance": "LIU_2015_EX1",
+    "seed": 999,
+    "env": null,
+    "target_height": 35.59757900709065,
+    "seconds": 40.0
+   },
+   "config": "release"
+  },
+  {
+   "id": "calibrate/release/STOYAN_2005_EX3",
+   "binary": "release",
+   "env": {},
+   "script": "probe_once.py",
+   "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2005_EX3.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "30.801635447776533",
+    "--seconds",
+    "40.000",
+    "--seed",
+    "999",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.00016"
+   ],
+   "meta": {
+    "instance": "STOYAN_2005_EX3",
+    "seed": 999,
+    "env": null,
+    "target_height": 30.801635447776533,
+    "seconds": 40.0
+   },
+   "config": "release"
+  },
+  {
+   "id": "calibrate/release/STOYAN_2004_EX4",
+   "binary": "release",
+   "env": {},
+   "script": "probe_once.py",
+   "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2004_EX4.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "70.24493846542873",
+    "--seconds",
+    "40.000",
+    "--seed",
+    "999",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.00035000000000000005"
+   ],
+   "meta": {
+    "instance": "STOYAN_2004_EX4",
+    "seed": 999,
+    "env": null,
+    "target_height": 70.24493846542873,
+    "seconds": 40.0
+   },
+   "config": "release"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "width": 35, "height": 34.579790546882144, "length": 30, "gap": 0.00035000000000000005,
+  "bin_count": 1,
+  "algorithm": "anneal",
+  "baseline_bin_count": 2,
+  "baseline_timed_out": false,
+  "baseline_seconds": 1.003340374,
+  "iterations": 56027, "restarts": 5,
+  "search_seconds": 12.140063548000001, "preparation_seconds": 0.00037104500000000002,
+  "used_fallback": false,
+  "attempted_bin_counts": [1],
+  "bins": [
+    {"id": 0, "display_offset": [0, 0, 0], "obj": null}
+  ],
+  "placements": [
+    {"input_index": 0, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope1.obj", "bin": 0, "matrix": [-1, 0, 1.2246467991473532e-16, 13.218144832300117, 0, 1, 0, 0, -1.2246467991473532e-16, 0, -1, 32.683862671955566]},
+    {"input_index": 1, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope1.obj", "bin": 0, "matrix": [-1.8369701987210297e-16, 1, 0, 0, -1, -1.8369701987210297e-16, -0, 28.613771027485342, 0, -0, 1, 14.579790546882144]},
+    {"input_index": 2, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope2.obj", "bin": 0, "matrix": [-1, 0, 1.2246467991473532e-16, 30.946857713625242, 0, 1, 0, 3.9999999999999982, -1.2246467991473532e-16, 0, -1, 34.579790546882144]},
+    {"input_index": 3, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope2.obj", "bin": 0, "matrix": [1, 1.2246467991473532e-16, 1.2246467991473532e-16, 22.932631997738387, 1.2246467991473532e-16, -1, 0, 29.000427446421888, 1.2246467991473532e-16, 1.4997597826618576e-32, -1, 34.579790546882144]},
+    {"input_index": 4, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope3.obj", "bin": 0, "matrix": [1, 1.2246467991473532e-16, 1.2246467991473532e-16, 7.9548574486246384, 1.2246467991473532e-16, -1, 0, 16.782441146636877, 1.2246467991473532e-16, 1.4997597826618576e-32, -1, 29.269573633424656]},
+    {"input_index": 5, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope3.obj", "bin": 0, "matrix": [1, -0, 0, 31, 0, 6.123233995736766e-17, -1, 23.526759853784764, 0, 1, 6.123233995736766e-17, 19.579790546882144]},
+    {"input_index": 6, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope4.obj", "bin": 0, "matrix": [0.34137223638878678, 0.58546789440282898, -0.73531785021610629, 28.950767899222225, 0.40593134004149334, -0.79742625538325029, -0.44646513234245377, 14.445760910220594, -0.84775276077110817, -0.14607775959729502, -0.50987895108152781, 11.990093954198773]},
+    {"input_index": 7, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope4.obj", "bin": 0, "matrix": [1, 1.2246467991473532e-16, 1.2246467991473532e-16, 31, 1.2246467991473532e-16, -1, 0, 10, 1.2246467991473532e-16, 1.4997597826618576e-32, -1, 14.287706408834026]},
+    {"input_index": 8, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope5.obj", "bin": 0, "matrix": [-6.123233995736766e-17, -7.498798913309288e-33, 1, 0.31562408388992935, 1.2246467991473532e-16, -1, -0, 10.280780394699548, 1, 1.2246467991473532e-16, 6.123233995736766e-17, 5.4153272039648863]},
+    {"input_index": 9, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope5.obj", "bin": 0, "matrix": [-0.35235557467089218, -0.53746384510512724, 0.76614500207412251, 13.803497019038229, -0.19505037556741103, -0.7584960808260427, -0.62180306075360015, 28.217375813763201, 0.9153146453484492, -0.36853264519760687, 0.16242779760341988, 9.9304605525714624]},
+    {"input_index": 10, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope6.obj", "bin": 0, "matrix": [1, -0, 0, 0, 0, 6.123233995736766e-17, -1, 18.382155187396076, 0, 1, 6.123233995736766e-17, 16.579790546882144]},
+    {"input_index": 11, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope6.obj", "bin": 0, "matrix": [-1, -1.2246467991473532e-16, 0, 22.647118739225853, 7.498798913309288e-33, -6.123233995736766e-17, -1, 30, 1.2246467991473532e-16, -1, 6.123233995736766e-17, 33.029503789948308]},
+    {"input_index": 12, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope7.obj", "bin": 0, "matrix": [-1, -1.2246467991473532e-16, 0, 5, 7.498798913309288e-33, -6.123233995736766e-17, -1, 30, 1.2246467991473532e-16, -1, 6.123233995736766e-17, 13.951323738538878]},
+    {"input_index": 13, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope7.obj", "bin": 0, "matrix": [-1.1248198369963932e-32, 6.123233995736766e-17, 1, 24.619776815070598, -1, -1.8369701987210297e-16, -0, 27.28123586650598, 1.8369701987210297e-16, -1, 6.123233995736766e-17, 34.579790546882144]},
+    {"input_index": 14, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope8.obj", "bin": 0, "matrix": [-1, 0, 1.2246467991473532e-16, 35, 0, 1, 0, 14, -1.2246467991473532e-16, 0, -1, 14.50137369993228]},
+    {"input_index": 15, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope8.obj", "bin": 0, "matrix": [1.8369701987210297e-16, -1, 1.2246467991473532e-16, 16, -1, -1.8369701987210297e-16, 0, 30, 2.2496396739927864e-32, -1.2246467991473532e-16, -1, 12.832449408887134]},
+    {"input_index": 16, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope9.obj", "bin": 0, "matrix": [-6.123233995736766e-17, -7.498798913309288e-33, 1, 13.344716268543227, 1.2246467991473532e-16, -1, -0, 16, 1, 1.2246467991473532e-16, 6.123233995736766e-17, 8.3321540140343231]},
+    {"input_index": 17, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope9.obj", "bin": 0, "matrix": [1.8369701987210297e-16, -1, 1.2246467991473532e-16, 35, -6.1232339957367685e-17, 1.2246467991473532e-16, 1, 1.1889765753840722, -1, -1.8369701987210297e-16, -6.123233995736766e-17, 34.579790546882144]},
+    {"input_index": 18, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope10.obj", "bin": 0, "matrix": [1, -0, 0, 0, 0, 1, -0, 0, 0, 0, 1, 0.39735859228000869]},
+    {"input_index": 19, "input": "/data/items/Stoyan et al. 2004/nonconvex/sanitized/polytope10.obj", "bin": 0, "matrix": [1, -0, 0, 0, 0, 1, -0, 8.0003499999999992, 0, 0, 1, 0]}
+  ]
+}

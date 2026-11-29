@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "width": 15, "height": 30.801635447776533, "length": 16, "gap": 0.00016000000000000001,
+  "bin_count": 1,
+  "algorithm": "anneal",
+  "baseline_bin_count": 2,
+  "baseline_timed_out": false,
+  "baseline_seconds": 4.2793221399999997,
+  "iterations": 409864, "restarts": 165,
+  "search_seconds": 67.078624778999995, "preparation_seconds": 0.00037535999999999998,
+  "used_fallback": false,
+  "attempted_bin_counts": [1],
+  "bins": [
+    {"id": 0, "display_offset": [0, 0, 0], "obj": null}
+  ],
+  "placements": [
+    {"input_index": 0, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope1.obj", "bin": 0, "matrix": [1, -0, 0, 0, 0, 1, -0, 4.563912098962442, 0, 0, 1, 21.615823252450078]},
+    {"input_index": 1, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope1.obj", "bin": 0, "matrix": [1, -0, 0, 0, 0, 1, -0, 5.4458449972013305, 0, 0, 1, 4.9419678980751662]},
+    {"input_index": 2, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope2.obj", "bin": 0, "matrix": [1, -0, 0, 0, 0, 1, -0, 4.7363233023879179, 0, 0, 1, 0]},
+    {"input_index": 3, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope2.obj", "bin": 0, "matrix": [1, -0, 0, 3.9253344521030709, 0, 1, -0, 9.7103794486466803, 0, 0, 1, 0.12504136787491582]},
+    {"input_index": 4, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope2.obj", "bin": 0, "matrix": [-1, 0, 1.2246467991473532e-16, 14.348935469551177, 0, 1, 0, 12, -1.2246467991473532e-16, 0, -1, 30.801635447776533]},
+    {"input_index": 5, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope2.obj", "bin": 0, "matrix": [1, -0, 0, 0, 0, 1, -0, 7.7098900215450854, 0, 0, 1, 0]},
+    {"input_index": 6, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope3.obj", "bin": 0, "matrix": [-1, 0, 1.2246467991473532e-16, 3, 0, 1, 0, 0, -1.2246467991473532e-16, 0, -1, 12]},
+    {"input_index": 7, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope3.obj", "bin": 0, "matrix": [1, -0, 0, 3.0001600000000002, 0, 1, -0, 0, 0, 0, 1, 0]},
+    {"input_index": 8, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope3.obj", "bin": 0, "matrix": [1, -0, 0, 6.0003200000000003, 0, 1, -0, 0, 0, 0, 1, 0]},
+    {"input_index": 9, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope3.obj", "bin": 0, "matrix": [1, -0, 0, 9.0070533068179337, 0, 1, -0, 0.057871643529432193, 0, 0, 1, 0]},
+    {"input_index": 10, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope3.obj", "bin": 0, "matrix": [1, -0, 0, 0, 0, 1, -0, 0, 0, 0, 1, 18.801635447776533]},
+    {"input_index": 11, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope3.obj", "bin": 0, "matrix": [-1.8369701987210297e-16, 1, 0, 11.000000000000002, -1, -1.8369701987210297e-16, -0, 15.330869583987349, 0, -0, 1, 1.9071567074351696]},
+    {"input_index": 12, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope4.obj", "bin": 0, "matrix": [-1, -1.2246467991473532e-16, 0, 6.0482528796055171, 1.2246467991473532e-16, -1, -0, 15.710050021545085, 0, 0, 1, 0.33394334407550552]},
+    {"input_index": 13, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope4.obj", "bin": 0, "matrix": [6.123233995736766e-17, -1, 0, 10.721337588301708, 1, 6.123233995736766e-17, -0, 12.96776829119729, 0, 0, 1, 1.8650080560721047]},
+    {"input_index": 14, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope4.obj", "bin": 0, "matrix": [-1, -1.2246467991473532e-16, 0, 3.0000000000000004, 1.2246467991473532e-16, -1, -0, 16, 0, 0, 1, 1.3308848148420473]},
+    {"input_index": 15, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope4.obj", "bin": 0, "matrix": [1, 1.2246467991473532e-16, 1.2246467991473532e-16, 0.71193859501256207, 1.2246467991473532e-16, -1, 0, 15.54387536894418, 1.2246467991473532e-16, 1.4997597826618576e-32, -1, 29.92491630875573]},
+    {"input_index": 16, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope5.obj", "bin": 0, "matrix": [1, -0, 0, 11, 0, 1, -0, 7.0001600000000002, 0, 0, 1, 14.29255887376695]},
+    {"input_index": 17, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope5.obj", "bin": 0, "matrix": [1, -0, 0, 11, 0, 1, -0, 1.5601786229002119, 0, 0, 1, 0]},
+    {"input_index": 18, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope5.obj", "bin": 0, "matrix": [-1, 0, 1.2246467991473532e-16, 15, 0, 1, 0, 0, -1.2246467991473532e-16, 0, -1, 30.322462828164038]},
+    {"input_index": 19, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope5.obj", "bin": 0, "matrix": [-1, -1.2246467991473532e-16, 0, 14.706772304135015, 7.498798913309288e-33, -6.123233995736766e-17, -1, 10, 1.2246467991473532e-16, -1, 6.123233995736766e-17, 18.44748089840667]},
+    {"input_index": 20, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope6.obj", "bin": 0, "matrix": [-1, 0, 1.2246467991473532e-16, 10.523889557736785, 0, 1, 0, 0, -1.2246467991473532e-16, 0, -1, 30.801635447776533]},
+    {"input_index": 21, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope6.obj", "bin": 0, "matrix": [6.123233995736766e-17, -1, 0, 9.9376736343915315, 1, 6.123233995736766e-17, -0, 6.8067154690670391, 0, 0, 1, 14.726898237730214]},
+    {"input_index": 22, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope6.obj", "bin": 0, "matrix": [-6.123233995736766e-17, 1, 1.2246467991473532e-16, 0, 1, 6.123233995736766e-17, 0, 4.0169240644519499, -7.498798913309288e-33, 1.2246467991473532e-16, -1, 21.000160000000001]},
+    {"input_index": 23, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope7.obj", "bin": 0, "matrix": [-1.1248198369963932e-32, 1.8369701987210297e-16, -1, 11.031618364490289, 1, 6.123233995736766e-17, 0, 0, 6.123233995736766e-17, -1, -1.8369701987210297e-16, 22.295201078816895]},
+    {"input_index": 24, "input": "/tmp/bench/data/items/Stoyan et al. 2005/polytope7.obj", "bin": 0, "matrix": [-1, -1.2246467991473532e-16, 0, 12.471531115448885, 1.2246467991473532e-16, -1, -0, 13.047209712401203, 0, 0, 1, 21.801635447776533]}
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "tune/round1/tend-0.0001/LAMAS_2022_CHESS/seed6",
+  "binary": "tune",
+  "env": {
+    "PACKER_T0": 0.5,
+    "PACKER_T_END": 0.0001,
+    "PACKER_PHASE_PER_ITEM": 500
+  },
+  "script": "probe_once.py",
+  "args": [
+    "--instance",
+    "{data}/strip/LAMAS_2022_CHESS.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "159.7884852796515",
+    "--seconds",
+    "99.000",
+    "--seed",
+    "6",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.0005"
+  ],
+  "meta": {
+    "instance": "LAMAS_2022_CHESS",
+    "seed": 6,
+    "env": {
+      "PACKER_T0": 0.5,
+      "PACKER_T_END": 0.0001,
+      "PACKER_PHASE_PER_ITEM": 500
+    },
+    "target_height": 159.7884852796515,
+    "seconds": 99.00000000000001
+  },
+  "config": "tend-0.0001",
+  "cpu": 0,
+  "exit": 0,
+  "wall_s": 38.514,
+  "kernel": "packer-bench-r1-6",
+  "started": "2026-11-28T22:46:13+0000",
+  "finished": "2026-11-28T22:46:51+0000"
+}

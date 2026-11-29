@@ -1,0 +1,38 @@
+{
+  "solver": "packer-box",
+  "mode": "box",
+  "instance": "/data/strip/STOYAN_2004_EX4.json",
+  "seed": 2,
+  "budget_s": 600.0,
+  "items": 40,
+  "total_volume": 16175.652886597973,
+  "elapsed_s": 600.4998301449996,
+  "probes": 24,
+  "successful_probes": 18,
+  "overhead_s_estimate": 2.0480240070042868,
+  "best_box_volume": 71354.04040227966,
+  "best_extents": [
+    41.476890487337144,
+    41.47689048733713,
+    41.47689048733713
+  ],
+  "best_found_s": 529.9854035139979,
+  "box_density": 0.2266956824785662,
+  "settings": {
+    "instance": "/data/strip/STOYAN_2004_EX4.json",
+    "data_root": "/data",
+    "budget": 600.0,
+    "seed": 2,
+    "out": "/out",
+    "gap": 0.00035000000000000005,
+    "algorithm": "anneal",
+    "initial_step": 0.05,
+    "min_step": 0.002,
+    "reset_step": 0.02,
+    "probe_fraction": 0.15,
+    "min_probe": 5.0,
+    "max_probe": 120.0,
+    "kill_grace": 30.0
+  },
+  "packer_version": "3D Packing Solver v0.0.5"
+}

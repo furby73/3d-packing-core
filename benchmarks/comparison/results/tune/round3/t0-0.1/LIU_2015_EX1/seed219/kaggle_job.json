@@ -1,0 +1,44 @@
+{
+  "id": "tune/round3/t0-0.1/LIU_2015_EX1/seed219",
+  "binary": "tune",
+  "env": {
+    "PACKER_T0": 0.1,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+  },
+  "script": "probe_once.py",
+  "args": [
+    "--instance",
+    "{data}/strip/LIU_2015_EX1.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "35.14419629090994",
+    "--seconds",
+    "99.000",
+    "--seed",
+    "219",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.0002"
+  ],
+  "meta": {
+    "instance": "LIU_2015_EX1",
+    "seed": 219,
+    "env": {
+      "PACKER_T0": 0.1,
+      "PACKER_T_END": 0.001,
+      "PACKER_PHASE_PER_ITEM": 500
+    },
+    "target_height": 35.14419629090994,
+    "seconds": 99.00000000000001
+  },
+  "config": "t0-0.1",
+  "cpu": 1,
+  "exit": 0,
+  "wall_s": 57.109,
+  "kernel": "packer-bench-r3-0",
+  "started": "2026-11-29T02:53:03+0000",
+  "finished": "2026-11-29T02:54:00+0000"
+}

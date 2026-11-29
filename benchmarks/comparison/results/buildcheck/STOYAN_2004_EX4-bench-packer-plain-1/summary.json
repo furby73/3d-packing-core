@@ -1,0 +1,21 @@
+{
+  "instance": "/data/strip/STOYAN_2004_EX4.json",
+  "target_height": 70.25,
+  "seconds": 30.0,
+  "seed": 7,
+  "gap": 0.00035,
+  "exit": 0,
+  "success": false,
+  "achieved_height": null,
+  "wall_s": 31.562942676999228,
+  "search_seconds": 30.000167329,
+  "baseline_seconds": 1.841566962,
+  "preparation_seconds": 0.001692425,
+  "iterations": 87603,
+  "restarts": 4,
+  "bin_count": 2,
+  "stderr": "",
+  "items": 40,
+  "tuning_env": {},
+  "packer_version": "3D Packing Solver v0.0.5-tunable"
+}

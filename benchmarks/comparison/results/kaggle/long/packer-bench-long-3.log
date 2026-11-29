@@ -1,0 +1,12 @@
+[{"stream_name":"stdout","time":3.873021441,"data":"{\"allowed_cpus\": [0, 1, 2, 3], \"lanes\": [0, 1], \"packer_release\": \"3D Packing Solver v0.0.5\", \"packer_tune\": \"3D Packing Solver v0.0.5-tunable\", \"jobs\": 3}\n"}
+,{"stream_name":"stdout","time":3963.062842369,"data":"2026-11-29T00:53:35+0000 cpu=0 strip-long/packer-long/LAMAS_2022_CHESS/seed1 exit=0 wall=3959.181\n"}
+,{"stream_name":"stdout","time":3963.468036395,"data":"2026-11-29T00:53:36+0000 cpu=1 strip-long/packer-long/STOYAN_2004_EX5/seed0 exit=0 wall=3959.59\n"}
+,{"stream_name":"stdout","time":7922.368404543,"data":"2026-11-29T01:59:35+0000 cpu=0 strip-long/packer-long/STOYAN_2005_EX3/seed0 exit=0 wall=3959.302\n"}
+,{"stream_name":"stdout","time":7922.42041727,"data":"done packer-bench-long-3\n"}
+,{"stream_name":"stderr","time":7925.548389674,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":7925.548447737,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":7925.955440868,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":7925.955476921,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":7928.207723621,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7929.617550734,"data":"[NbConvertApp] Writing 304030 bytes to __results__.html\n"}
+]

@@ -1,0 +1,3692 @@
+{
+  "solver": "preform",
+  "instance": "print/FUSEX1_ENGINE.json",
+  "seed": 0,
+  "machine": "Fuse X1",
+  "preform_version": {
+    "version": "3.65.1.672"
+  },
+  "settings": {
+    "instance": "print/FUSEX1_ENGINE.json",
+    "machine": "Fuse X1",
+    "seed": 0,
+    "spacing": 0.0,
+    "wall": 0.0,
+    "mode": "PACK_HEIGHT",
+    "repair": "IGNORE",
+    "out": "D:\\3d-packing-core\\benchmarks\\comparison\\results\\print-gap0\\preform\\FUSEX1_ENGINE\\seed0"
+  },
+  "auto_pack_body": {
+    "model_spacing_mm": 0.0,
+    "distance_from_wall_mm": 0.0,
+    "seed": 0,
+    "packing_mode": "PACK_HEIGHT"
+  },
+  "auto_pack_response": {
+    "build_volume": {
+      "dimensions_mm": {
+        "x": 330,
+        "y": 330,
+        "z": 565
+      },
+      "fillet_radius_mm": 15
+    },
+    "id": "bee3b5cd-a288-46a8-b47f-86fd13dbfdd7",
+    "layer_count": 1043,
+    "material_usage": {
+      "mass_packing_density": 0.28059543996757774,
+      "total_powder_kg": 9.134692025254978,
+      "total_powder_ml": 20760.66369376131,
+      "total_sintered_powder_kg": 2.5631529277947442,
+      "total_sintered_powder_ml": 2669.9509664528587
+    },
+    "models": [
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -153.13258361816406,
+            "y": 12.245019912719727,
+            "z": 10.618804931640625
+          },
+          "min_corner": {
+            "x": -164.78074645996094,
+            "y": -16.39501953125,
+            "z": 0.8398046493530273
+          }
+        },
+        "canonical_model_hash": "c9b89b69c86155d47d0a79dcfcac00ece63e2b602490828db6b2b360",
+        "has_supports": false,
+        "id": "215ae832-210f-4561-bc5a-3029c65e0e0d",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "rocker_arm_3mm_hole",
+        "orientation": {
+          "x": 14.938105583190918,
+          "y": 90,
+          "z": 8.836362894726335e-07
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+        "position": {
+          "x": -169.95980834960938,
+          "y": -13.523662567138672,
+          "z": 10.618804931640625
+        },
+        "raw_mesh_hash": "3c50c7e1a794f663fa981240170545f2e901d0088c8e9f7b8cac22b2",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 32.90701675415039,
+            "y": 137.94874572753906,
+            "z": 10.618813514709473
+          },
+          "min_corner": {
+            "x": 4.266977310180664,
+            "y": 126.30058288574219,
+            "z": 0.839813232421875
+          }
+        },
+        "canonical_model_hash": "c9b89b69c86155d47d0a79dcfcac00ece63e2b602490828db6b2b360",
+        "has_supports": false,
+        "id": "a0d1a899-91e1-40fe-830d-4ca704d0adb6",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "rocker_arm_3mm_hole",
+        "orientation": {
+          "x": 75.06190490722656,
+          "y": 90,
+          "z": 180
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+        "position": {
+          "x": 30.035659790039062,
+          "y": 143.1278076171875,
+          "z": 0.839813232421875
+        },
+        "raw_mesh_hash": "3c50c7e1a794f663fa981240170545f2e901d0088c8e9f7b8cac22b2",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -22.523700714111328,
+            "y": -13.621957778930664,
+            "z": 10.174301147460938
+          },
+          "min_corner": {
+            "x": -31.14029884338379,
+            "y": -40.04203414916992,
+            "z": 1.2843017578125
+          }
+        },
+        "canonical_model_hash": "e6bb61a796d4fc34a371230d20a9d7c41fac2fa334112bc2b2e410fb",
+        "has_supports": false,
+        "id": "066d02f5-c841-4ae1-a2ed-0edb3a0f7da0",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "cam_bearing_cap",
+        "orientation": {
+          "x": 3.4150946248701075e-06,
+          "y": 90.00000762939453,
+          "z": 90.00000762939453
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\cam_bearing_cap.obj",
+        "position": {
+          "x": -31.14029884338379,
+          "y": -40.04203414916992,
+          "z": 1.2843017578125
+        },
+        "raw_mesh_hash": "e951096ca797ac85f3ed62bf37c59c32fd976f3d8cc3c4138158f9d1",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 51.740196228027344,
+            "y": 41.428810119628906,
+            "z": 31.95281982421875
+          },
+          "min_corner": {
+            "x": -2.204197883605957,
+            "y": -12.532793045043945,
+            "z": 11.505813598632812
+          }
+        },
+        "canonical_model_hash": "d651f79ee6c0d576404b0f39f8e159c8a1a901e1f017357379bca2c7",
+        "has_supports": false,
+        "id": "bfbf7ad6-12fa-4262-b45b-f3b2fe1ef41e",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "crank_pulley",
+        "orientation": {
+          "x": 1.486057499278104e-06,
+          "y": 180,
+          "z": 120.98419189453125
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_pulley.obj",
+        "position": {
+          "x": -12.248518943786621,
+          "y": 5.214775085449219,
+          "z": 31.95281982421875
+        },
+        "raw_mesh_hash": "5a486220dfad5745aa4dfde42ef8de8854c292cc746e94df47ce58af",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 111.21269226074219,
+            "y": -4.392181396484375,
+            "z": 3.285064697265625
+          },
+          "min_corner": {
+            "x": 78.67530059814453,
+            "y": -36.887821197509766,
+            "z": 0.17356157302856445
+          }
+        },
+        "canonical_model_hash": "14c845018024ec8fb93c83c717b0d4570f685c09c90c10d725e9acea",
+        "has_supports": false,
+        "id": "1824b09d-e092-4806-9556-c2f4175c4a74",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "comp_back_cover",
+        "orientation": {
+          "x": 3.088167886744486e-06,
+          "y": 180,
+          "z": 87.09687805175781
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\comp_back_cover.obj",
+        "position": {
+          "x": 79.54100036621094,
+          "y": -37.710731506347656,
+          "z": 3.285064697265625
+        },
+        "raw_mesh_hash": "30a08e66423d0ea31118d557de4afb78232696652bc4ff85206de09f",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 88.6248550415039,
+            "y": 12.382046699523926,
+            "z": 94.73597717285156
+          },
+          "min_corner": {
+            "x": -59.78529357910156,
+            "y": -160.9702911376953,
+            "z": 0.722664475440979
+          }
+        },
+        "canonical_model_hash": "5a80d2bb990805dd93bc8163f6f134282b3416a1b03d102baedc7030",
+        "has_supports": false,
+        "id": "535bafeb-ea74-4812-b750-9e8122b5ec37",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "engine_stand",
+        "orientation": {
+          "x": -0.37206679582595825,
+          "y": 1.8784255981445312,
+          "z": 179.9993438720703
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\engine_stand.obj",
+        "position": {
+          "x": 85.69548034667969,
+          "y": 12.380924224853516,
+          "z": -0.60333251953125
+        },
+        "raw_mesh_hash": "80ad603fc42ae275751013e29347a35f715149825848de127139f414",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 116.83561706542969,
+            "y": 114.31719970703125,
+            "z": 15.374724388122559
+          },
+          "min_corner": {
+            "x": 73.0523681640625,
+            "y": -40.01321029663086,
+            "z": 0.08392333984375
+          }
+        },
+        "canonical_model_hash": "3a95384199feb875fed394b29096d79b72c29ef49d6160335ff04fe4",
+        "has_supports": false,
+        "id": "ad0588fe-4b56-4d7f-b5af-fae2f57244b5",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "head_brace",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\head_brace.obj",
+        "position": {
+          "x": 73.0523681640625,
+          "y": -40.01321029663086,
+          "z": 0.08392333984375
+        },
+        "raw_mesh_hash": "631ed65b95f7f9a312419d05830de30980daf4bb808f608573905fde",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 105.59500122070312,
+            "y": -116.79898834228516,
+            "z": 22.259307861328125
+          },
+          "min_corner": {
+            "x": 76.03699493408203,
+            "y": -155.64898681640625,
+            "z": 9.19930648803711
+          }
+        },
+        "canonical_model_hash": "ef2e512387bdc58b562c0686ed944eb6200baaa17b82f575ee12307e",
+        "has_supports": false,
+        "id": "ac892626-398c-4fcb-a351-317393f0d781",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "crank_2",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": 180
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_2.obj",
+        "position": {
+          "x": 76.03699493408203,
+          "y": -116.79898834228516,
+          "z": 22.259307861328125
+        },
+        "raw_mesh_hash": "c46ca119aaddbb92a4022c9b67473bb3c74947ba1bdb00f518845704",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 142.57664489746094,
+            "y": -69.0044937133789,
+            "z": 14.174556732177734
+          },
+          "min_corner": {
+            "x": 67.95133209228516,
+            "y": -125.0114974975586,
+            "z": 1.2840576171875
+          }
+        },
+        "canonical_model_hash": "099a11ebff164b99832c356c588562007a08620847110acf6e822495",
+        "has_supports": false,
+        "id": "47ed7eeb-91f3-40bb-b218-6929926c09c5",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "ac_mount",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 180
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\ac_mount.obj",
+        "position": {
+          "x": 142.57664489746094,
+          "y": -69.0044937133789,
+          "z": 1.2840576171875
+        },
+        "raw_mesh_hash": "e693bfcc58e399ad480c106ef5155b951690eed26a96cd116947bfd4",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -35.46745681762695,
+            "y": -93.26956176757812,
+            "z": 2.901714324951172
+          },
+          "min_corner": {
+            "x": -51.22053527832031,
+            "y": -109.00242614746094,
+            "z": 0.556915283203125
+          }
+        },
+        "canonical_model_hash": "dc88d464ef055dd21b3f81142952968822c965cb7d0805a256e4749c",
+        "has_supports": false,
+        "id": "f6eed858-cd9f-4f2f-bc4c-b5390ebed013",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "exhaust_valves",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\exhaust_valves.obj",
+        "position": {
+          "x": -51.22053527832031,
+          "y": -109.00242614746094,
+          "z": 0.556915283203125
+        },
+        "raw_mesh_hash": "7125373e73ad82297c310158d91a6a73cce76c7cd08c012ad070de94",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 85.09949493408203,
+            "y": 58.25894546508789,
+            "z": 3.0628128051757812
+          },
+          "min_corner": {
+            "x": 71.76449584960938,
+            "y": 44.94104766845703,
+            "z": 0.39581298828125
+          }
+        },
+        "canonical_model_hash": "cbda8f3aa4c613e0e6f9d27a9774babd16c4e0f68501f673e42522a1",
+        "has_supports": false,
+        "id": "cde24f18-8cf4-4234-9f89-61f0f8a93476",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "spring_retainer",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": -136.4501953125
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+        "position": {
+          "x": 78.6644287109375,
+          "y": 61.020347595214844,
+          "z": 0.39581298828125
+        },
+        "raw_mesh_hash": "916052bdaa4e4dd21d456735a333ada4891a0366c9573e7c0ae913d0",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -12.4581298828125,
+            "y": 16.648818969726562,
+            "z": 94.72943115234375
+          },
+          "min_corner": {
+            "x": -160.86192321777344,
+            "y": -161.14837646484375,
+            "z": 0.7291724681854248
+          }
+        },
+        "canonical_model_hash": "0d7a21ddaede154f7c66f0f88652034919f66964cfd819ccd2790d53",
+        "has_supports": false,
+        "id": "50968dd4-50ce-4c83-92da-47c190a09752",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "stand",
+        "orientation": {
+          "x": 0.3681703805923462,
+          "y": -1.8632872104644775,
+          "z": -0.0005563434096984565
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\stand.obj",
+        "position": {
+          "x": -157.95616149902344,
+          "y": -161.1474151611328,
+          "z": -0.586090087890625
+        },
+        "raw_mesh_hash": "41a9c14f068a0913d73f1c4248962aec5fba56ee7124bdc5b91e0513",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -157.4919891357422,
+            "y": 91.11408996582031,
+            "z": 42.626068115234375
+          },
+          "min_corner": {
+            "x": -164.4919891357422,
+            "y": 49.237892150878906,
+            "z": 0.832550048828125
+          }
+        },
+        "canonical_model_hash": "4ecc3d894a989f9b7e86132441afcaa565d4655344a2f5e38486a6ba",
+        "has_supports": false,
+        "id": "646f9865-eb51-4e85-acd0-43bbf0079ac4",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "gears_helical_30x10",
+        "orientation": {
+          "x": -5.122642050991999e-06,
+          "y": -90,
+          "z": 78.00017547607422
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\gears_helical_30x10.obj",
+        "position": {
+          "x": -157.4919891357422,
+          "y": 45.35080337524414,
+          "z": 37.81626892089844
+        },
+        "raw_mesh_hash": "3a22f4e6ccd2565f283d71ff837a16cbf3644c7a5468242fe6438801",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -46.18506622314453,
+            "y": -30.03399658203125,
+            "z": 41.46413040161133
+          },
+          "min_corner": {
+            "x": -77.65489959716797,
+            "y": -52.5260009765625,
+            "z": 9.99448013305664
+          }
+        },
+        "canonical_model_hash": "c0352630b27da9177b8f3d3fc895275314a34150a128295082bd7cc5",
+        "has_supports": false,
+        "id": "531551c1-83bb-4dd5-92cb-1153c4ca49ef",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "piston",
+        "orientation": {
+          "x": -90,
+          "y": 172.66111755371094,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\piston.obj",
+        "position": {
+          "x": -44.303497314453125,
+          "y": -52.5260009765625,
+          "z": 12.13360595703125
+        },
+        "raw_mesh_hash": "9e3e0b07e221e8b3a0e33d0efefb5424c3707bdd2d387b895a4d6d9c",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -58.56031799316406,
+            "y": 30.51422882080078,
+            "z": 49.59421920776367
+          },
+          "min_corner": {
+            "x": -98.30367279052734,
+            "y": -26.386228561401367,
+            "z": 9.864423751831055
+          }
+        },
+        "canonical_model_hash": "3580d122227edac079d0c23941629a813f8c9fb42f4b01ae01372d4c",
+        "has_supports": false,
+        "id": "f4a47d0f-2b2e-4bed-8eb4-76be5b6def8f",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "compressor",
+        "orientation": {
+          "x": -90,
+          "y": -86.27564239501953,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\compressor.obj",
+        "position": {
+          "x": -99.54146575927734,
+          "y": -26.38669204711914,
+          "z": 11.192230224609375
+        },
+        "raw_mesh_hash": "9d0a25ca773302c7fd2a0355f418f52086612ec5b49360ccf44d316f",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 164.81307983398438,
+            "y": 136.0700225830078,
+            "z": 10.620895385742188
+          },
+          "min_corner": {
+            "x": 153.0982208251953,
+            "y": 107.4605941772461,
+            "z": 0.8377500772476196
+          }
+        },
+        "canonical_model_hash": "c9b89b69c86155d47d0a79dcfcac00ece63e2b602490828db6b2b360",
+        "has_supports": false,
+        "id": "65b2e98b-0408-4504-8200-d69f8c50d252",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "rocker_arm_3mm_hole",
+        "orientation": {
+          "x": 14.496137619018555,
+          "y": -89.97265625,
+          "z": 0.007317572366446257
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+        "position": {
+          "x": 169.8391571044922,
+          "y": 110.24824523925781,
+          "z": 0.837066650390625
+        },
+        "raw_mesh_hash": "3c50c7e1a794f663fa981240170545f2e901d0088c8e9f7b8cac22b2",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 89.21894836425781,
+            "y": 99.54749298095703,
+            "z": 3.06280517578125
+          },
+          "min_corner": {
+            "x": 75.90104675292969,
+            "y": 86.21249389648438,
+            "z": 0.39580535888671875
+          }
+        },
+        "canonical_model_hash": "cbda8f3aa4c613e0e6f9d27a9774babd16c4e0f68501f673e42522a1",
+        "has_supports": false,
+        "id": "07a3ad64-9321-4da9-aa3a-cbe89a4b8078",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "spring_retainer",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": -46.450191497802734
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+        "position": {
+          "x": 91.9803466796875,
+          "y": 93.1124267578125,
+          "z": 3.06280517578125
+        },
+        "raw_mesh_hash": "916052bdaa4e4dd21d456735a333ada4891a0366c9573e7c0ae913d0",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 159.45213317871094,
+            "y": -110.30244445800781,
+            "z": 14.259303092956543
+          },
+          "min_corner": {
+            "x": 113.23696899414062,
+            "y": -162.17657470703125,
+            "z": 1.199301838874817
+          }
+        },
+        "canonical_model_hash": "d6c9a417ff09a8f926a6a4b30805d7c9ccc6aee52b3a6ec16e3889a4",
+        "has_supports": false,
+        "id": "6be5cd7e-7d6c-4ff5-bdee-9959b28bef11",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "crank_1_mirror",
+        "orientation": {
+          "x": -1.4032992112333886e-05,
+          "y": 1.159290263785806e-06,
+          "z": 18.6273250579834
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_1_mirror.obj",
+        "position": {
+          "x": 126.37499237060547,
+          "y": -169.02938842773438,
+          "z": 1.199310302734375
+        },
+        "raw_mesh_hash": "5e3ae3271cfff8acfc960f775f7907ab148863f42bffd0669847fc15",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 4.078006267547607,
+            "y": 142.1699981689453,
+            "z": 99.06831359863281
+          },
+          "min_corner": {
+            "x": -160.94200134277344,
+            "y": 18.821989059448242,
+            "z": 0.39031982421875
+          }
+        },
+        "canonical_model_hash": "c31b6f99b9334272f834a6900b51a164e185c7bc9eb1205e9e7713c2",
+        "has_supports": false,
+        "id": "3410de1e-1e5b-4cc6-aaad-705a6797ca26",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "22RE_block",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\22RE_block.obj",
+        "position": {
+          "x": 4.078006267547607,
+          "y": 18.821989059448242,
+          "z": 0.39031982421875
+        },
+        "raw_mesh_hash": "17ddd1e5e7b8c64cc019f4e95654f2dc3eb93dab0549d08c2a0538ae",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 160.74600219726562,
+            "y": 146.49400329589844,
+            "z": 99.06831359863281
+          },
+          "min_corner": {
+            "x": 37.397987365722656,
+            "y": -18.526004791259766,
+            "z": 0.39031982421875
+          }
+        },
+        "canonical_model_hash": "517ed51cf43f39e5ae7bcdfd51d99872420892605346985026dffb3e",
+        "has_supports": false,
+        "id": "154a3ef9-2682-4362-ad19-58dc4ff0c31c",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "22RE_block_no_support",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\22RE_block_no_support.obj",
+        "position": {
+          "x": 37.397987365722656,
+          "y": -18.526004791259766,
+          "z": 0.39031982421875
+        },
+        "raw_mesh_hash": "4605a3aa81a2d4fc781026ac47f7ca7219b9e42a9b6b6fcbd80cda30",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 0.8260402679443359,
+            "y": 27.012298583984375,
+            "z": 10.174301147460938
+          },
+          "min_corner": {
+            "x": -25.594036102294922,
+            "y": 18.395700454711914,
+            "z": 1.2843017578125
+          }
+        },
+        "canonical_model_hash": "e6bb61a796d4fc34a371230d20a9d7c41fac2fa334112bc2b2e410fb",
+        "has_supports": false,
+        "id": "eec0e686-9d2c-47a2-a749-3d9c5f196de3",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "cam_bearing_cap",
+        "orientation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\cam_bearing_cap.obj",
+        "position": {
+          "x": -25.594036102294922,
+          "y": 27.012298583984375,
+          "z": 1.2843017578125
+        },
+        "raw_mesh_hash": "e951096ca797ac85f3ed62bf37c59c32fd976f3d8cc3c4138158f9d1",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 13.674792289733887,
+            "y": -83.32505798339844,
+            "z": 29.463302612304688
+          },
+          "min_corner": {
+            "x": -34.314788818359375,
+            "y": -131.33094787597656,
+            "z": 9.995304107666016
+          }
+        },
+        "canonical_model_hash": "d4e84a777bccfd361eecde904135db37eeed551d51846567d68fa909",
+        "has_supports": false,
+        "id": "1225f62b-eb32-47b3-b69f-d60e693612dc",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "ac_pulley",
+        "orientation": {
+          "x": -6.258994744712254e-06,
+          "y": 180,
+          "z": -132.802734375
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\ac_pulley.obj",
+        "position": {
+          "x": -9.013092994689941,
+          "y": -73.41345977783203,
+          "z": 29.463302612304688
+        },
+        "raw_mesh_hash": "101bac9827aae6de757bfb8674cff299bccc014b8caab65475e1aa75",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -121.5088119506836,
+            "y": -109.11651611328125,
+            "z": 2.603240966796875
+          },
+          "min_corner": {
+            "x": -134.42715454101562,
+            "y": -122.05146789550781,
+            "z": 0.8553626537322998
+          }
+        },
+        "canonical_model_hash": "8c3edd3f806095f57db627a68e694742e36689124ebae5c0e28e062f",
+        "has_supports": false,
+        "id": "e061ec58-c2aa-4613-bbb2-a10a1a287637",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "intake_valve",
+        "orientation": {
+          "x": -5.186219595998409e-07,
+          "y": -180,
+          "z": -171.29058837890625
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_valve.obj",
+        "position": {
+          "x": -133.3828125,
+          "y": -108.219970703125,
+          "z": 2.603240966796875
+        },
+        "raw_mesh_hash": "945b17255b0c15779f22eaffe8a39e299d7e685fb5612c09d6601d28",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 56.117000579833984,
+            "y": 146.26199340820312,
+            "z": 37.50730895996094
+          },
+          "min_corner": {
+            "x": 9.93099594116211,
+            "y": 80.77799224853516,
+            "z": 29.951309204101562
+          }
+        },
+        "canonical_model_hash": "0900e6d489970cbf025872d58d22a16a89b5310dbf14eb8d6a93908d",
+        "has_supports": false,
+        "id": "86b7a3de-0ae9-4e8f-9cea-0e81bcd209ce",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "rear_main",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": -90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rear_main.obj",
+        "position": {
+          "x": 56.117000579833984,
+          "y": 146.26199340820312,
+          "z": 37.50730895996094
+        },
+        "raw_mesh_hash": "4c23bedeb781caa3ba603e893778ce490e27bf5ae072b601c307c951",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 144.25599670410156,
+            "y": -24.006498336791992,
+            "z": 14.441262245178223
+          },
+          "min_corner": {
+            "x": 115.80799102783203,
+            "y": -33.785499572753906,
+            "z": 1.017364501953125
+          }
+        },
+        "canonical_model_hash": "69cf3b4aeea863084bf4e89416b9db446a1a935d1dc005f16fd0b0dd",
+        "has_supports": false,
+        "id": "d65c3407-448b-4d92-8d2a-5b99c2c66c8f",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "connecting_rod_cap",
+        "orientation": {
+          "x": 90,
+          "y": 0,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_cap.obj",
+        "position": {
+          "x": 115.80799102783203,
+          "y": -24.006498336791992,
+          "z": 1.017364501953125
+        },
+        "raw_mesh_hash": "b37166fb76f51e5c1261a937eb24f7a967096809e06b298ba16237d4",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 113.98694610595703,
+            "y": 95.41950225830078,
+            "z": 3.0628128051757812
+          },
+          "min_corner": {
+            "x": 100.6690444946289,
+            "y": 82.08450317382812,
+            "z": 0.39581298828125
+          }
+        },
+        "canonical_model_hash": "cbda8f3aa4c613e0e6f9d27a9774babd16c4e0f68501f673e42522a1",
+        "has_supports": false,
+        "id": "77bfd167-fd66-4fff-b006-c2c9b9dacfa2",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "spring_retainer",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 133.54981994628906
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+        "position": {
+          "x": 116.74834442138672,
+          "y": 88.51956939697266,
+          "z": 0.39581298828125
+        },
+        "raw_mesh_hash": "916052bdaa4e4dd21d456735a333ada4891a0366c9573e7c0ae913d0",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 88.3624267578125,
+            "y": 22.324539184570312,
+            "z": 2.901714324951172
+          },
+          "min_corner": {
+            "x": 72.62956237792969,
+            "y": 6.5714616775512695,
+            "z": 0.556915283203125
+          }
+        },
+        "canonical_model_hash": "dc88d464ef055dd21b3f81142952968822c965cb7d0805a256e4749c",
+        "has_supports": false,
+        "id": "7071ff8d-b5bf-47e1-96b8-a5f7ba3ad740",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "exhaust_valves",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": -90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\exhaust_valves.obj",
+        "position": {
+          "x": 72.62956237792969,
+          "y": 22.324539184570312,
+          "z": 0.556915283203125
+        },
+        "raw_mesh_hash": "7125373e73ad82297c310158d91a6a73cce76c7cd08c012ad070de94",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 162.59054565429688,
+            "y": -134.62542724609375,
+            "z": 36.99688720703125
+          },
+          "min_corner": {
+            "x": 134.62542724609375,
+            "y": -162.59054565429688,
+            "z": 22.46173858642578
+          }
+        },
+        "canonical_model_hash": "4de1e6a2102f3ee069a91b0f49765111f828cc3886cc0a0cd97f6026",
+        "has_supports": false,
+        "id": "e53e1837-b5c2-4fb5-8b63-ea4d36a472df",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "crankend",
+        "orientation": {
+          "x": -3.1551362553727813e-06,
+          "y": -180,
+          "z": 135
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crankend.obj",
+        "position": {
+          "x": 128.80653381347656,
+          "y": -148.6079864501953,
+          "z": 36.99688720703125
+        },
+        "raw_mesh_hash": "01b5a35beaa25856740672476fdf5a9f0b5f2acc35cdde22316785d8",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 115.88208770751953,
+            "y": 127.33999633789062,
+            "z": 42.62605285644531
+          },
+          "min_corner": {
+            "x": 74.00588989257812,
+            "y": 120.33999633789062,
+            "z": 0.8325357437133789
+          }
+        },
+        "canonical_model_hash": "c48c400ebff113be65519259361cf842e8c2cf06c907452bdfbd285d",
+        "has_supports": false,
+        "id": "ab9a5585-5d3c-48fb-a2cb-bf9c437921a1",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "gears_helical_30x10r",
+        "orientation": {
+          "x": 90,
+          "y": 11.999809265136719,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\gears_helical_30x10r.obj",
+        "position": {
+          "x": 70.1187973022461,
+          "y": 127.33999633789062,
+          "z": 5.642333984375
+        },
+        "raw_mesh_hash": "565548951f68ceccbb179c59b6b7fda98f657affa1db60649efe2aa4",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -61.4882926940918,
+            "y": -134.3839874267578,
+            "z": 22.618816375732422
+          },
+          "min_corner": {
+            "x": -124.2717056274414,
+            "y": -162.8319854736328,
+            "z": 12.839813232421875
+          }
+        },
+        "canonical_model_hash": "43845b342a6fe2aa1337f9dc99b4742b626c4c5b2953d2716fd27c48",
+        "has_supports": false,
+        "id": "184939f5-2f7a-4e86-af41-ac24774058de",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "connecting_rod_3mm_hole",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": -90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_3mm_hole.obj",
+        "position": {
+          "x": -124.2717056274414,
+          "y": -134.3839874267578,
+          "z": 12.839813232421875
+        },
+        "raw_mesh_hash": "b374d629ca347d5d9cdb058e89c2618737c07e83253e9e58f3be6066",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 14.223999977111816,
+            "y": -100.70428466796875,
+            "z": 46.61881637573242
+          },
+          "min_corner": {
+            "x": -14.223999977111816,
+            "y": -163.48770141601562,
+            "z": 36.839813232421875
+          }
+        },
+        "canonical_model_hash": "43845b342a6fe2aa1337f9dc99b4742b626c4c5b2953d2716fd27c48",
+        "has_supports": false,
+        "id": "84c7aa1c-6ef3-4be2-91b8-c619319beb30",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "connecting_rod_3mm_hole",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 180
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_3mm_hole.obj",
+        "position": {
+          "x": 14.223999977111816,
+          "y": -100.70428466796875,
+          "z": 36.839813232421875
+        },
+        "raw_mesh_hash": "b374d629ca347d5d9cdb058e89c2618737c07e83253e9e58f3be6066",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 108.1540298461914,
+            "y": 138.60499572753906,
+            "z": 10.037618637084961
+          },
+          "min_corner": {
+            "x": 81.73395538330078,
+            "y": 129.71499633789062,
+            "z": 1.4210205078125
+          }
+        },
+        "canonical_model_hash": "e6bb61a796d4fc34a371230d20a9d7c41fac2fa334112bc2b2e410fb",
+        "has_supports": false,
+        "id": "f19155f4-85ba-43b4-83ee-077a936668a5",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "cam_bearing_cap",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\cam_bearing_cap.obj",
+        "position": {
+          "x": 81.73395538330078,
+          "y": 129.71499633789062,
+          "z": 1.4210205078125
+        },
+        "raw_mesh_hash": "e951096ca797ac85f3ed62bf37c59c32fd976f3d8cc3c4138158f9d1",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -126.12799072265625,
+            "y": 87.20793914794922,
+            "z": 14.618804931640625
+          },
+          "min_corner": {
+            "x": -154.57598876953125,
+            "y": 73.78404235839844,
+            "z": 4.839804649353027
+          }
+        },
+        "canonical_model_hash": "69cf3b4aeea863084bf4e89416b9db446a1a935d1dc005f16fd0b0dd",
+        "has_supports": false,
+        "id": "5255b78b-b651-42c1-aec5-753666c4279d",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "connecting_rod_cap",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_cap.obj",
+        "position": {
+          "x": -126.12799072265625,
+          "y": 73.78404235839844,
+          "z": 14.618804931640625
+        },
+        "raw_mesh_hash": "b37166fb76f51e5c1261a937eb24f7a967096809e06b298ba16237d4",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -157.81698608398438,
+            "y": -30.516998291015625,
+            "z": 6.9043121337890625
+          },
+          "min_corner": {
+            "x": -164.1669921875,
+            "y": -56.170997619628906,
+            "z": 0.554313063621521
+          }
+        },
+        "canonical_model_hash": "69cc33bb54d9f8ac91b1a5ebed7ea63d647d6349af6f2f8d9f2b8c45",
+        "has_supports": false,
+        "id": "5dcf5fee-6167-4e1a-a9a1-75be5ab6ba8b",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "fan_spacer",
+        "orientation": {
+          "x": 90,
+          "y": 259.99969482421875,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\fan_spacer.obj",
+        "position": {
+          "x": -157.31387329101562,
+          "y": -30.516998291015625,
+          "z": 1.153900146484375
+        },
+        "raw_mesh_hash": "e69c7149048d2c55db1627f284f45ba809dbe5fd5f390a9ffce69e9d",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 5.636367321014404,
+            "y": 47.80147171020508,
+            "z": 112.04562377929688
+          },
+          "min_corner": {
+            "x": -22.153663635253906,
+            "y": -56.00444030761719,
+            "z": 51.412994384765625
+          }
+        },
+        "canonical_model_hash": "73b64d6fd8e0724b5a9dc7524948d43c8e37b77012f0080ce721022f",
+        "has_supports": false,
+        "id": "f2696055-e417-4ffc-b976-f300c7389646",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "intake_manifold_upper_part_2",
+        "orientation": {
+          "x": 0.10918576270341873,
+          "y": -90.02855682373047,
+          "z": -93.90448760986328
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_manifold_upper_part_2.obj",
+        "position": {
+          "x": 5.459929943084717,
+          "y": 49.729881286621094,
+          "z": 57.05534362792969
+        },
+        "raw_mesh_hash": "c49ff77d181b3dc043920e78538311456b090a847a2ccff8ec834d9b",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 127.433349609375,
+            "y": 14.287749290466309,
+            "z": 7.35198974609375
+          },
+          "min_corner": {
+            "x": 116.11863708496094,
+            "y": -10.159749031066895,
+            "z": 0.10663986206054688
+          }
+        },
+        "canonical_model_hash": "365a1992bb46adcba492abf67c98318873a8cc927baf25104e294ae2",
+        "has_supports": false,
+        "id": "a9336eaa-1212-4adc-926e-89c3b5c71f5b",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "compressor_mount",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": 90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\compressor_mount.obj",
+        "position": {
+          "x": 116.11863708496094,
+          "y": -10.159749031066895,
+          "z": 7.35198974609375
+        },
+        "raw_mesh_hash": "aac1f6bff17edc2f687ef1d16dabd09358ee1da7816cef05d7357dde",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 164.34280395507812,
+            "y": -96.08199310302734,
+            "z": 41.46422576904297
+          },
+          "min_corner": {
+            "x": 132.87315368652344,
+            "y": -118.5739974975586,
+            "z": 9.994394302368164
+          }
+        },
+        "canonical_model_hash": "c0352630b27da9177b8f3d3fc895275314a34150a128295082bd7cc5",
+        "has_supports": false,
+        "id": "374a821e-0692-462e-a210-3629f1e8be68",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "piston",
+        "orientation": {
+          "x": 90,
+          "y": -82.6611328125,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\piston.obj",
+        "position": {
+          "x": 162.20367431640625,
+          "y": -96.08199310302734,
+          "z": 8.112823486328125
+        },
+        "raw_mesh_hash": "9e3e0b07e221e8b3a0e33d0efefb5424c3707bdd2d387b895a4d6d9c",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 152.69705200195312,
+            "y": 162.02020263671875,
+            "z": 103.28558349609375
+          },
+          "min_corner": {
+            "x": 49.57489776611328,
+            "y": 151.70779418945312,
+            "z": 0.17302274703979492
+          }
+        },
+        "canonical_model_hash": "657857f55d59111092eba82c7bf812332dec6e6fccf7a2d41ea3c87f",
+        "has_supports": false,
+        "id": "a339e701-2e7f-4d38-b905-e586834ea8ea",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "flywheel",
+        "orientation": {
+          "x": 90,
+          "y": 7.827752113342285,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\flywheel.obj",
+        "position": {
+          "x": 43.032840728759766,
+          "y": 162.02020263671875,
+          "z": 7.66595458984375
+        },
+        "raw_mesh_hash": "7099c28081fe0a66040e71e67d1fc576d43715d2b8c0a0efe0b5fd3b",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 111.48699188232422,
+            "y": -45.93446350097656,
+            "z": 13.952317237854004
+          },
+          "min_corner": {
+            "x": 99.0409927368164,
+            "y": -65.52153015136719,
+            "z": 1.506317138671875
+          }
+        },
+        "canonical_model_hash": "89bff70ac3b6c3ce8660aab02801a8eb94b19eff3df32b4a4d6c731c",
+        "has_supports": false,
+        "id": "e9fb4543-c490-43e5-9d1a-028db1684e72",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "throttle_linkage",
+        "orientation": {
+          "x": 3.4150946248701075e-06,
+          "y": 90.00000762939453,
+          "z": 90.00000762939453
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\throttle_linkage.obj",
+        "position": {
+          "x": 99.0409927368164,
+          "y": -65.52153015136719,
+          "z": 1.506317138671875
+        },
+        "raw_mesh_hash": "97f566741477f86c1b0d7576858e993b736eeea5bc7ee65c597a3385",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 101.40316772460938,
+            "y": 10.595474243164062,
+            "z": 2.603240966796875
+          },
+          "min_corner": {
+            "x": 88.48481750488281,
+            "y": -2.3394744396209717,
+            "z": 0.8553638458251953
+          }
+        },
+        "canonical_model_hash": "8c3edd3f806095f57db627a68e694742e36689124ebae5c0e28e062f",
+        "has_supports": false,
+        "id": "0b6620b4-88f3-4197-92f9-edf12216278d",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "intake_valve",
+        "orientation": {
+          "x": -6.03253829467576e-06,
+          "y": 180,
+          "z": 8.709416389465332
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_valve.obj",
+        "position": {
+          "x": 100.35881805419922,
+          "y": -3.236018657684326,
+          "z": 2.603240966796875
+        },
+        "raw_mesh_hash": "945b17255b0c15779f22eaffe8a39e299d7e685fb5612c09d6601d28",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 164.3298797607422,
+            "y": 104.22386169433594,
+            "z": 15.295745849609375
+          },
+          "min_corner": {
+            "x": 149.37294006347656,
+            "y": 40.260353088378906,
+            "z": 0.16287803649902344
+          }
+        },
+        "canonical_model_hash": "f8cd45ed71e6fb114976103baa517417d2e721c3f718b8f3da45fb1d",
+        "has_supports": false,
+        "id": "7a7ca985-c9de-4873-b7ac-a29151f21862",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "camshaft1",
+        "orientation": {
+          "x": -87.16179656982422,
+          "y": -0.10650920867919922,
+          "z": 9.912175178527832
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\camshaft1.obj",
+        "position": {
+          "x": 150.20132446289062,
+          "y": 40.13758850097656,
+          "z": 14.785369873046875
+        },
+        "raw_mesh_hash": "fc8ac0160bff1ab8f3f18f1ea544c36b8149c847a2212fc85ace2e6d",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 39.547000885009766,
+            "y": 58.64099884033203,
+            "z": 14.25931167602539
+          },
+          "min_corner": {
+            "x": 9.988997459411621,
+            "y": 19.790996551513672,
+            "z": 1.199310302734375
+          }
+        },
+        "canonical_model_hash": "ef2e512387bdc58b562c0686ed944eb6200baaa17b82f575ee12307e",
+        "has_supports": false,
+        "id": "f2ca850f-fab1-432c-9377-9b9c3674e864",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "crank_2",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_2.obj",
+        "position": {
+          "x": 9.988997459411621,
+          "y": 19.790996551513672,
+          "z": 1.199310302734375
+        },
+        "raw_mesh_hash": "c46ca119aaddbb92a4022c9b67473bb3c74947ba1bdb00f518845704",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -37.41284942626953,
+            "y": -82.2447509765625,
+            "z": 21.73055648803711
+          },
+          "min_corner": {
+            "x": -45.147151947021484,
+            "y": -120.0272445678711,
+            "z": 1.728057861328125
+          }
+        },
+        "canonical_model_hash": "bb09f9d7216c7ee5d363272bb142c93c4dac6208bcd768f1859d58c2",
+        "has_supports": false,
+        "id": "5ca71dec-e56c-4824-b4a4-b8d5144124b5",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "main_cap",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\main_cap.obj",
+        "position": {
+          "x": -37.41284942626953,
+          "y": -120.0272445678711,
+          "z": 1.728057861328125
+        },
+        "raw_mesh_hash": "c065d1798364831c301b2b3d1eba5ddc54037455344ac1f90acd4a56",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 117.2584228515625,
+            "y": 30.580535888671875,
+            "z": 2.901702880859375
+          },
+          "min_corner": {
+            "x": 101.52555847167969,
+            "y": 14.827459335327148,
+            "z": 0.5569038391113281
+          }
+        },
+        "canonical_model_hash": "dc88d464ef055dd21b3f81142952968822c965cb7d0805a256e4749c",
+        "has_supports": false,
+        "id": "2b22288a-54b0-4a42-9bae-f33a763a3907",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "exhaust_valves",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": 90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\exhaust_valves.obj",
+        "position": {
+          "x": 101.52555847167969,
+          "y": 14.827459335327148,
+          "z": 2.901702880859375
+        },
+        "raw_mesh_hash": "7125373e73ad82297c310158d91a6a73cce76c7cd08c012ad070de94",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 31.813247680664062,
+            "y": 102.05078887939453,
+            "z": 14.157066345214844
+          },
+          "min_corner": {
+            "x": 9.466751098632812,
+            "y": 79.58119201660156,
+            "z": 1.30157470703125
+          }
+        },
+        "canonical_model_hash": "8b4c5d35ba881f8096612f0c02f556987988d0c47dc81da0037b0691",
+        "has_supports": false,
+        "id": "57c89327-3c81-4d85-80fb-98ee0a3eb22a",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "crank_gear",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_gear.obj",
+        "position": {
+          "x": 31.813247680664062,
+          "y": 79.58119201660156,
+          "z": 1.30157470703125
+        },
+        "raw_mesh_hash": "a3f0e42906b986c26096304a7da410fac04ad72bee3033b8af353f3c",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 63.83001708984375,
+            "y": 162.74908447265625,
+            "z": 10.620868682861328
+          },
+          "min_corner": {
+            "x": 35.22059631347656,
+            "y": 151.0342254638672,
+            "z": 0.8377218246459961
+          }
+        },
+        "canonical_model_hash": "c9b89b69c86155d47d0a79dcfcac00ece63e2b602490828db6b2b360",
+        "has_supports": false,
+        "id": "4759b06d-5a11-4655-8ff8-dd141ae12ee5",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "rocker_arm_3mm_hole",
+        "orientation": {
+          "x": 75.50387573242188,
+          "y": -90.10578918457031,
+          "z": 179.89808654785156
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+        "position": {
+          "x": 38.008243560791016,
+          "y": 167.77516174316406,
+          "z": 10.621551513671875
+        },
+        "raw_mesh_hash": "3c50c7e1a794f663fa981240170545f2e901d0088c8e9f7b8cac22b2",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 99.53894805908203,
+            "y": 85.09950256347656,
+            "z": 3.06280517578125
+          },
+          "min_corner": {
+            "x": 86.2210464477539,
+            "y": 71.7645034790039,
+            "z": 0.39580535888671875
+          }
+        },
+        "canonical_model_hash": "cbda8f3aa4c613e0e6f9d27a9774babd16c4e0f68501f673e42522a1",
+        "has_supports": false,
+        "id": "fef72e6b-4db4-416f-a1c6-780292eae11e",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "spring_retainer",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": 133.54981994628906
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+        "position": {
+          "x": 83.45964813232422,
+          "y": 78.19956970214844,
+          "z": 3.06280517578125
+        },
+        "raw_mesh_hash": "916052bdaa4e4dd21d456735a333ada4891a0366c9573e7c0ae913d0",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -101.36000061035156,
+            "y": 39.647708892822266,
+            "z": 34.618804931640625
+          },
+          "min_corner": {
+            "x": -129.80799865722656,
+            "y": -23.135704040527344,
+            "z": 24.839801788330078
+          }
+        },
+        "canonical_model_hash": "43845b342a6fe2aa1337f9dc99b4742b626c4c5b2953d2716fd27c48",
+        "has_supports": false,
+        "id": "96d5b27b-5568-4cfc-945d-143623ab26d8",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "connecting_rod_3mm_hole",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": 180
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_3mm_hole.obj",
+        "position": {
+          "x": -129.80799865722656,
+          "y": 39.647708892822266,
+          "z": 34.618804931640625
+        },
+        "raw_mesh_hash": "b374d629ca347d5d9cdb058e89c2618737c07e83253e9e58f3be6066",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 103.67549133300781,
+            "y": 109.85894775390625,
+            "z": 3.0628128051757812
+          },
+          "min_corner": {
+            "x": 90.34049224853516,
+            "y": 96.54104614257812,
+            "z": 0.39581298828125
+          }
+        },
+        "canonical_model_hash": "cbda8f3aa4c613e0e6f9d27a9774babd16c4e0f68501f673e42522a1",
+        "has_supports": false,
+        "id": "78c5008d-c216-4e88-bded-b3f583cc36fe",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "spring_retainer",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": -136.4501953125
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+        "position": {
+          "x": 97.24042510986328,
+          "y": 112.62034606933594,
+          "z": 0.39581298828125
+        },
+        "raw_mesh_hash": "916052bdaa4e4dd21d456735a333ada4891a0366c9573e7c0ae913d0",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 63.62176513671875,
+            "y": -24.900598526000977,
+            "z": 10.620895385742188
+          },
+          "min_corner": {
+            "x": 51.90690231323242,
+            "y": -53.51002502441406,
+            "z": 0.8377507925033569
+          }
+        },
+        "canonical_model_hash": "c9b89b69c86155d47d0a79dcfcac00ece63e2b602490828db6b2b360",
+        "has_supports": false,
+        "id": "6d5758be-1d5f-4fef-874e-47e959d51634",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "rocker_arm_3mm_hole",
+        "orientation": {
+          "x": -14.496139526367188,
+          "y": 89.97267150878906,
+          "z": -179.99269104003906
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+        "position": {
+          "x": 46.880828857421875,
+          "y": -27.688247680664062,
+          "z": 0.837066650390625
+        },
+        "raw_mesh_hash": "3c50c7e1a794f663fa981240170545f2e901d0088c8e9f7b8cac22b2",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 131.93310546875,
+            "y": -28.451171875,
+            "z": 68.93031311035156
+          },
+          "min_corner": {
+            "x": 0.0780029296875,
+            "y": -157.40899658203125,
+            "z": 54.5283088684082
+          }
+        },
+        "canonical_model_hash": "f58e50299c30ec49f59afdb0f1d0bd2d3df40d7b68fcf50cf27c5c46",
+        "has_supports": false,
+        "id": "6b7be3ab-61c1-4769-9236-2e985b104c33",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "fan",
+        "orientation": {
+          "x": -4.351014013082022e-06,
+          "y": 180,
+          "z": 36.45537567138672
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\fan.obj",
+        "position": {
+          "x": 77.61421203613281,
+          "y": -185.9852294921875,
+          "z": 68.9302978515625
+        },
+        "raw_mesh_hash": "f6420391317fb0de2509da4a99c9526d7cc5fb31f59b1215d096ac44",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 57.01490020751953,
+            "y": -50.31318664550781,
+            "z": 40.975311279296875
+          },
+          "min_corner": {
+            "x": 25.545066833496094,
+            "y": -81.7828369140625,
+            "z": 18.483306884765625
+          }
+        },
+        "canonical_model_hash": "c0352630b27da9177b8f3d3fc895275314a34150a128295082bd7cc5",
+        "has_supports": false,
+        "id": "b5f4e7e0-0518-4cfe-947f-4a9c12b8f732",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "piston",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": 172.6611328125
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\piston.obj",
+        "position": {
+          "x": 23.663497924804688,
+          "y": -52.45231246948242,
+          "z": 40.975311279296875
+        },
+        "raw_mesh_hash": "9e3e0b07e221e8b3a0e33d0efefb5424c3707bdd2d387b895a4d6d9c",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 52.16263961791992,
+            "y": 89.31085205078125,
+            "z": 30.175567626953125
+          },
+          "min_corner": {
+            "x": 9.757355690002441,
+            "y": 46.91313934326172,
+            "z": 1.2830657958984375
+          }
+        },
+        "canonical_model_hash": "eab0ad13ea4fe95a7251344dbf9bab34a65868ee9f75860fcdfcfc0b",
+        "has_supports": false,
+        "id": "8720261c-70bf-4b06-a388-c60e7922ba31",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "fan_pulley",
+        "orientation": {
+          "x": -1.7901057844937895e-06,
+          "y": -180,
+          "z": 91.08490753173828
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\fan_pulley.obj",
+        "position": {
+          "x": 9.363503456115723,
+          "y": 47.31452560424805,
+          "z": 30.175567626953125
+        },
+        "raw_mesh_hash": "06475e6ac9d3aa20c7f69a3b29c2f5636dae384cbbb8fd2b65024cb6",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -141.00668334960938,
+            "y": -124.4679946899414,
+            "z": 23.458602905273438
+          },
+          "min_corner": {
+            "x": -164.4652862548828,
+            "y": -131.46798706054688,
+            "z": 3.814697265625e-06
+          }
+        },
+        "canonical_model_hash": "d2abce39e8609503eff55f85a62ed5b1e94fe70c212e9f818ff7c65c",
+        "has_supports": false,
+        "id": "bfbfe06e-bffa-49a7-a03f-d3e282c9412d",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "gears_helical_16r",
+        "orientation": {
+          "x": 90,
+          "y": 90,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\gears_helical_16r.obj",
+        "position": {
+          "x": -164.4652862548828,
+          "y": -124.4679946899414,
+          "z": 23.458602905273438
+        },
+        "raw_mesh_hash": "055474645f9879d9d54c2d16f699f8039012ebd85294f9e2659c9c58",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 100.60134887695312,
+            "y": 67.95175170898438,
+            "z": 7.35198974609375
+          },
+          "min_corner": {
+            "x": 89.28663635253906,
+            "y": 43.504249572753906,
+            "z": 0.10663986206054688
+          }
+        },
+        "canonical_model_hash": "365a1992bb46adcba492abf67c98318873a8cc927baf25104e294ae2",
+        "has_supports": false,
+        "id": "9a8abf78-e1a3-4e16-8eb2-6e79c8f8c003",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "compressor_mount",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": 90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\compressor_mount.obj",
+        "position": {
+          "x": 89.28663635253906,
+          "y": 43.504249572753906,
+          "z": 7.35198974609375
+        },
+        "raw_mesh_hash": "aac1f6bff17edc2f687ef1d16dabd09358ee1da7816cef05d7357dde",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -27.89883804321289,
+            "y": 50.21574020385742,
+            "z": 102.70831298828125
+          },
+          "min_corner": {
+            "x": -133.2287139892578,
+            "y": -58.38990020751953,
+            "z": 72.75031280517578
+          }
+        },
+        "canonical_model_hash": "dfeef3455ff8932315774ffdba460c147acf98b11417ccb2b6f7e2bc",
+        "has_supports": false,
+        "id": "d1ccc563-5341-4e52-9d83-fba8dac28767",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "timing_cover",
+        "orientation": {
+          "x": -3.1630229386792053e-06,
+          "y": -180,
+          "z": -84.375
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\timing_cover.obj",
+        "position": {
+          "x": -27.89883804321289,
+          "y": 50.041465759277344,
+          "z": 102.70831298828125
+        },
+        "raw_mesh_hash": "4cc5a32007aa2a5df54eb7afa1355157e875f3584b1160445ca365b1",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 99.38899230957031,
+            "y": 31.78603744506836,
+            "z": 10.03759765625
+          },
+          "min_corner": {
+            "x": 90.49899291992188,
+            "y": 5.365961074829102,
+            "z": 1.420999526977539
+          }
+        },
+        "canonical_model_hash": "e6bb61a796d4fc34a371230d20a9d7c41fac2fa334112bc2b2e410fb",
+        "has_supports": false,
+        "id": "a4c8d438-a9e4-4721-924a-0e9091d9f29f",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "cam_bearing_cap",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": 90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\cam_bearing_cap.obj",
+        "position": {
+          "x": 90.49899291992188,
+          "y": 5.365961074829102,
+          "z": 10.03759765625
+        },
+        "raw_mesh_hash": "e951096ca797ac85f3ed62bf37c59c32fd976f3d8cc3c4138158f9d1",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -72.39396667480469,
+            "y": 164.81307983398438,
+            "z": 10.620868682861328
+          },
+          "min_corner": {
+            "x": -101.0033950805664,
+            "y": 153.0982208251953,
+            "z": 0.8377218246459961
+          }
+        },
+        "canonical_model_hash": "c9b89b69c86155d47d0a79dcfcac00ece63e2b602490828db6b2b360",
+        "has_supports": false,
+        "id": "ac242344-caa8-4826-91b5-b2d5f9e748e7",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "rocker_arm_3mm_hole",
+        "orientation": {
+          "x": 75.50387573242188,
+          "y": -90.10578918457031,
+          "z": 179.89808654785156
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+        "position": {
+          "x": -98.21574401855469,
+          "y": 169.8391571044922,
+          "z": 10.621551513671875
+        },
+        "raw_mesh_hash": "3c50c7e1a794f663fa981240170545f2e901d0088c8e9f7b8cac22b2",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -134.3839874267578,
+            "y": -59.33605194091797,
+            "z": 10.618813514709473
+          },
+          "min_corner": {
+            "x": -162.8319854736328,
+            "y": -72.75994873046875,
+            "z": 0.839813232421875
+          }
+        },
+        "canonical_model_hash": "69cf3b4aeea863084bf4e89416b9db446a1a935d1dc005f16fd0b0dd",
+        "has_supports": false,
+        "id": "178de60b-f9bf-4306-a082-ca93fefa5e7c",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "connecting_rod_cap",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_cap.obj",
+        "position": {
+          "x": -162.8319854736328,
+          "y": -72.75994873046875,
+          "z": 0.839813232421875
+        },
+        "raw_mesh_hash": "b37166fb76f51e5c1261a937eb24f7a967096809e06b298ba16237d4",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -49.80400085449219,
+            "y": -96.15763854980469,
+            "z": 109.12577819824219
+          },
+          "min_corner": {
+            "x": -152.46800231933594,
+            "y": -163.72369384765625,
+            "z": 74.33282470703125
+          }
+        },
+        "canonical_model_hash": "b118bc9df42ecaa95471a0047d3fd085577358d2d2e6a76caf92cb77",
+        "has_supports": false,
+        "id": "e360a2b2-c0c8-4796-99be-d41a9355b56d",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "intake_manifold_upper_part_1",
+        "orientation": {
+          "x": -46.942352294921875,
+          "y": 3.984539489465533e-06,
+          "z": -9.176433195534628e-06
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_manifold_upper_part_1.obj",
+        "position": {
+          "x": -152.46800231933594,
+          "y": -163.72369384765625,
+          "z": 109.125732421875
+        },
+        "raw_mesh_hash": "c3c8b5e7717b04a2010901390be8d9c9f32b606ca89b3bfc6b60da3e",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 43.656002044677734,
+            "y": 156.53500366210938,
+            "z": 108.00030517578125
+          },
+          "min_corner": {
+            "x": 10.007991790771484,
+            "y": -36.822998046875,
+            "z": 39.45829772949219
+          }
+        },
+        "canonical_model_hash": "09c41c7cfa71ade3bf0bd59be07038b00edf848bccd404009768ea51",
+        "has_supports": false,
+        "id": "bdf5ffe1-0d1a-4f9c-a6ca-39ba26faf800",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "head_scaled",
+        "orientation": {
+          "x": 0,
+          "y": -90,
+          "z": 180
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\head_scaled.obj",
+        "position": {
+          "x": 43.656002044677734,
+          "y": 156.53500366210938,
+          "z": 108.00030517578125
+        },
+        "raw_mesh_hash": "cab962776175d96644602ed6d98980adb7b09a6f0dd5a419e49d9ec4",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -122.54898071289062,
+            "y": -124.84642791748047,
+            "z": 27.447786331176758
+          },
+          "min_corner": {
+            "x": -162.45726013183594,
+            "y": -164.11355590820312,
+            "z": 0.010807037353515625
+          }
+        },
+        "canonical_model_hash": "446038411cc6a722b1e74c846d524060704b918ff3b8d13031d8b797",
+        "has_supports": false,
+        "id": "6285d77e-649d-424d-94c4-d4d473f21eb1",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "right_motor_mount",
+        "orientation": {
+          "x": -1.7075473124350538e-06,
+          "y": -121.7837905883789,
+          "z": -90.00001525878906
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\right_motor_mount.obj",
+        "position": {
+          "x": -122.54898071289062,
+          "y": -124.84642791748047,
+          "z": 1.181610107421875
+        },
+        "raw_mesh_hash": "e03bcdc5f7655d18e4088ed4e4462887b5b9898e98a548cf26de81e5",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 146.91847229003906,
+            "y": -39.898353576660156,
+            "z": 53.470848083496094
+          },
+          "min_corner": {
+            "x": -6.726568222045898,
+            "y": -162.38241577148438,
+            "z": 9.987785339355469
+          }
+        },
+        "canonical_model_hash": "97ca761e64877e12a10edd3ee27763ef166a51c85c940d8f4a65a716",
+        "has_supports": false,
+        "id": "64d63f4b-78db-414b-9ec3-8408cb3f1ed0",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "header",
+        "orientation": {
+          "x": -1.5786393880844116,
+          "y": -17.44719696044922,
+          "z": -94.99484252929688
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\header.obj",
+        "position": {
+          "x": 17.636280059814453,
+          "y": -30.13514518737793,
+          "z": -22.69293212890625
+        },
+        "raw_mesh_hash": "7587e99cbdfade679bd0373661a21a5390659ded1686b2ec363d4154",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -121.21728515625,
+            "y": -13.57712173461914,
+            "z": 23.422821044921875
+          },
+          "min_corner": {
+            "x": -163.57472229003906,
+            "y": -52.47087097167969,
+            "z": 0.0357818603515625
+          }
+        },
+        "canonical_model_hash": "02b76496ef937e0391035684042e27d18b5e771bfc82a282e3eeaca2",
+        "has_supports": false,
+        "id": "8096f365-bf5d-4fc3-b999-a39e76a9a46e",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "left_motor_mount",
+        "orientation": {
+          "x": 5.122642050991999e-06,
+          "y": 48.528533935546875,
+          "z": -90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\left_motor_mount.obj",
+        "position": {
+          "x": -163.57472229003906,
+          "y": -13.577125549316406,
+          "z": 21.950958251953125
+        },
+        "raw_mesh_hash": "12976dafb9ff3ff8aad5fae3da4db67872222f34aa618f53ddb22e50",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 114.04801177978516,
+            "y": -60.770843505859375,
+            "z": 22.259313583374023
+          },
+          "min_corner": {
+            "x": 67.8275375366211,
+            "y": -112.63525390625,
+            "z": 9.199313163757324
+          }
+        },
+        "canonical_model_hash": "d9661499cebb22e5ca973c51fc3ff43f7a46d55a79a4196272057dd0",
+        "has_supports": false,
+        "id": "04b3b19d-1e2c-4dff-9b25-08fd7f16504c",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "crank_1",
+        "orientation": {
+          "x": 1.11298470528709e-06,
+          "y": -180,
+          "z": -18.756425857543945
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_1.obj",
+        "position": {
+          "x": 125.27252197265625,
+          "y": -104.5019760131836,
+          "z": 22.259307861328125
+        },
+        "raw_mesh_hash": "9343bf4ba254264d0515f142c5b8231863ac24a685a902574eaeaf35",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -126.16502380371094,
+            "y": -82.42144775390625,
+            "z": 26.397785186767578
+          },
+          "min_corner": {
+            "x": -162.7922821044922,
+            "y": -119.84904479980469,
+            "z": 1.0608367919921875
+          }
+        },
+        "canonical_model_hash": "5bf69fcb1f906687e269664997abc0880565826478fab6788a32283e",
+        "has_supports": false,
+        "id": "7476f157-82c8-4660-b355-a32c79380e21",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "throttle_body",
+        "orientation": {
+          "x": 89.65058135986328,
+          "y": 145.56341552734375,
+          "z": 55.59965896606445
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\throttle_body.obj",
+        "position": {
+          "x": -162.85032653808594,
+          "y": -82.43267822265625,
+          "z": 26.438888549804688
+        },
+        "raw_mesh_hash": "6d29d2e2a8831e59d559465a02f17f972140a90a22139bafc3a4bd16",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 119.17735290527344,
+            "y": -138.4482421875,
+            "z": 7.351978302001953
+          },
+          "min_corner": {
+            "x": 107.86264038085938,
+            "y": -162.89573669433594,
+            "z": 0.10662841796875
+          }
+        },
+        "canonical_model_hash": "365a1992bb46adcba492abf67c98318873a8cc927baf25104e294ae2",
+        "has_supports": false,
+        "id": "4ce25610-9bc5-4b2f-b9ff-bf655d6c73c8",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "compressor_mount",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": -90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\compressor_mount.obj",
+        "position": {
+          "x": 107.86264038085938,
+          "y": -138.4482421875,
+          "z": 0.10662841796875
+        },
+        "raw_mesh_hash": "aac1f6bff17edc2f687ef1d16dabd09358ee1da7816cef05d7357dde",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 126.1711654663086,
+            "y": -47.1965217590332,
+            "z": 2.603240966796875
+          },
+          "min_corner": {
+            "x": 113.25281524658203,
+            "y": -60.1314697265625,
+            "z": 0.8553638458251953
+          }
+        },
+        "canonical_model_hash": "8c3edd3f806095f57db627a68e694742e36689124ebae5c0e28e062f",
+        "has_supports": false,
+        "id": "49df1db4-f3b6-492b-b7d7-72ec7f2fae23",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "intake_valve",
+        "orientation": {
+          "x": -6.03253829467576e-06,
+          "y": 180,
+          "z": 8.709416389465332
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_valve.obj",
+        "position": {
+          "x": 125.12681579589844,
+          "y": -61.02801513671875,
+          "z": 2.603240966796875
+        },
+        "raw_mesh_hash": "945b17255b0c15779f22eaffe8a39e299d7e685fb5612c09d6601d28",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 98.6437759399414,
+            "y": -45.599246978759766,
+            "z": 41.94736099243164
+          },
+          "min_corner": {
+            "x": 58.221065521240234,
+            "y": -57.60074996948242,
+            "z": 1.5112810134887695
+          }
+        },
+        "canonical_model_hash": "0cff8b5e68bd65255fc8f67513f62263f75bf380f2f1e032bcdeeecc",
+        "has_supports": false,
+        "id": "1a694db7-4aa5-4b76-90e0-737f4201741b",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "fan_clutch",
+        "orientation": {
+          "x": -90,
+          "y": 159.34295654296875,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\fan_clutch.obj",
+        "position": {
+          "x": 104.50267791748047,
+          "y": -57.60074996948242,
+          "z": 9.945892333984375
+        },
+        "raw_mesh_hash": "58bb5f97bb1212ad044b4c78ab7167d0452a2a4f7e033e7c1a1cc44c",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -35.34007263183594,
+            "y": -64.36561584472656,
+            "z": 76.19546508789062
+          },
+          "min_corner": {
+            "x": -142.16390991210938,
+            "y": -154.52305603027344,
+            "z": 35.263126373291016
+          }
+        },
+        "canonical_model_hash": "03da721ba2802d938c3247379bf0163c889e0b8fb1fad409da628303",
+        "has_supports": false,
+        "id": "275fb180-f0e1-421a-a706-050ac6c15dba",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "intake_manifold_upper",
+        "orientation": {
+          "x": -43.65827178955078,
+          "y": -0.00537867983803153,
+          "z": 0.006466141436249018
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_manifold_upper.obj",
+        "position": {
+          "x": -142.1615447998047,
+          "y": -160.41046142578125,
+          "z": 42.02708435058594
+        },
+        "raw_mesh_hash": "d55bc973204d13bc8a619f6fc8853a12e0410db03d6f0d3f61366b4d",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -0.9545001983642578,
+            "y": 160.765625,
+            "z": 29.949804306030273
+          },
+          "min_corner": {
+            "x": -32.069496154785156,
+            "y": 132.3223419189453,
+            "z": 1.5087918043136597
+          }
+        },
+        "canonical_model_hash": "4a0441d43d6c969b504afd6bfb1d33debdbf34df5a90c69d59fcb1ef",
+        "has_supports": false,
+        "id": "25a3a1dd-73fa-4e78-8496-9c5c413e440e",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "oil_filter",
+        "orientation": {
+          "x": -4.375589924165979e-06,
+          "y": -90,
+          "z": -3.5678164958953857
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\oil_filter.obj",
+        "position": {
+          "x": -0.9545001983642578,
+          "y": 133.2347869873047,
+          "z": 0.648956298828125
+        },
+        "raw_mesh_hash": "5e23b8e30421b1728eb5052c1c8e8a78d32b6fb8168d7f8229d62b10",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -38.940521240234375,
+            "y": -131.8288116455078,
+            "z": 2.6032543182373047
+          },
+          "min_corner": {
+            "x": -51.87547302246094,
+            "y": -144.74716186523438,
+            "z": 0.855377197265625
+          }
+        },
+        "canonical_model_hash": "8c3edd3f806095f57db627a68e694742e36689124ebae5c0e28e062f",
+        "has_supports": false,
+        "id": "791adf17-a965-48a4-a73f-a1cb05590e8c",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "intake_valve",
+        "orientation": {
+          "x": 9.955365385394543e-06,
+          "y": 4.553789096917171e-07,
+          "z": 98.70941162109375
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_valve.obj",
+        "position": {
+          "x": -38.04397964477539,
+          "y": -143.70281982421875,
+          "z": 0.855377197265625
+        },
+        "raw_mesh_hash": "945b17255b0c15779f22eaffe8a39e299d7e685fb5612c09d6601d28",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 51.856903076171875,
+            "y": 136.5218963623047,
+            "z": 27.72930908203125
+          },
+          "min_corner": {
+            "x": 10.063095092773438,
+            "y": 94.64608764648438,
+            "z": 3.72930908203125
+          }
+        },
+        "canonical_model_hash": "79f5cece3002c2f9241924594672ea9e5a28ee5a19127a97aae36f09",
+        "has_supports": false,
+        "id": "e13c1a7c-1edc-426c-8bdf-94d43f938472",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "cam_gear",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": -90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\cam_gear.obj",
+        "position": {
+          "x": 51.856903076171875,
+          "y": 136.5218963623047,
+          "z": 27.72930908203125
+        },
+        "raw_mesh_hash": "8c7718675ce0271601540dfb711d3a19e8724e14412a4587120b7313",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 63.03626251220703,
+            "y": -69.50975036621094,
+            "z": 22.259307861328125
+          },
+          "min_corner": {
+            "x": 11.234480857849121,
+            "y": -116.0088882446289,
+            "z": 9.199310302734375
+          }
+        },
+        "canonical_model_hash": "d9661499cebb22e5ca973c51fc3ff43f7a46d55a79a4196272057dd0",
+        "has_supports": false,
+        "id": "6a16b8a1-aeb8-4a29-895e-c013ce399ccf",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "crank_1",
+        "orientation": {
+          "x": 4.916099101137661e-07,
+          "y": -6.980323519201193e-07,
+          "z": -109.6875
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_1.obj",
+        "position": {
+          "x": 19.785499572753906,
+          "y": -58.18123245239258,
+          "z": 9.199310302734375
+        },
+        "raw_mesh_hash": "9343bf4ba254264d0515f142c5b8231863ac24a685a902574eaeaf35",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -8.578547477722168,
+            "y": 88.4254150390625,
+            "z": 24.7359619140625
+          },
+          "min_corner": {
+            "x": -28.57345199584961,
+            "y": 68.43810272216797,
+            "z": 6.722661972045898
+          }
+        },
+        "canonical_model_hash": "05b875d70ba62b2e2bdfeb1eaa6a712a964590c32b44c4e3753bd0ae",
+        "has_supports": false,
+        "id": "d86a8e9e-9d5f-4cd3-a03c-32e0ce761205",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "crank_spacer",
+        "orientation": {
+          "x": 7.46814009744412e-07,
+          "y": 180,
+          "z": 25.2630672454834
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_spacer.obj",
+        "position": {
+          "x": -13.803009033203125,
+          "y": 65.11279296875,
+          "z": 24.7359619140625
+        },
+        "raw_mesh_hash": "bdaaf8034d5c1ee21d9ecf17f2868490b9f7b9221464f1230dfe67b2",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -26.312049865722656,
+            "y": -43.567996978759766,
+            "z": 10.618813514709473
+          },
+          "min_corner": {
+            "x": -39.73594665527344,
+            "y": -72.01599884033203,
+            "z": 0.839813232421875
+          }
+        },
+        "canonical_model_hash": "69cf3b4aeea863084bf4e89416b9db446a1a935d1dc005f16fd0b0dd",
+        "has_supports": false,
+        "id": "23f6ec00-7c9d-4962-a4df-f6f40b8904a1",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "connecting_rod_cap",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": -90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_cap.obj",
+        "position": {
+          "x": -39.73594665527344,
+          "y": -43.567996978759766,
+          "z": 0.839813232421875
+        },
+        "raw_mesh_hash": "b37166fb76f51e5c1261a937eb24f7a967096809e06b298ba16237d4",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 122.625,
+            "y": 148.94598388671875,
+            "z": 30.508319854736328
+          },
+          "min_corner": {
+            "x": 83.77499389648438,
+            "y": 135.885986328125,
+            "z": 0.9503173828125
+          }
+        },
+        "canonical_model_hash": "ef2e512387bdc58b562c0686ed944eb6200baaa17b82f575ee12307e",
+        "has_supports": false,
+        "id": "dbece85e-c7dd-4df4-8b79-30a1687e8c5c",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "crank_2",
+        "orientation": {
+          "x": 90,
+          "y": -90,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_2.obj",
+        "position": {
+          "x": 122.625,
+          "y": 148.94598388671875,
+          "z": 0.9503173828125
+        },
+        "raw_mesh_hash": "c46ca119aaddbb92a4022c9b67473bb3c74947ba1bdb00f518845704",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 23.17949867248535,
+            "y": 120.17894744873047,
+            "z": 3.06280517578125
+          },
+          "min_corner": {
+            "x": 9.844500541687012,
+            "y": 106.86104583740234,
+            "z": 0.39580535888671875
+          }
+        },
+        "canonical_model_hash": "cbda8f3aa4c613e0e6f9d27a9774babd16c4e0f68501f673e42522a1",
+        "has_supports": false,
+        "id": "26166962-b3db-4f39-9b46-ccff643e90f3",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "spring_retainer",
+        "orientation": {
+          "x": -6.342843335005455e-06,
+          "y": 180,
+          "z": -136.4501953125
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+        "position": {
+          "x": 16.27956771850586,
+          "y": 122.94034576416016,
+          "z": 3.06280517578125
+        },
+        "raw_mesh_hash": "916052bdaa4e4dd21d456735a333ada4891a0366c9573e7c0ae913d0",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 118.11494445800781,
+            "y": 58.26749801635742,
+            "z": 3.06280517578125
+          },
+          "min_corner": {
+            "x": 104.79704284667969,
+            "y": 44.93250274658203,
+            "z": 0.39580535888671875
+          }
+        },
+        "canonical_model_hash": "cbda8f3aa4c613e0e6f9d27a9774babd16c4e0f68501f673e42522a1",
+        "has_supports": false,
+        "id": "7ce16e43-3b21-4cbc-a633-81988449566b",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "spring_retainer",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": -46.450191497802734
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+        "position": {
+          "x": 120.8763427734375,
+          "y": 51.83243179321289,
+          "z": 3.06280517578125
+        },
+        "raw_mesh_hash": "916052bdaa4e4dd21d456735a333ada4891a0366c9573e7c0ae913d0",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 13.4847412109375,
+            "y": -26.485748291015625,
+            "z": 98.17930603027344
+          },
+          "min_corner": {
+            "x": -162.0927276611328,
+            "y": -76.71424865722656,
+            "z": 9.279304504394531
+          }
+        },
+        "canonical_model_hash": "f131b244210d1a4b43b46af95e22cbbfa49bfd6463d34b4c83a22c80",
+        "has_supports": false,
+        "id": "bbbd9c0a-715c-4465-a457-d6a0282d82b3",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "oil_pan",
+        "orientation": {
+          "x": -90,
+          "y": 0,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\oil_pan.obj",
+        "position": {
+          "x": -162.0927276611328,
+          "y": -76.71424865722656,
+          "z": 98.17930603027344
+        },
+        "raw_mesh_hash": "47b6b2c570b12683063e97a1a67261b43caf22ab727ffe524006695f",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 163.72222900390625,
+            "y": -36.002479553222656,
+            "z": 14.259307861328125
+          },
+          "min_corner": {
+            "x": 117.22309875488281,
+            "y": -87.80426025390625,
+            "z": 1.199310302734375
+          }
+        },
+        "canonical_model_hash": "d9661499cebb22e5ca973c51fc3ff43f7a46d55a79a4196272057dd0",
+        "has_supports": false,
+        "id": "a6a7caf4-d521-4fb9-876c-07f643380309",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "crank_1",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 160.3125
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_1.obj",
+        "position": {
+          "x": 175.05075073242188,
+          "y": -44.553497314453125,
+          "z": 1.199310302734375
+        },
+        "raw_mesh_hash": "9343bf4ba254264d0515f142c5b8231863ac24a685a902574eaeaf35",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 162.9169921875,
+            "y": 162.65940856933594,
+            "z": 10.618813514709473
+          },
+          "min_corner": {
+            "x": 134.27696228027344,
+            "y": 151.01124572753906,
+            "z": 0.839813232421875
+          }
+        },
+        "canonical_model_hash": "c9b89b69c86155d47d0a79dcfcac00ece63e2b602490828db6b2b360",
+        "has_supports": false,
+        "id": "c7f384be-7a23-43f5-a695-cb7b266405ff",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "rocker_arm_3mm_hole",
+        "orientation": {
+          "x": -75.06190490722656,
+          "y": -90,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+        "position": {
+          "x": 137.1483154296875,
+          "y": 145.83218383789062,
+          "z": 0.839813232421875
+        },
+        "raw_mesh_hash": "3c50c7e1a794f663fa981240170545f2e901d0088c8e9f7b8cac22b2",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 99.89803314208984,
+            "y": -125.72370147705078,
+            "z": 10.17431640625
+          },
+          "min_corner": {
+            "x": 73.47795867919922,
+            "y": -134.34030151367188,
+            "z": 1.2843170166015625
+          }
+        },
+        "canonical_model_hash": "e6bb61a796d4fc34a371230d20a9d7c41fac2fa334112bc2b2e410fb",
+        "has_supports": false,
+        "id": "5960683c-704e-4cf4-83a2-852c287df5e7",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "cam_bearing_cap",
+        "orientation": {
+          "x": -90,
+          "y": 0,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\cam_bearing_cap.obj",
+        "position": {
+          "x": 73.47795867919922,
+          "y": -134.34030151367188,
+          "z": 10.17431640625
+        },
+        "raw_mesh_hash": "e951096ca797ac85f3ed62bf37c59c32fd976f3d8cc3c4138158f9d1",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 47.13274383544922,
+            "y": 103.0830078125,
+            "z": 10.618804931640625
+          },
+          "min_corner": {
+            "x": 35.48459243774414,
+            "y": 74.4429702758789,
+            "z": 0.8398046493530273
+          }
+        },
+        "canonical_model_hash": "c9b89b69c86155d47d0a79dcfcac00ece63e2b602490828db6b2b360",
+        "has_supports": false,
+        "id": "5fed4efb-f1f0-48bc-8525-b58a62821ba3",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "rocker_arm_3mm_hole",
+        "orientation": {
+          "x": -14.938105583190918,
+          "y": -90,
+          "z": 180
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\rocker_arm_3mm_hole.obj",
+        "position": {
+          "x": 52.31181335449219,
+          "y": 100.21165466308594,
+          "z": 10.618804931640625
+        },
+        "raw_mesh_hash": "3c50c7e1a794f663fa981240170545f2e901d0088c8e9f7b8cac22b2",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 34.310813903808594,
+            "y": 163.98199462890625,
+            "z": 33.4642219543457
+          },
+          "min_corner": {
+            "x": 2.8411617279052734,
+            "y": 141.489990234375,
+            "z": 1.9943923950195312
+          }
+        },
+        "canonical_model_hash": "c0352630b27da9177b8f3d3fc895275314a34150a128295082bd7cc5",
+        "has_supports": false,
+        "id": "e8d4281e-cc81-41da-9177-bec2f66a095c",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "piston",
+        "orientation": {
+          "x": -90,
+          "y": 82.6611328125,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\piston.obj",
+        "position": {
+          "x": 32.17168426513672,
+          "y": 141.489990234375,
+          "z": 35.345794677734375
+        },
+        "raw_mesh_hash": "9e3e0b07e221e8b3a0e33d0efefb5424c3707bdd2d387b895a4d6d9c",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -105.42424774169922,
+            "y": 141.88134765625,
+            "z": 7.351978302001953
+          },
+          "min_corner": {
+            "x": -129.8717498779297,
+            "y": 130.56663513183594,
+            "z": 0.10662841796875
+          }
+        },
+        "canonical_model_hash": "365a1992bb46adcba492abf67c98318873a8cc927baf25104e294ae2",
+        "has_supports": false,
+        "id": "0a3eac56-dd9a-4874-8877-5b2589bc8c53",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "compressor_mount",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 180
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\compressor_mount.obj",
+        "position": {
+          "x": -105.42424774169922,
+          "y": 141.88134765625,
+          "z": 0.10662841796875
+        },
+        "raw_mesh_hash": "aac1f6bff17edc2f687ef1d16dabd09358ee1da7816cef05d7357dde",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -92.54899597167969,
+            "y": -30.11099624633789,
+            "z": 22.25931167602539
+          },
+          "min_corner": {
+            "x": -122.10699462890625,
+            "y": -68.96099853515625,
+            "z": 9.199310302734375
+          }
+        },
+        "canonical_model_hash": "ef2e512387bdc58b562c0686ed944eb6200baaa17b82f575ee12307e",
+        "has_supports": false,
+        "id": "af8f4c8a-9709-47a9-aa3e-534e1b0b08d1",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "crank_2",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\crank_2.obj",
+        "position": {
+          "x": -122.10699462890625,
+          "y": -68.96099853515625,
+          "z": 9.199310302734375
+        },
+        "raw_mesh_hash": "c46ca119aaddbb92a4022c9b67473bb3c74947ba1bdb00f518845704",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 29.32770538330078,
+            "y": -72.46399688720703,
+            "z": 42.618804931640625
+          },
+          "min_corner": {
+            "x": -33.45570755004883,
+            "y": -100.91199493408203,
+            "z": 32.83980178833008
+          }
+        },
+        "canonical_model_hash": "43845b342a6fe2aa1337f9dc99b4742b626c4c5b2953d2716fd27c48",
+        "has_supports": false,
+        "id": "c69ab68b-c568-43ef-bf06-88054f75ca86",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "connecting_rod_3mm_hole",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": 90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\connecting_rod_3mm_hole.obj",
+        "position": {
+          "x": -33.45570755004883,
+          "y": -100.91199493408203,
+          "z": 42.618804931640625
+        },
+        "raw_mesh_hash": "b374d629ca347d5d9cdb058e89c2618737c07e83253e9e58f3be6066",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 164.28598022460938,
+            "y": 118.20700073242188,
+            "z": 92.94432067871094
+          },
+          "min_corner": {
+            "x": 132.9299774169922,
+            "y": -76.927001953125,
+            "z": 26.514305114746094
+          }
+        },
+        "canonical_model_hash": "29ae2ce2b08ed85779e2d4a5e345c3e118873ea5be095e1600f551a2",
+        "has_supports": false,
+        "id": "edd8dc42-f1b3-4f1c-810f-61df4c31170d",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "valve_cover",
+        "orientation": {
+          "x": 0,
+          "y": -90,
+          "z": 180
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\valve_cover.obj",
+        "position": {
+          "x": 164.28598022460938,
+          "y": 118.20700073242188,
+          "z": 92.94432067871094
+        },
+        "raw_mesh_hash": "8926e95993588a03e36043db0234ff8d24d26cf82a2d1a4955fe2240",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 154.4709930419922,
+            "y": -87.50598907470703,
+            "z": 108.55331420898438
+          },
+          "min_corner": {
+            "x": -38.88700866699219,
+            "y": -156.04598999023438,
+            "z": 74.90530395507812
+          }
+        },
+        "canonical_model_hash": "5fa4aff711c8c42035c4230bfe45ad4ac8de83d9141385c6d79afd4f",
+        "has_supports": false,
+        "id": "20b177d5-90c4-4e74-8aaf-7e7ed0fb8509",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "head_ported",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": -90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\head_ported.obj",
+        "position": {
+          "x": 154.4709930419922,
+          "y": -87.50598907470703,
+          "z": 108.55331420898438
+        },
+        "raw_mesh_hash": "5f2e323a48f409009f3543ac49f1b722e19cf5deb6240e35c8cd3cce",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 91.76054382324219,
+            "y": -65.09600067138672,
+            "z": 9.734893798828125
+          },
+          "min_corner": {
+            "x": 81.61544036865234,
+            "y": -75.25599670410156,
+            "z": 1.7237319946289062
+          }
+        },
+        "canonical_model_hash": "6cdb8531c2567afaa63a94960fb4fd296787a442595d60546cda9c3b",
+        "has_supports": false,
+        "id": "1de4c752-1220-4407-8be9-cd4663efcaf0",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "spacer",
+        "orientation": {
+          "x": -1.0616570762067568e-05,
+          "y": 180,
+          "z": -49.65546417236328
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spacer.obj",
+        "position": {
+          "x": 93.84367370605469,
+          "y": -69.59857940673828,
+          "z": 9.734893798828125
+        },
+        "raw_mesh_hash": "a9ceb53f2ae1fa6ec127257970e606bb245d1c288d2bd541ab1369bf",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 164.32681274414062,
+            "y": 31.99103355407715,
+            "z": 17.309024810791016
+          },
+          "min_corner": {
+            "x": 149.42892456054688,
+            "y": -31.990169525146484,
+            "z": 2.14959716796875
+          }
+        },
+        "canonical_model_hash": "0740e9057fbc18e55bd9f77e3d7eee5b5ecaae400c08440b6356ab35",
+        "has_supports": false,
+        "id": "89d8f33d-40f5-49ac-ae7b-8607d2931bf6",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "camshaft2",
+        "orientation": {
+          "x": 86.9991226196289,
+          "y": 0.7167608737945557,
+          "z": 165.33151245117188
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\camshaft2.obj",
+        "position": {
+          "x": 166.89797973632812,
+          "y": 32.0260124206543,
+          "z": 14.653289794921875
+        },
+        "raw_mesh_hash": "281bed68a0570652e377192ab04dbeaeef651f9440d91c653364e62a",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 36.49729919433594,
+            "y": 26.17729949951172,
+            "z": 15.22930908203125
+          },
+          "min_corner": {
+            "x": 13.03869915008545,
+            "y": 2.718700408935547,
+            "z": 8.22930908203125
+          }
+        },
+        "canonical_model_hash": "a32236fff5ead881ef486932a3dc0a6e9bc9f5f443c944cce354266e",
+        "has_supports": false,
+        "id": "7c1010dc-5214-49ca-bb1d-6c34804e3546",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "gears_helical_16",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": -90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\gears_helical_16.obj",
+        "position": {
+          "x": 13.03869915008545,
+          "y": 26.17729949951172,
+          "z": 8.22930908203125
+        },
+        "raw_mesh_hash": "a55860630d9649db337f6d8d2d8bcdbf0a7f5027d044e5e728b1b27e",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 164.73043823242188,
+            "y": -93.25946044921875,
+            "z": 2.901702880859375
+          },
+          "min_corner": {
+            "x": 148.99757385253906,
+            "y": -109.01253509521484,
+            "z": 0.5569038391113281
+          }
+        },
+        "canonical_model_hash": "dc88d464ef055dd21b3f81142952968822c965cb7d0805a256e4749c",
+        "has_supports": false,
+        "id": "0f23d526-ce19-4524-9dc9-4bf3438ac180",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "exhaust_valves",
+        "orientation": {
+          "x": 0,
+          "y": 180,
+          "z": 90
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\exhaust_valves.obj",
+        "position": {
+          "x": 148.99757385253906,
+          "y": -109.01253509521484,
+          "z": 2.901702880859375
+        },
+        "raw_mesh_hash": "7125373e73ad82297c310158d91a6a73cce76c7cd08c012ad070de94",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": -8.777297973632812,
+            "y": 161.2993927001953,
+            "z": 83.19939422607422
+          },
+          "min_corner": {
+            "x": -152.21389770507812,
+            "y": 119.40729522705078,
+            "z": 0.25921630859375
+          }
+        },
+        "canonical_model_hash": "eaa0d1e8587458155550294100e95abd75c9fbbf53e1a7bb0dd8fc21",
+        "has_supports": false,
+        "id": "0193fea5-edb8-451d-b1ab-db79be3ccb24",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "intake_manifold_lower",
+        "orientation": {
+          "x": -0.009477999061346054,
+          "y": 179.99920654296875,
+          "z": 179.84344482421875
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\intake_manifold_lower.obj",
+        "position": {
+          "x": -152.24501037597656,
+          "y": 161.22100830078125,
+          "z": 83.19754028320312
+        },
+        "raw_mesh_hash": "649ef053bedf5c85f50db50dcf7ac1644f5383d5947bbc5b823c2779",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 47.9474983215332,
+            "y": 128.43495178222656,
+            "z": 3.0628128051757812
+          },
+          "min_corner": {
+            "x": 34.61250305175781,
+            "y": 115.11705017089844,
+            "z": 0.39581298828125
+          }
+        },
+        "canonical_model_hash": "cbda8f3aa4c613e0e6f9d27a9774babd16c4e0f68501f673e42522a1",
+        "has_supports": false,
+        "id": "4e0e1e12-213d-472d-b437-c980465e7a31",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "spring_retainer",
+        "orientation": {
+          "x": 0,
+          "y": 0,
+          "z": -136.4501953125
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\spring_retainer.obj",
+        "position": {
+          "x": 41.51243209838867,
+          "y": 131.19635009765625,
+          "z": 0.39581298828125
+        },
+        "raw_mesh_hash": "916052bdaa4e4dd21d456735a333ada4891a0366c9573e7c0ae913d0",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      },
+      {
+        "bounding_box": {
+          "max_corner": {
+            "x": 108.81282043457031,
+            "y": -137.5427703857422,
+            "z": 6.840301513671875
+          },
+          "min_corner": {
+            "x": 81.07515716552734,
+            "y": -163.8011932373047,
+            "z": 0.6183013916015625
+          }
+        },
+        "canonical_model_hash": "141bc8021f32b40a6857f5195cf32915d4d75349b04a6f05ad92e6e4",
+        "has_supports": false,
+        "id": "f14d8389-7fd4-4f37-93aa-a04083add9c3",
+        "in_bounds": true,
+        "is_cage": false,
+        "is_group": false,
+        "lock": "FREE",
+        "name": "oil_cap",
+        "orientation": {
+          "x": 3.298700448794989e-06,
+          "y": 180,
+          "z": 149.996337890625
+        },
+        "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Engine\\oil_cap.obj",
+        "position": {
+          "x": 76.63959503173828,
+          "y": -145.22731018066406,
+          "z": 6.840301513671875
+        },
+        "raw_mesh_hash": "47594131db4f30e82e754a39c7f73bddc6b5b1422d7456d22401e4b0",
+        "scale": 1,
+        "units": "MILLIMETERS",
+        "visible": true
+      }
+    ],
+    "scene_settings": {
+      "layer_thickness_mm": "0.11",
+      "machine_type": "FUSX-1-0",
+      "material_code": "FLP12G01",
+      "print_setting": "DEFAULT"
+    }
+  },
+  "started": "2026-11-28T18:02:30+01:00",
+  "auto_pack_s": 14.030999999988126,
+  "import_s": 416.9220000000205,
+  "models": 97,
+  "out_of_bounds": 0,
+  "bbox_min": [
+    -164.78074645996094,
+    -164.11355590820312,
+    3.814697265625e-06
+  ],
+  "bbox_max": [
+    164.81307983398438,
+    164.81307983398438,
+    112.04562377929688
+  ],
+  "packed_height": 112.04561996459961,
+  "material_usage": {
+    "mass_packing_density": 0.28059543996757774,
+    "total_powder_kg": 9.134692025254978,
+    "total_powder_ml": 20760.66369376131,
+    "total_sintered_powder_kg": 2.5631529277947442,
+    "total_sintered_powder_ml": 2669.9509664528587
+  },
+  "layer_count": 1043,
+  "build_volume": {
+    "dimensions_mm": {
+      "x": 330,
+      "y": 330,
+      "z": 565
+    },
+    "fillet_radius_mm": 15
+  },
+  "orientation_convention": {
+    "order": "zxy",
+    "degrees": true,
+    "max_extent_error_mm": 0.005050024986374524
+  },
+  "convention_scores": {
+    "xyz-deg": 74.1787369453543,
+    "xyz-rad": 152.3924926898792,
+    "xzy-deg": 20.19337948380302,
+    "xzy-rad": 140.31224347555934,
+    "yxz-deg": 74.11789297782494,
+    "yxz-rad": 152.3924926898792,
+    "yzx-deg": 74.16645536373106,
+    "yzx-rad": 152.3924926898792,
+    "zxy-deg": 0.005050024986374524,
+    "zxy-rad": 140.31224347555934,
+    "zyx-deg": 25.790004733515623,
+    "zyx-rad": 140.31224347555934
+  }
+}

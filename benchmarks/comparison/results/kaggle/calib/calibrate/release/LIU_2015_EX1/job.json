@@ -1,0 +1,31 @@
+{
+  "host": "kaggle",
+  "kernel": "packer-bench-calib-0",
+  "cpu": 1,
+  "exit": 0,
+  "wall_s": 40.241,
+  "started": "2026-11-28T21:38:43+0000",
+  "finished": "2026-11-28T21:39:24+0000",
+  "speed_ratio": 1.0,
+  "binary": "release",
+  "args": [
+    "--instance",
+    "{data}/strip/LIU_2015_EX1.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "35.59757900709065",
+    "--seconds",
+    "40.000",
+    "--seed",
+    "999",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.0002"
+  ],
+  "env": null,
+  "instance": "LIU_2015_EX1",
+  "seed": 999,
+  "config": "release"
+}

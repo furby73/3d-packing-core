@@ -1,0 +1,13 @@
+[{"stream_name":"stdout","time":6.734217741,"data":"{\"allowed_cpus\": [0, 1, 2, 3], \"lanes\": [0, 1], \"packer_release\": \"3D Packing Solver v0.0.5\", \"packer_tune\": \"3D Packing Solver v0.0.5-tunable\", \"jobs\": 4}\n"}
+,{"stream_name":"stdout","time":3966.038023751,"data":"2026-11-29T00:53:26+0000 cpu=1 strip-long/packer-long/EGEBLAD_2009_MERGED3/seed0 exit=0 wall=3959.299\n"}
+,{"stream_name":"stdout","time":3966.35416944,"data":"2026-11-29T00:53:26+0000 cpu=0 strip-long/packer-long/STOYAN_2004_EX2/seed0 exit=0 wall=3959.617\n"}
+,{"stream_name":"stdout","time":7924.878197635,"data":"2026-11-29T01:59:25+0000 cpu=1 strip-long/packer-long/EGEBLAD_2009_MERGED5/seed1 exit=0 wall=3958.838\n"}
+,{"stream_name":"stdout","time":7925.624330273,"data":"2026-11-29T01:59:25+0000 cpu=0 strip-long/packer-long/STOYAN_2004_EX4/seed1 exit=0 wall=3959.269\n"}
+,{"stream_name":"stdout","time":7925.676000255,"data":"done packer-bench-long-0\n"}
+,{"stream_name":"stderr","time":7928.842997934,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":7928.843037408,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":7929.262057649,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":7929.262089501,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":7931.653080917,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7933.130716171,"data":"[NbConvertApp] Writing 304870 bytes to __results__.html\n"}
+]

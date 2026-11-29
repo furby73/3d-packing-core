@@ -1,0 +1,38 @@
+{
+  "solver": "packer-box",
+  "mode": "box",
+  "instance": "/data/print/FUSE_FIGURINES.json",
+  "seed": 2,
+  "budget_s": 600.0,
+  "items": 24,
+  "total_volume": 842516.94575295,
+  "elapsed_s": 596.6704462429989,
+  "probes": 26,
+  "successful_probes": 17,
+  "overhead_s_estimate": 3.848026273004962,
+  "best_box_volume": 3689961.424445267,
+  "best_extents": [
+    154.52803259556273,
+    154.52803259556276,
+    154.52803259556276
+  ],
+  "best_found_s": 346.3678687749998,
+  "box_density": 0.2283267624890172,
+  "settings": {
+    "instance": "/data/print/FUSE_FIGURINES.json",
+    "data_root": "/data",
+    "budget": 600.0,
+    "seed": 2,
+    "out": "/out",
+    "gap": 0.0016500000000000002,
+    "algorithm": "anneal",
+    "initial_step": 0.05,
+    "min_step": 0.002,
+    "reset_step": 0.02,
+    "probe_fraction": 0.15,
+    "min_probe": 5.0,
+    "max_probe": 120.0,
+    "kill_grace": 30.0
+  },
+  "packer_version": "3D Packing Solver v0.0.5"
+}

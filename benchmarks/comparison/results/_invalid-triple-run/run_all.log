@@ -1,0 +1,67 @@
+2026-11-28T22:41:21+01:00 phase P: packer print suites + engine rerun
+2026-11-28T22:41:27+01:00 start packer jobs=12 lanes=['2', '4', '6'] budget=600.0
+2026-11-28T22:41:27+01:00 start packer jobs=3 lanes=['14'] budget=600.0
+2026-11-28T22:41:27+01:00 start packer jobs=12 lanes=['8', '10', '12'] budget=600.0
+2026-11-28T22:51:21+01:00 lane=6 packer FUSE_FIGURINES seed=2 exit=0 wall=594.547s
+2026-11-28T22:51:24+01:00 lane=14 packer LAMAS_2022_ENGINE seed=2 exit=0 wall=597.282s
+2026-11-28T22:51:27+01:00 lane=12 packer FUSE_FIGURINES seed=2 exit=1 wall=599.875s
+2026-11-28T22:51:32+01:00 lane=10 packer FUSEX1_ENGINE seed=1 exit=0 wall=604.265s
+2026-11-28T22:51:33+01:00 lane=8 packer FUSEX1_ENGINE seed=2 exit=0 wall=605.25s
+2026-11-28T22:51:36+01:00 lane=2 packer FUSEX1_ENGINE seed=2 exit=0 wall=609.453s
+2026-11-28T22:51:39+01:00 lane=4 packer FUSEX1_ENGINE seed=1 exit=0 wall=611.687s
+22026-11-28T22:58:04+01:00 lane=6 packer FUSE_CHESS_2SETS seed=1 exit=1 wall=404.594s2026-11-28T23:01:14+01:00 lane=14 packer LAMAS_2022_ENGINE seed=0 exit=0 wall=589.5s
+2026-11-28T23:01:22+01:00 lane=6 packer FUSE_CHESS_2SETS seed=1 exit=1 wall=601.094s
+2026-11-28T23:01:29+01:00 lane=10 packer FUSE_FIGURINES seed=1 exit=1 wall=597.61s
+2026-11-28T23:01:35+01:00 lane=8 packer FUSEX1_ENGINE seed=0 exit=0 wall=602.5s
+2026-11-28T23:01:36+01:00 lane=2 packer FUSE_FIGURINES seed=1 exit=1 wall=599.734s
+2026-11-28T23:01:43+01:00 lane=4 packer FUSEX1_ENGINE seed=0 exit=0 wall=604.906s
+2026-112026-11-28T23:08:03+01:00 lane=6 packer FUSE_CHESS_2SETS seed=2 exit=0 wall=599.2026-11-28T23:11:20+01:00 lane=14 packer LAMAS_2022_ENGINE seed=1 exit=0 wall=605.594s
+2026-11-28T23:11:20+01:00 done packer
+2026-11-28T23:11:22+01:00 lane=6 packer FUSE_CHESS_2SETS seed=2 exit=1 wall=599.297s
+2026-11-28T23:11:28+01:00 lane=10 packer FUSE_CHESS_6SETS seed=0 exit=1 wall=598.375s
+2026-11-28T23:11:35+01:00 lane=8 packer FUSE_CHESS_6SETS seed=2 exit=1 wall=599.672s
+2026-11-28T23:11:40+01:00 lane=2 packer FUSE_CHESS_6SETS seed=0 exit=1 wall=603.766s
+Exception in thread Thread-19 (worker):
+Traceback (most recent call last):
+  File "D:\3d-packing-core\benchmarks\comparison\harness\run_suite.py", line 183, in worker
+    run_job(job, lane, suite_dir, specs, log)
+  File "D:\3d-packing-core\benchmarks\comparison\harness\run_suite.py", line 116, in run_job
+    shutil.rmtree(run_dir)
+  File "C:\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\shutil.py", line 635, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+  File "C:\Py2026-11-28T23:17:57+01:00 lane=6 packer FUSE_CHESS_6SETS seed=1 exit=1 wall=593.969s
+2026-11-28T23:17:57+01:00 done packer
+2026-11-28T23:17:57+01:00 phase S2: sparrow print suite
+2026-11-28T23:18:02+01:00 start sparrow jobs=12 lanes=['0,2,4,6', '8,10,12,14'] budget=600.0
+2026-11-28T23:28:23+01:00 lane=0,2,4,6 sparrow FUSEX1_ENGINE seed=2 exit=2 wall=621.344s
+2026-11-28T23:29:48+01:00 lane=8,10,12,14 sparrow FUSEX1_ENGINE seed=1 exit=2 wall=706.188s
+\u0433\u0438\u043c \u043f\u0440\u043e\u0446\u0435\u0441\u0441\u043e\u043c: 'D:\\3d-packing-core\\benchmarks\\comparison\\results\\print-gap0\\packer\\FUSE_CHESS_2SETS\\seed0\\stderr.log'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Python312\Lib\threading.py", line 1075, in _bootstrap_inner
+    self.run()
+  File "C:\Python312\Lib\threading.py", line 1012, in run
+    self._target(*self._args, **self._kwargs)
+  File "D:\3d-packing-core\benchmarks\comparison\harness\run_suite.py", line 185, in worker
+    log(f"{now()} lane={lane} {job} failed: {exc!r}")
+  File "D:\3d-packing-core\benchmarks\comparison\harness\run_suite.py", line 167, in log
+    print(message, flush=True)
+  File "C:\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 315-321: character maps to <undefined>
+2026-11-28T23:11:43+01:00 lane=4 packer FUSE_CHESS_6SETS seed=2 exit=1 wall=599.094s
+2026-11-28T23:12:07+01:00 lane=12 packer FUSE_CHESS_6SETS seed=1 exit=0 wall=596.484s
+2026-11-28T23:21:18+01:00 lane=6 packer FUSE_CHESS_6SETS seed=1 exit=0 wall=596.141s
+2026-11-28T23:21:28+01:00 lane=10 packer FUSE_CHESS_2SETS seed=0 exit=1 wall=600.703s
+2026-11-28T23:21:34+01:00 lane=8 packer FUSE_FIGURINES seed=0 exit=1 wall=599.0s
+2026-11-28T23:21:34+01:00 done packer
+2026-11-28T23:21:43+01:00 lane=4 packer FUSE_FIGURINES seed=0 exit=1 wall=599.938s
+2026-11-28T23:21:43+01:00 done packer
+2026-11-28T23:21:43+01:00 phase S2: sparrow print suite
+2026-11-28T23:21:47+01:00 start sparrow jobs=12 lanes=['0,2,4,6', '8,10,12,14'] budget=600.0

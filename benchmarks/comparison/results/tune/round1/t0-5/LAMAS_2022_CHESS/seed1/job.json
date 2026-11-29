@@ -1,0 +1,35 @@
+{
+  "host": "kaggle",
+  "kernel": "packer-bench-r1-5",
+  "cpu": 0,
+  "exit": 0,
+  "wall_s": 59.606,
+  "started": "2026-11-28T22:16:39+0000",
+  "finished": "2026-11-28T22:17:38+0000",
+  "speed_ratio": 1.1,
+  "binary": "tune",
+  "args": [
+    "--instance",
+    "{data}/strip/LAMAS_2022_CHESS.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "159.7884852796515",
+    "--seconds",
+    "99.000",
+    "--seed",
+    "1",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.0005"
+  ],
+  "env": {
+    "PACKER_T0": 5.0,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+  },
+  "instance": "LAMAS_2022_CHESS",
+  "seed": 1,
+  "config": "t0-5"
+}

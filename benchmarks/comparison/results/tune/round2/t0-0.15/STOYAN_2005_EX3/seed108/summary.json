@@ -1,0 +1,25 @@
+{
+  "instance": "/tmp/bench/data/strip/STOYAN_2005_EX3.json",
+  "target_height": 30.801635447776533,
+  "seconds": 99.0,
+  "seed": 108,
+  "gap": 0.00016,
+  "exit": 0,
+  "success": true,
+  "achieved_height": 30.801635447776533,
+  "wall_s": 15.538911740999993,
+  "search_seconds": 15.532385595,
+  "baseline_seconds": 3.9816281,
+  "preparation_seconds": 0.000340415,
+  "iterations": 80042,
+  "restarts": 6,
+  "bin_count": 1,
+  "stderr": "",
+  "items": 25,
+  "tuning_env": {
+    "PACKER_T0": "0.15",
+    "PACKER_T_END": "0.001",
+    "PACKER_PHASE_PER_ITEM": "500"
+  },
+  "packer_version": "3D Packing Solver v0.0.5-tunable"
+}

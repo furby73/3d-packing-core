@@ -1,0 +1,71 @@
+[{"stream_name":"stdout","time":3.854694486,"data":"{\"allowed_cpus\": [0, 1, 2, 3], \"lanes\": [0, 1], \"packer_release\": \"3D Packing Solver v0.0.5\", \"packer_tune\": \"3D Packing Solver v0.0.5-tunable\", \"jobs\": 62}\n"}
+,{"stream_name":"stdout","time":63.711822181,"data":"2026-11-28T22:22:06+0000 cpu=0 tune/round1/t0-1.5/LAMAS_2022_CHESS/seed4 exit=0 wall=59.854\n"}
+,{"stream_name":"stdout","time":103.265248221,"data":"2026-11-28T22:22:45+0000 cpu=1 tune/round1/phase-2000/STOYAN_2004_EX4/seed5 exit=0 wall=99.408\n"}
+,{"stream_name":"stdout","time":162.872309939,"data":"2026-11-28T22:23:45+0000 cpu=0 tune/round1/t0-5/LIU_2015_EX1/seed1 exit=0 wall=99.16\n"}
+,{"stream_name":"stdout","time":173.846548083,"data":"2026-11-28T22:23:56+0000 cpu=0 tune/round1/phase-100/EGEBLAD_2009_MERGED3/seed1 exit=0 wall=10.973\n"}
+,{"stream_name":"stdout","time":202.42416946,"data":"2026-11-28T22:24:24+0000 cpu=1 tune/round1/phase-8000/STOYAN_2004_EX4/seed5 exit=0 wall=99.158\n"}
+,{"stream_name":"stdout","time":230.197701744,"data":"2026-11-28T22:24:52+0000 cpu=1 tune/round1/t0-0.15/EGEBLAD_2009_MERGED3/seed5 exit=0 wall=27.773\n"}
+,{"stream_name":"stdout","time":233.450221686,"data":"2026-11-28T22:24:55+0000 cpu=0 tune/round1/tend-0.01/LAMAS_2022_CHESS/seed9 exit=0 wall=59.603\n"}
+,{"stream_name":"stdout","time":247.11454888,"data":"2026-11-28T22:25:09+0000 cpu=0 tune/round1/t0-0.15/LIU_2015_EX1/seed2 exit=0 wall=13.663\n"}
+,{"stream_name":"stdout","time":329.357539228,"data":"2026-11-28T22:26:31+0000 cpu=1 tune/round1/release/EGEBLAD_2009_MERGED3/seed10 exit=0 wall=99.159\n"}
+,{"stream_name":"stdout","time":346.27027731,"data":"2026-11-28T22:26:48+0000 cpu=0 tune/round1/t0-5/STOYAN_2004_EX4/seed1 exit=0 wall=99.155\n"}
+,{"stream_name":"stdout","time":351.035825943,"data":"2026-11-28T22:26:53+0000 cpu=1 tune/round1/default/LIU_2015_EX1/seed4 exit=0 wall=21.677\n"}
+,{"stream_name":"stdout","time":376.103848902,"data":"2026-11-28T22:27:18+0000 cpu=1 tune/round1/tend-0.0001/EGEBLAD_2009_MERGED3/seed8 exit=0 wall=25.067\n"}
+,{"stream_name":"stdout","time":405.861402051,"data":"2026-11-28T22:27:48+0000 cpu=0 tune/round1/t0-5/LAMAS_2022_CHESS/seed3 exit=0 wall=59.59\n"}
+,{"stream_name":"stdout","time":475.269100049,"data":"2026-11-28T22:28:57+0000 cpu=1 tune/round1/default/EGEBLAD_2009_MERGED3/seed6 exit=0 wall=99.165\n"}
+,{"stream_name":"stdout","time":505.017539358,"data":"2026-11-28T22:29:27+0000 cpu=0 tune/round1/t0-5/STOYAN_2005_EX3/seed5 exit=0 wall=99.155\n"}
+,{"stream_name":"stdout","time":574.439296477,"data":"2026-11-28T22:30:36+0000 cpu=1 tune/round1/phase-2000/STOYAN_2004_EX4/seed9 exit=0 wall=99.168\n"}
+,{"stream_name":"stdout","time":604.173245753,"data":"2026-11-28T22:31:06+0000 cpu=0 tune/round1/phase-100/LIU_2015_EX1/seed9 exit=0 wall=99.155\n"}
+,{"stream_name":"stdout","time":634.029411603,"data":"2026-11-28T22:31:36+0000 cpu=1 tune/round1/phase-100/LAMAS_2022_CHESS/seed10 exit=0 wall=59.59\n"}
+,{"stream_name":"stdout","time":651.478937861,"data":"2026-11-28T22:31:53+0000 cpu=1 tune/round1/phase-2000/LIU_2015_EX1/seed10 exit=0 wall=17.449\n"}
+,{"stream_name":"stdout","time":675.3928825,"data":"2026-11-28T22:32:17+0000 cpu=1 tune/round1/phase-8000/LIU_2015_EX1/seed10 exit=0 wall=23.913\n"}
+,{"stream_name":"stdout","time":701.005806785,"data":"2026-11-28T22:32:43+0000 cpu=1 tune/round1/t0-0.15/LAMAS_2022_CHESS/seed5 exit=0 wall=25.612\n"}
+,{"stream_name":"stdout","time":703.327592428,"data":"2026-11-28T22:32:45+0000 cpu=0 tune/round1/t0-5/STOYAN_2005_EX3/seed2 exit=0 wall=99.153\n"}
+,{"stream_name":"stdout","time":715.798677047,"data":"2026-11-28T22:32:58+0000 cpu=0 tune/round1/tend-0.0001/STOYAN_2004_EX4/seed1 exit=0 wall=12.47\n"}
+,{"stream_name":"stdout","time":727.692831729,"data":"2026-11-28T22:33:10+0000 cpu=1 tune/round1/phase-100/LAMAS_2022_CHESS/seed8 exit=0 wall=26.686\n"}
+,{"stream_name":"stdout","time":782.804381387,"data":"2026-11-28T22:34:05+0000 cpu=0 tune/round1/phase-2000/STOYAN_2005_EX3/seed3 exit=0 wall=67.003\n"}
+,{"stream_name":"stdout","time":826.85964302,"data":"2026-11-28T22:34:49+0000 cpu=1 tune/round1/t0-5/STOYAN_2004_EX4/seed2 exit=0 wall=99.166\n"}
+,{"stream_name":"stdout","time":842.400550626,"data":"2026-11-28T22:35:04+0000 cpu=0 tune/round1/tend-0.01/LAMAS_2022_CHESS/seed2 exit=0 wall=59.597\n"}
+,{"stream_name":"stdout","time":896.766495334,"data":"2026-11-28T22:35:59+0000 cpu=0 tune/round1/t0-5/LAMAS_2022_CHESS/seed5 exit=0 wall=54.365\n"}
+,{"stream_name":"stdout","time":921.786986588,"data":"2026-11-28T22:36:24+0000 cpu=0 tune/round1/default/STOYAN_2004_EX4/seed8 exit=0 wall=25.02\n"}
+,{"stream_name":"stdout","time":926.022181442,"data":"2026-11-28T22:36:28+0000 cpu=1 tune/round1/t0-1.5/STOYAN_2004_EX4/seed10 exit=0 wall=99.162\n"}
+,{"stream_name":"stdout","time":941.335799439,"data":"2026-11-28T22:36:43+0000 cpu=0 tune/round1/t0-0.15/STOYAN_2005_EX3/seed9 exit=0 wall=19.548\n"}
+,{"stream_name":"stdout","time":946.389937064,"data":"2026-11-28T22:36:48+0000 cpu=1 tune/round1/phase-8000/STOYAN_2005_EX3/seed10 exit=0 wall=20.367\n"}
+,{"stream_name":"stdout","time":1040.49554953,"data":"2026-11-28T22:38:22+0000 cpu=0 tune/round1/t0-1.5/STOYAN_2005_EX3/seed4 exit=0 wall=99.159\n"}
+,{"stream_name":"stdout","time":1045.555621658,"data":"2026-11-28T22:38:28+0000 cpu=1 tune/round1/default/STOYAN_2005_EX3/seed7 exit=0 wall=99.165\n"}
+,{"stream_name":"stdout","time":1139.658623034,"data":"2026-11-28T22:40:02+0000 cpu=0 tune/round1/t0-5/LIU_2015_EX1/seed9 exit=0 wall=99.162\n"}
+,{"stream_name":"stdout","time":1144.721265043,"data":"2026-11-28T22:40:07+0000 cpu=1 tune/round1/t0-1.5/STOYAN_2005_EX3/seed8 exit=0 wall=99.165\n"}
+,{"stream_name":"stdout","time":1238.824926742,"data":"2026-11-28T22:41:41+0000 cpu=0 tune/round1/phase-100/LIU_2015_EX1/seed10 exit=0 wall=99.165\n"}
+,{"stream_name":"stdout","time":1243.887835991,"data":"2026-11-28T22:41:46+0000 cpu=1 tune/round1/phase-8000/STOYAN_2004_EX4/seed1 exit=0 wall=99.166\n"}
+,{"stream_name":"stdout","time":1260.631760018,"data":"2026-11-28T22:42:03+0000 cpu=1 tune/round1/phase-100/EGEBLAD_2009_MERGED3/seed7 exit=0 wall=16.743\n"}
+,{"stream_name":"stdout","time":1302.152629707,"data":"2026-11-28T22:42:44+0000 cpu=1 tune/round1/tend-0.0001/LIU_2015_EX1/seed9 exit=0 wall=41.52\n"}
+,{"stream_name":"stdout","time":1324.343691268,"data":"2026-11-28T22:43:06+0000 cpu=1 tune/round1/t0-0.15/LIU_2015_EX1/seed5 exit=0 wall=22.19\n"}
+,{"stream_name":"stdout","time":1337.992885574,"data":"2026-11-28T22:43:20+0000 cpu=0 tune/round1/phase-2000/STOYAN_2004_EX4/seed1 exit=0 wall=99.167\n"}
+,{"stream_name":"stdout","time":1353.052139344,"data":"2026-11-28T22:43:35+0000 cpu=1 tune/round1/release/LAMAS_2022_CHESS/seed10 exit=0 wall=28.708\n"}
+,{"stream_name":"stdout","time":1360.382066764,"data":"2026-11-28T22:43:42+0000 cpu=1 tune/round1/phase-2000/LIU_2015_EX1/seed7 exit=0 wall=7.329\n"}
+,{"stream_name":"stdout","time":1369.641762257,"data":"2026-11-28T22:43:52+0000 cpu=1 tune/round1/phase-100/STOYAN_2005_EX3/seed8 exit=0 wall=9.259\n"}
+,{"stream_name":"stdout","time":1399.805911287,"data":"2026-11-28T22:44:22+0000 cpu=0 tune/round1/tend-0.01/EGEBLAD_2009_MERGED3/seed7 exit=0 wall=61.812\n"}
+,{"stream_name":"stdout","time":1459.399634939,"data":"2026-11-28T22:45:21+0000 cpu=0 tune/round1/tend-0.0001/LAMAS_2022_CHESS/seed8 exit=0 wall=59.593\n"}
+,{"stream_name":"stdout","time":1468.798632584,"data":"2026-11-28T22:45:31+0000 cpu=1 tune/round1/tend-0.01/STOYAN_2005_EX3/seed2 exit=0 wall=99.156\n"}
+,{"stream_name":"stdout","time":1558.563141979,"data":"2026-11-28T22:47:01+0000 cpu=0 tune/round1/t0-5/LIU_2015_EX1/seed8 exit=0 wall=99.163\n"}
+,{"stream_name":"stdout","time":1567.956365024,"data":"2026-11-28T22:47:10+0000 cpu=1 tune/round1/t0-1.5/LIU_2015_EX1/seed6 exit=0 wall=99.157\n"}
+,{"stream_name":"stdout","time":1574.431686201,"data":"2026-11-28T22:47:16+0000 cpu=0 tune/round1/release/LIU_2015_EX1/seed2 exit=0 wall=15.868\n"}
+,{"stream_name":"stdout","time":1586.631089745,"data":"2026-11-28T22:47:29+0000 cpu=0 tune/round1/release/LIU_2015_EX1/seed1 exit=0 wall=12.199\n"}
+,{"stream_name":"stdout","time":1618.0448547,"data":"2026-11-28T22:48:00+0000 cpu=0 tune/round1/t0-1.5/LAMAS_2022_CHESS/seed3 exit=0 wall=31.413\n"}
+,{"stream_name":"stdout","time":1667.117479586,"data":"2026-11-28T22:48:49+0000 cpu=1 tune/round1/tend-0.01/STOYAN_2004_EX4/seed5 exit=0 wall=99.159\n"}
+,{"stream_name":"stdout","time":1717.200243333,"data":"2026-11-28T22:49:39+0000 cpu=0 tune/round1/default/STOYAN_2005_EX3/seed1 exit=0 wall=99.155\n"}
+,{"stream_name":"stdout","time":1766.268991989,"data":"2026-11-28T22:50:28+0000 cpu=1 tune/round1/release/STOYAN_2005_EX3/seed2 exit=0 wall=99.152\n"}
+,{"stream_name":"stdout","time":1816.369471606,"data":"2026-11-28T22:51:18+0000 cpu=0 tune/round1/release/EGEBLAD_2009_MERGED3/seed3 exit=0 wall=99.168\n"}
+,{"stream_name":"stdout","time":1817.027522476,"data":"2026-11-28T22:51:19+0000 cpu=1 tune/round1/default/LIU_2015_EX1/seed6 exit=0 wall=50.758\n"}
+,{"stream_name":"stdout","time":1875.954864211,"data":"2026-11-28T22:52:18+0000 cpu=0 tune/round1/phase-8000/LAMAS_2022_CHESS/seed9 exit=0 wall=59.584\n"}
+,{"stream_name":"stdout","time":1916.187530898,"data":"2026-11-28T22:52:58+0000 cpu=1 tune/round1/tend-0.01/STOYAN_2004_EX4/seed8 exit=0 wall=99.159\n"}
+,{"stream_name":"stdout","time":1942.129317116,"data":"2026-11-28T22:53:24+0000 cpu=1 tune/round1/phase-2000/LIU_2015_EX1/seed3 exit=0 wall=25.941\n"}
+,{"stream_name":"stdout","time":1975.111316193,"data":"2026-11-28T22:53:57+0000 cpu=0 tune/round1/tend-0.01/STOYAN_2004_EX4/seed10 exit=0 wall=99.156\n"}
+,{"stream_name":"stdout","time":1975.268779713,"data":"done packer-bench-r1-7\n"}
+,{"stream_name":"stderr","time":1977.625576903,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1977.625615193,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1977.939528572,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1977.939555393,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1980.100753192,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1981.112681292,"data":"[NbConvertApp] Writing 347310 bytes to __results__.html\n"}
+]

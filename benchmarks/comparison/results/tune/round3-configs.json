@@ -1,0 +1,8 @@
+[
+  {"name": "default", "env": {"PACKER_T0": 0.5, "PACKER_T_END": 0.001, "PACKER_PHASE_PER_ITEM": 500}},
+  {"name": "t0-0.03", "env": {"PACKER_T0": 0.03, "PACKER_T_END": 0.001, "PACKER_PHASE_PER_ITEM": 500}},
+  {"name": "t0-0.06", "env": {"PACKER_T0": 0.06, "PACKER_T_END": 0.001, "PACKER_PHASE_PER_ITEM": 500}},
+  {"name": "t0-0.1", "env": {"PACKER_T0": 0.1, "PACKER_T_END": 0.001, "PACKER_PHASE_PER_ITEM": 500}},
+  {"name": "t0-0.15", "env": {"PACKER_T0": 0.15, "PACKER_T_END": 0.001, "PACKER_PHASE_PER_ITEM": 500}},
+  {"name": "t0-0.25", "env": {"PACKER_T0": 0.25, "PACKER_T_END": 0.001, "PACKER_PHASE_PER_ITEM": 500}}
+]

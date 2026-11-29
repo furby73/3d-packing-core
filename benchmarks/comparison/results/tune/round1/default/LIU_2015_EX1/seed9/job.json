@@ -1,0 +1,35 @@
+{
+  "host": "kaggle",
+  "kernel": "packer-bench-r1-2",
+  "cpu": 1,
+  "exit": 0,
+  "wall_s": 99.27,
+  "started": "2026-11-28T21:56:12+0000",
+  "finished": "2026-11-28T21:57:52+0000",
+  "speed_ratio": 1.1,
+  "binary": "tune",
+  "args": [
+    "--instance",
+    "{data}/strip/LIU_2015_EX1.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "35.59757900709065",
+    "--seconds",
+    "99.000",
+    "--seed",
+    "9",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.0002"
+  ],
+  "env": {
+    "PACKER_T0": 0.5,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+  },
+  "instance": "LIU_2015_EX1",
+  "seed": 9,
+  "config": "default"
+}

@@ -1,0 +1,25 @@
+{
+  "instance": "/tmp/bench/data/strip/EGEBLAD_2009_MERGED3.json",
+  "target_height": 26.371439676445732,
+  "seconds": 99.0,
+  "seed": 4,
+  "gap": 0.00021632999420166018,
+  "exit": 0,
+  "success": false,
+  "achieved_height": null,
+  "wall_s": 60.10066199000005,
+  "search_seconds": 60.088513498,
+  "baseline_seconds": 19.800029538,
+  "preparation_seconds": 0.000691002,
+  "iterations": 125695,
+  "restarts": 5,
+  "bin_count": 2,
+  "stderr": "",
+  "items": 45,
+  "tuning_env": {
+    "PACKER_T0": "1.5",
+    "PACKER_T_END": "0.001",
+    "PACKER_PHASE_PER_ITEM": "500"
+  },
+  "packer_version": "3D Packing Solver v0.0.5-tunable"
+}

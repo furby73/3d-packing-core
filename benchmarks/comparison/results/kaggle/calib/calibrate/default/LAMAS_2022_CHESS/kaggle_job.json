@@ -1,0 +1,44 @@
+{
+  "id": "calibrate/default/LAMAS_2022_CHESS",
+  "binary": "tune",
+  "env": {
+    "PACKER_T0": 0.5,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+  },
+  "script": "probe_once.py",
+  "args": [
+    "--instance",
+    "{data}/strip/LAMAS_2022_CHESS.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "159.7884852796515",
+    "--seconds",
+    "40.000",
+    "--seed",
+    "999",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.0005"
+  ],
+  "meta": {
+    "instance": "LAMAS_2022_CHESS",
+    "seed": 999,
+    "env": {
+      "PACKER_T0": 0.5,
+      "PACKER_T_END": 0.001,
+      "PACKER_PHASE_PER_ITEM": 500
+    },
+    "target_height": 159.7884852796515,
+    "seconds": 40.0
+  },
+  "config": "default",
+  "cpu": 0,
+  "exit": 0,
+  "wall_s": 14.712,
+  "kernel": "packer-bench-calib-0",
+  "started": "2026-11-28T21:38:39+0000",
+  "finished": "2026-11-28T21:38:53+0000"
+}

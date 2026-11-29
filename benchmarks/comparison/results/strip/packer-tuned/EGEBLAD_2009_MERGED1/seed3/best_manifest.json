@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "width": 14.999485015869141, "height": 18.046004703203785, "length": 14.999485015869141, "gap": 0.00014999485015869141,
+  "bin_count": 1,
+  "algorithm": "anneal",
+  "baseline_bin_count": 2,
+  "baseline_timed_out": false,
+  "baseline_seconds": 0.37063464499999998,
+  "iterations": 5320, "restarts": 0,
+  "search_seconds": 1.6670949319999999, "preparation_seconds": 0.00027266299999999997,
+  "used_fallback": false,
+  "attempted_bin_counts": [1],
+  "bins": [
+    {"id": 0, "display_offset": [0, 0, 0], "obj": null}
+  ],
+  "placements": [
+    {"input_index": 0, "input": "/data/items/Egeblad et al. 2009/Merged/Block1.obj", "bin": 0, "matrix": [1, -0, 0, 0, 0, 1, -0, 1.5233160252298283, 0, 0, 1, 4.6857136436702849]},
+    {"input_index": 1, "input": "/data/items/Egeblad et al. 2009/Merged/Part2.obj", "bin": 0, "matrix": [-6.123233995736766e-17, 1, 1.2246467991473532e-16, 8.2166570158691385, 1, 6.123233995736766e-17, 0, 1.9010811727687553, -7.498798913309288e-33, 1.2246467991473532e-16, -1, 18.046004703203785]},
+    {"input_index": 2, "input": "/data/items/Egeblad et al. 2009/Merged/Part3.obj", "bin": 0, "matrix": [3.3744595109891791e-32, -1.8369701987210297e-16, -1, 4, -1, -1.8369701987210297e-16, 0, 6.4274274783565151, -1.8369701987210297e-16, 1, -1.8369701987210297e-16, 2.0933876687643571]},
+    {"input_index": 3, "input": "/data/items/Egeblad et al. 2009/Merged/Part4.obj", "bin": 0, "matrix": [-1, 0, 1.2246467991473532e-16, 14.999485015869141, 0, 1, 0, 0, -1.2246467991473532e-16, 0, -1, 8]},
+    {"input_index": 4, "input": "/data/items/Egeblad et al. 2009/Merged/Part5.obj", "bin": 0, "matrix": [1, -0, 0, 0.73219759609634361, 0, 1, -0, 0.77488378143741365, 0, 0, 1, 17.246004703203784]},
+    {"input_index": 5, "input": "/data/items/Egeblad et al. 2009/Merged/Part6.obj", "bin": 0, "matrix": [1, -0, 0, 9.8186377466576253, 0, 1, -0, 10.826442571336003, 0, 0, 1, 0]},
+    {"input_index": 6, "input": "/data/items/Egeblad et al. 2009/Merged/Stick2.obj", "bin": 0, "matrix": [1.8369701987210297e-16, -1, 1.2246467991473532e-16, 5.8572220139023372, -6.1232339957367685e-17, 1.2246467991473532e-16, 1, 5.7953381068041852, -1, -1.8369701987210297e-16, -6.123233995736766e-17, 17.025371419026506]},
+    {"input_index": 7, "input": "/data/items/Egeblad et al. 2009/Merged/Thin.obj", "bin": 0, "matrix": [1, -0, 0, 0, 0, 1, -0, 0, 0, 0, 1, 0]},
+    {"input_index": 8, "input": "/data/items/Egeblad et al. 2009/Merged/Convex1.obj", "bin": 0, "matrix": [6.123233995736766e-17, -1, 0, 14.577687227365342, 1, 6.123233995736766e-17, -0, 7.3010175691666515, 0, 0, 1, 9.7077849146512278]},
+    {"input_index": 9, "input": "/data/items/Egeblad et al. 2009/Merged/Convex2.obj", "bin": 0, "matrix": [-0.10276057475276147, 0.13967663368130107, 0.98485059896409755, 1.8570685357840278, 0.34439279219323249, 0.93385199468616642, -0.096509360717068518, 11.043526743224454, -0.93318479893418282, 0.32925809029411535, -0.14406679358561778, 10.265032788276011]},
+    {"input_index": 10, "input": "/data/items/Egeblad et al. 2009/Merged/Convex3.obj", "bin": 0, "matrix": [1, -0, 0, 0, 0, 6.123233995736766e-17, -1, 14.999485015869141, 0, 1, 6.123233995736766e-17, 14.046004703203785]},
+    {"input_index": 11, "input": "/data/items/Egeblad et al. 2009/Merged/Convex4.obj", "bin": 0, "matrix": [-1.8369701987210297e-16, 1, 0, 10.999485015869141, -1, -1.8369701987210297e-16, -0, 14.999485015869141, 0, -0, 1, 0.5445351604915345]},
+    {"input_index": 12, "input": "/data/items/Egeblad et al. 2009/Merged/Convex5.obj", "bin": 0, "matrix": [1, -0, 0, 3.9994850158691411, 0, 1, -0, 6.9994850158691415, 0, 0, 1, 8.0460047032037849]},
+    {"input_index": 13, "input": "/data/items/Egeblad et al. 2009/Merged/Convex6.obj", "bin": 0, "matrix": [1, -0, 0, 4.0001499948501591, 0, 1, -0, 0, 0, 0, 1, 9.0001499948501582]},
+    {"input_index": 14, "input": "/data/items/Egeblad et al. 2009/Merged/Convex7.obj", "bin": 0, "matrix": [1, 1.2246467991473532e-16, 1.2246467991473532e-16, 3.6745342430402812, 1.2246467991473532e-16, -1, 0, 11.246171212847823, 1.2246467991473532e-16, 1.4997597826618576e-32, -1, 9]}
+  ]
+}

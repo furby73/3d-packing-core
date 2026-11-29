@@ -1,0 +1,915 @@
+{
+  "build_volume": {
+    "dimensions_mm": {
+      "x": 165,
+      "y": 165,
+      "z": 300
+    },
+    "fillet_radius_mm": 16
+  },
+  "id": "7410ce59-fc18-4186-a8fb-dc0600ccb81c",
+  "layer_count": 1195,
+  "material_usage": {
+    "mass_packing_density": 0.3215431836110268,
+    "total_powder_kg": 2.4814931104940423,
+    "total_powder_ml": 5639.757069304641,
+    "total_sintered_powder_kg": 0.7979071948570838,
+    "total_sintered_powder_ml": 831.153327976129
+  },
+  "models": [
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 0.3881721496582031,
+          "y": -35.179115295410156,
+          "z": 122.51235961914062
+        },
+        "min_corner": {
+          "x": -70.68351745605469,
+          "y": -80.5212173461914,
+          "z": 90.61105346679688
+        }
+      },
+      "canonical_model_hash": "52671413393117387524185f3eb77d9d59a594d92ec0480ba62a06ff",
+      "has_supports": false,
+      "id": "4b5e0e4f-cfe8-4f6f-bf0e-8c4611ad05e9",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "spot-60mm",
+      "orientation": {
+        "x": -44.7557373046875,
+        "y": -71.38458251953125,
+        "z": -19.419281005859375
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\spot-60mm.obj",
+      "position": {
+        "x": -35.85285568237305,
+        "y": -90.24797821044922,
+        "z": 81.68683624267578
+      },
+      "raw_mesh_hash": "564a633a8394299b6e1a44c93c099b7b6e2cc15bfb2fa865e77bed67",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 29.127426147460938,
+          "y": 65.81367492675781,
+          "z": 92.95266723632812
+        },
+        "min_corner": {
+          "x": -24.77825164794922,
+          "y": -3.71439266204834,
+          "z": 54.170753479003906
+        }
+      },
+      "canonical_model_hash": "1f6253145d1cd34c82aa7f6a9d8d06d2dea7f2f8dacd35704ba552ee",
+      "has_supports": false,
+      "id": "c0cce677-5608-4970-a267-b782e53e7d5a",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "stanford-bunny-60mm",
+      "orientation": {
+        "x": 12.007922172546387,
+        "y": -8.038644790649414,
+        "z": -15.326148986816406
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\stanford-bunny-60mm.obj",
+      "position": {
+        "x": -27.623249053955078,
+        "y": 14.74759578704834,
+        "z": 40.64434814453125
+      },
+      "raw_mesh_hash": "7eb21cad45e315f54c7807c041c5b5eb9042d8a0e3edd989ef7c521a",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -5.9983367919921875,
+          "y": 11.712291717529297,
+          "z": 32.51055908203125
+        },
+        "min_corner": {
+          "x": -81.02574157714844,
+          "y": -79.94883728027344,
+          "z": 0.6128635406494141
+        }
+      },
+      "canonical_model_hash": "9a0f90d3b3187440c5e527874f8e7d18d2b1e2f6e7598a83b5e9f0ff",
+      "has_supports": false,
+      "id": "8278a8dd-a541-4de2-bae1-0ad817c56431",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "horse-90mm",
+      "orientation": {
+        "x": 0.0556412935256958,
+        "y": 90.68013763427734,
+        "z": 168.4518280029297
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\horse-90mm.obj",
+      "position": {
+        "x": -81.33110046386719,
+        "y": 7.816437721252441,
+        "z": -16.250534057617188
+      },
+      "raw_mesh_hash": "4658f742edf4ddd919ff06a591e352f56db519f1bc0571ae8210f804",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 80.27525329589844,
+          "y": 24.047828674316406,
+          "z": 96.76844024658203
+        },
+        "min_corner": {
+          "x": 36.30760955810547,
+          "y": -40.65878677368164,
+          "z": 48.35497283935547
+        }
+      },
+      "canonical_model_hash": "1f6253145d1cd34c82aa7f6a9d8d06d2dea7f2f8dacd35704ba552ee",
+      "has_supports": false,
+      "id": "b7e02a6f-432d-47af-a269-a6ddfdf5c45b",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "stanford-bunny-60mm",
+      "orientation": {
+        "x": 0.33534330129623413,
+        "y": -122.75423431396484,
+        "z": 164.68292236328125
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\stanford-bunny-60mm.obj",
+      "position": {
+        "x": 65.48973846435547,
+        "y": 12.100621223449707,
+        "z": 116.637451171875
+      },
+      "raw_mesh_hash": "7eb21cad45e315f54c7807c041c5b5eb9042d8a0e3edd989ef7c521a",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -12.631505966186523,
+          "y": 79.66549682617188,
+          "z": 43.1234016418457
+        },
+        "min_corner": {
+          "x": -80.43539428710938,
+          "y": 46.72647476196289,
+          "z": 0
+        }
+      },
+      "canonical_model_hash": "52671413393117387524185f3eb77d9d59a594d92ec0480ba62a06ff",
+      "has_supports": false,
+      "id": "c53f672b-381c-4a1f-97bb-69cde9dbf8b7",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "spot-60mm",
+      "orientation": {
+        "x": 0.00042517928523011506,
+        "y": -125.57537841796875,
+        "z": 89.99968719482422
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\spot-60mm.obj",
+      "position": {
+        "x": -36.902679443359375,
+        "y": 46.72632598876953,
+        "z": 56.43580627441406
+      },
+      "raw_mesh_hash": "564a633a8394299b6e1a44c93c099b7b6e2cc15bfb2fa865e77bed67",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 21.03628921508789,
+          "y": -49.17338180541992,
+          "z": 78.07540893554688
+        },
+        "min_corner": {
+          "x": -70.62483215332031,
+          "y": -81.07107543945312,
+          "z": 3.048004150390625
+        }
+      },
+      "canonical_model_hash": "9a0f90d3b3187440c5e527874f8e7d18d2b1e2f6e7598a83b5e9f0ff",
+      "has_supports": false,
+      "id": "6edba36a-72e6-42cf-94b8-9514f8a34ab8",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "horse-90mm",
+      "orientation": {
+        "x": -0.6801372170448303,
+        "y": -179.94435119628906,
+        "z": -101.548828125
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\horse-90mm.obj",
+      "position": {
+        "x": 17.140438079833984,
+        "y": -32.309993743896484,
+        "z": 78.38076782226562
+      },
+      "raw_mesh_hash": "4658f742edf4ddd919ff06a591e352f56db519f1bc0571ae8210f804",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 30.279523849487305,
+          "y": 1.0808830261230469,
+          "z": 116.5123519897461
+        },
+        "min_corner": {
+          "x": -40.79216384887695,
+          "y": -44.26122283935547,
+          "z": 84.61105346679688
+        }
+      },
+      "canonical_model_hash": "52671413393117387524185f3eb77d9d59a594d92ec0480ba62a06ff",
+      "has_supports": false,
+      "id": "b4a1c0fd-e9f0-482b-80f8-055b72b3b666",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "spot-60mm",
+      "orientation": {
+        "x": -44.755733489990234,
+        "y": 108.61540985107422,
+        "z": -19.419282913208008
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\spot-60mm.obj",
+      "position": {
+        "x": -4.551146030426025,
+        "y": -53.987979888916016,
+        "z": 125.43657684326172
+      },
+      "raw_mesh_hash": "564a633a8394299b6e1a44c93c099b7b6e2cc15bfb2fa865e77bed67",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 80.17312622070312,
+          "y": -16.321212768554688,
+          "z": 74.5455322265625
+        },
+        "min_corner": {
+          "x": 31.75965118408203,
+          "y": -81.02782440185547,
+          "z": 30.57788848876953
+        }
+      },
+      "canonical_model_hash": "1f6253145d1cd34c82aa7f6a9d8d06d2dea7f2f8dacd35704ba552ee",
+      "has_supports": false,
+      "id": "937425d1-f68d-4025-ad4e-7a9a1ad41f86",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "stanford-bunny-60mm",
+      "orientation": {
+        "x": -0.33534926176071167,
+        "y": -147.24574279785156,
+        "z": -15.317070007324219
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\stanford-bunny-60mm.obj",
+      "position": {
+        "x": 100.04212951660156,
+        "y": -69.08061981201172,
+        "z": 59.760009765625
+      },
+      "raw_mesh_hash": "7eb21cad45e315f54c7807c041c5b5eb9042d8a0e3edd989ef7c521a",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -32.79564666748047,
+          "y": 33.371826171875,
+          "z": 100.54552459716797
+        },
+        "min_corner": {
+          "x": -81.20912170410156,
+          "y": -31.33478546142578,
+          "z": 56.57788848876953
+        }
+      },
+      "canonical_model_hash": "1f6253145d1cd34c82aa7f6a9d8d06d2dea7f2f8dacd35704ba552ee",
+      "has_supports": false,
+      "id": "274c43b6-0d36-4ba3-8f5f-0a50a5d104f1",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "stanford-bunny-60mm",
+      "orientation": {
+        "x": 0.335347980260849,
+        "y": 147.24574279785156,
+        "z": 164.68292236328125
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\stanford-bunny-60mm.obj",
+      "position": {
+        "x": -101.078125,
+        "y": 21.42462158203125,
+        "z": 85.760009765625
+      },
+      "raw_mesh_hash": "7eb21cad45e315f54c7807c041c5b5eb9042d8a0e3edd989ef7c521a",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 25.252174377441406,
+          "y": 39.41288375854492,
+          "z": 124.51235961914062
+        },
+        "min_corner": {
+          "x": -45.81951904296875,
+          "y": -5.9292192459106445,
+          "z": 92.61105346679688
+        }
+      },
+      "canonical_model_hash": "52671413393117387524185f3eb77d9d59a594d92ec0480ba62a06ff",
+      "has_supports": false,
+      "id": "f078b507-e92a-4665-8fe9-7653cbb08013",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "spot-60mm",
+      "orientation": {
+        "x": -44.7557373046875,
+        "y": -71.38458251953125,
+        "z": -19.419281005859375
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\spot-60mm.obj",
+      "position": {
+        "x": -10.988853454589844,
+        "y": -15.655978202819824,
+        "z": 83.68683624267578
+      },
+      "raw_mesh_hash": "564a633a8394299b6e1a44c93c099b7b6e2cc15bfb2fa865e77bed67",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 79.9918212890625,
+          "y": 80.1731185913086,
+          "z": 69.5455322265625
+        },
+        "min_corner": {
+          "x": 15.285209655761719,
+          "y": 31.75965118408203,
+          "z": 25.57788848876953
+        }
+      },
+      "canonical_model_hash": "1f6253145d1cd34c82aa7f6a9d8d06d2dea7f2f8dacd35704ba552ee",
+      "has_supports": false,
+      "id": "cbadab27-e990-49cd-908b-d30747887008",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "stanford-bunny-60mm",
+      "orientation": {
+        "x": 32.75361251831055,
+        "y": -179.6012420654297,
+        "z": -105.10134887695312
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\stanford-bunny-60mm.obj",
+      "position": {
+        "x": 68.04461669921875,
+        "y": 100.04212951660156,
+        "z": 54.760009765625
+      },
+      "raw_mesh_hash": "7eb21cad45e315f54c7807c041c5b5eb9042d8a0e3edd989ef7c521a",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 75.80482482910156,
+          "y": 29.225662231445312,
+          "z": 56.51057052612305
+        },
+        "min_corner": {
+          "x": -15.856294631958008,
+          "y": -45.8017463684082,
+          "z": 24.612882614135742
+        }
+      },
+      "canonical_model_hash": "9a0f90d3b3187440c5e527874f8e7d18d2b1e2f6e7598a83b5e9f0ff",
+      "has_supports": false,
+      "id": "3be87327-e36e-45e5-943f-7ab2ff7d7439",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "horse-90mm",
+      "orientation": {
+        "x": -89.31700134277344,
+        "y": 175.32247924804688,
+        "z": 83.1285400390625
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\horse-90mm.obj",
+      "position": {
+        "x": -11.960437774658203,
+        "y": -46.10710144042969,
+        "z": 7.7494659423828125
+      },
+      "raw_mesh_hash": "4658f742edf4ddd919ff06a591e352f56db519f1bc0571ae8210f804",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 35.40083694458008,
+          "y": 81.02574920654297,
+          "z": 69.51054382324219
+        },
+        "min_corner": {
+          "x": -56.260292053222656,
+          "y": 5.9983367919921875,
+          "z": 37.612850189208984
+        }
+      },
+      "canonical_model_hash": "9a0f90d3b3187440c5e527874f8e7d18d2b1e2f6e7598a83b5e9f0ff",
+      "has_supports": false,
+      "id": "be9525b3-b0a2-4bcf-b334-11f6daafc876",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "horse-90mm",
+      "orientation": {
+        "x": 89.31786346435547,
+        "y": 4.676581382751465,
+        "z": -96.87251281738281
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\horse-90mm.obj",
+      "position": {
+        "x": -52.364437103271484,
+        "y": 81.33110046386719,
+        "z": 86.37394714355469
+      },
+      "raw_mesh_hash": "4658f742edf4ddd919ff06a591e352f56db519f1bc0571ae8210f804",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -47.76248550415039,
+          "y": -34.61951446533203,
+          "z": 95.46365356445312
+        },
+        "min_corner": {
+          "x": -80.70150756835938,
+          "y": -77.742919921875,
+          "z": 27.65976333618164
+        }
+      },
+      "canonical_model_hash": "52671413393117387524185f3eb77d9d59a594d92ec0480ba62a06ff",
+      "has_supports": false,
+      "id": "50c4f31e-3150-4f07-979a-34b8e475f32d",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "spot-60mm",
+      "orientation": {
+        "x": 35.575355529785156,
+        "y": 0.0005261473706923425,
+        "z": 180
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\spot-60mm.obj",
+      "position": {
+        "x": -47.7623291015625,
+        "y": -21.307113647460938,
+        "z": 51.930938720703125
+      },
+      "raw_mesh_hash": "564a633a8394299b6e1a44c93c099b7b6e2cc15bfb2fa865e77bed67",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 72.23321533203125,
+          "y": 13.85616683959961,
+          "z": 129.51235961914062
+        },
+        "min_corner": {
+          "x": 26.891109466552734,
+          "y": -57.21552276611328,
+          "z": 97.61105346679688
+        }
+      },
+      "canonical_model_hash": "52671413393117387524185f3eb77d9d59a594d92ec0480ba62a06ff",
+      "has_supports": false,
+      "id": "03ed7486-dda4-47f6-ac16-1c7108ad93ba",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "spot-60mm",
+      "orientation": {
+        "x": 42.29621505737305,
+        "y": -72.15415954589844,
+        "z": 6.147308349609375
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\spot-60mm.obj",
+      "position": {
+        "x": 81.95997619628906,
+        "y": -22.38485336303711,
+        "z": 88.68683624267578
+      },
+      "raw_mesh_hash": "564a633a8394299b6e1a44c93c099b7b6e2cc15bfb2fa865e77bed67",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 77.02035522460938,
+          "y": 78.95582580566406,
+          "z": 107.54552459716797
+        },
+        "min_corner": {
+          "x": 28.60688018798828,
+          "y": 14.249214172363281,
+          "z": 63.57788848876953
+        }
+      },
+      "canonical_model_hash": "1f6253145d1cd34c82aa7f6a9d8d06d2dea7f2f8dacd35704ba552ee",
+      "has_supports": false,
+      "id": "982e7118-3c89-4f68-bd30-9d3a0755adf2",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "stanford-bunny-60mm",
+      "orientation": {
+        "x": 0.335347980260849,
+        "y": 147.24574279785156,
+        "z": 164.68292236328125
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\stanford-bunny-60mm.obj",
+      "position": {
+        "x": 8.737874031066895,
+        "y": 67.00862121582031,
+        "z": 92.760009765625
+      },
+      "raw_mesh_hash": "7eb21cad45e315f54c7807c041c5b5eb9042d8a0e3edd989ef7c521a",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 11.310253143310547,
+          "y": -7.681606292724609,
+          "z": 89.95266723632812
+        },
+        "min_corner": {
+          "x": -42.59541702270508,
+          "y": -77.20967102050781,
+          "z": 51.170753479003906
+        }
+      },
+      "canonical_model_hash": "1f6253145d1cd34c82aa7f6a9d8d06d2dea7f2f8dacd35704ba552ee",
+      "has_supports": false,
+      "id": "1b15302d-0370-4af8-afd1-f4807f9f54e4",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "stanford-bunny-60mm",
+      "orientation": {
+        "x": -12.007912635803223,
+        "y": 8.03864860534668,
+        "z": 164.67384338378906
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\stanford-bunny-60mm.obj",
+      "position": {
+        "x": 14.15524959564209,
+        "y": -26.143596649169922,
+        "z": 37.64434814453125
+      },
+      "raw_mesh_hash": "7eb21cad45e315f54c7807c041c5b5eb9042d8a0e3edd989ef7c521a",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -5.998257637023926,
+          "y": 42.652835845947266,
+          "z": 63.51055908203125
+        },
+        "min_corner": {
+          "x": -81.02566528320312,
+          "y": -49.00829315185547,
+          "z": 31.612863540649414
+        }
+      },
+      "canonical_model_hash": "9a0f90d3b3187440c5e527874f8e7d18d2b1e2f6e7598a83b5e9f0ff",
+      "has_supports": false,
+      "id": "dac0f7c0-d985-40e7-854c-856054e010ba",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "horse-90mm",
+      "orientation": {
+        "x": -0.055638305842876434,
+        "y": -90.68013763427734,
+        "z": -11.548171043395996
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\horse-90mm.obj",
+      "position": {
+        "x": -5.692900657653809,
+        "y": -45.1124382019043,
+        "z": 14.749465942382812
+      },
+      "raw_mesh_hash": "4658f742edf4ddd919ff06a591e352f56db519f1bc0571ae8210f804",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -32.79564666748047,
+          "y": 80.76038360595703,
+          "z": 114.91500854492188
+        },
+        "min_corner": {
+          "x": -81.20912170410156,
+          "y": 36.79273986816406,
+          "z": 50.208396911621094
+        }
+      },
+      "canonical_model_hash": "1f6253145d1cd34c82aa7f6a9d8d06d2dea7f2f8dacd35704ba552ee",
+      "has_supports": false,
+      "id": "60eca8e6-4135-45e5-9d8b-25fa4450bfc2",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "stanford-bunny-60mm",
+      "orientation": {
+        "x": -57.24422073364258,
+        "y": 90.61980438232422,
+        "z": -105.83832550048828
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\stanford-bunny-60mm.obj",
+      "position": {
+        "x": -101.078125,
+        "y": 51.57826232910156,
+        "z": 102.96780395507812
+      },
+      "raw_mesh_hash": "7eb21cad45e315f54c7807c041c5b5eb9042d8a0e3edd989ef7c521a",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 80.43539428710938,
+          "y": -38.763511657714844,
+          "z": 107.03121948242188
+        },
+        "min_corner": {
+          "x": 12.631507873535156,
+          "y": -81.88691711425781,
+          "z": 74.09219360351562
+        }
+      },
+      "canonical_model_hash": "52671413393117387524185f3eb77d9d59a594d92ec0480ba62a06ff",
+      "has_supports": false,
+      "id": "b4aa9a53-ca10-4ceb-8a64-5ff719c3c0a9",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "spot-60mm",
+      "orientation": {
+        "x": 35.57536315917969,
+        "y": 90.00052642822266,
+        "z": 179.99998474121094
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\spot-60mm.obj",
+      "position": {
+        "x": 36.902679443359375,
+        "y": -25.451112747192383,
+        "z": 74.092041015625
+      },
+      "raw_mesh_hash": "564a633a8394299b6e1a44c93c099b7b6e2cc15bfb2fa865e77bed67",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 66.52166748046875,
+          "y": 11.712291717529297,
+          "z": 32.51055908203125
+        },
+        "min_corner": {
+          "x": -8.505743026733398,
+          "y": -79.94883728027344,
+          "z": 0.6128635406494141
+        }
+      },
+      "canonical_model_hash": "9a0f90d3b3187440c5e527874f8e7d18d2b1e2f6e7598a83b5e9f0ff",
+      "has_supports": false,
+      "id": "dd30dfe5-d0e6-4af4-9bcf-36cf16df4511",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "horse-90mm",
+      "orientation": {
+        "x": 0.0556412935256958,
+        "y": 90.68013763427734,
+        "z": 168.4518280029297
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\horse-90mm.obj",
+      "position": {
+        "x": -8.811100006103516,
+        "y": 7.816437721252441,
+        "z": -16.250534057617188
+      },
+      "raw_mesh_hash": "4658f742edf4ddd919ff06a591e352f56db519f1bc0571ae8210f804",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 81.02566528320312,
+          "y": 72.83628845214844,
+          "z": 32.51055908203125
+        },
+        "min_corner": {
+          "x": 5.998257637023926,
+          "y": -18.82483673095703,
+          "z": 0.6128635406494141
+        }
+      },
+      "canonical_model_hash": "9a0f90d3b3187440c5e527874f8e7d18d2b1e2f6e7598a83b5e9f0ff",
+      "has_supports": false,
+      "id": "8d432519-f0aa-4926-ad3f-417cf2d7e57d",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "horse-90mm",
+      "orientation": {
+        "x": 0.0556412935256958,
+        "y": 90.68013763427734,
+        "z": 168.4518280029297
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\horse-90mm.obj",
+      "position": {
+        "x": 5.692900657653809,
+        "y": 68.94043731689453,
+        "z": -16.250534057617188
+      },
+      "raw_mesh_hash": "4658f742edf4ddd919ff06a591e352f56db519f1bc0571ae8210f804",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 13.644828796386719,
+          "y": 58.233665466308594,
+          "z": 38.51057052612305
+        },
+        "min_corner": {
+          "x": -78.01629638671875,
+          "y": -16.793745040893555,
+          "z": 6.612882614135742
+        }
+      },
+      "canonical_model_hash": "9a0f90d3b3187440c5e527874f8e7d18d2b1e2f6e7598a83b5e9f0ff",
+      "has_supports": false,
+      "id": "0a180455-f142-4adf-8a10-e96854afbefe",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "horse-90mm",
+      "orientation": {
+        "x": -89.31700134277344,
+        "y": 175.32247924804688,
+        "z": 83.1285400390625
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\horse-90mm.obj",
+      "position": {
+        "x": -74.12043762207031,
+        "y": -17.09910011291504,
+        "z": -10.250534057617188
+      },
+      "raw_mesh_hash": "4658f742edf4ddd919ff06a591e352f56db519f1bc0571ae8210f804",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 34.85139465332031,
+          "y": 81.88691711425781,
+          "z": 119.03121948242188
+        },
+        "min_corner": {
+          "x": -32.952491760253906,
+          "y": 38.763511657714844,
+          "z": 86.09219360351562
+        }
+      },
+      "canonical_model_hash": "52671413393117387524185f3eb77d9d59a594d92ec0480ba62a06ff",
+      "has_supports": false,
+      "id": "23897987-e1b3-4f88-a41c-7c96a7d8502d",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "spot-60mm",
+      "orientation": {
+        "x": -35.57536315917969,
+        "y": 89.9994888305664,
+        "z": -1.049698857968906e-05
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\print\\spot-60mm.obj",
+      "position": {
+        "x": -8.681318283081055,
+        "y": 25.451112747192383,
+        "z": 119.0313720703125
+      },
+      "raw_mesh_hash": "564a633a8394299b6e1a44c93c099b7b6e2cc15bfb2fa865e77bed67",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    }
+  ],
+  "scene_settings": {
+    "layer_thickness_mm": "0.11",
+    "machine_type": "PILK-1-0",
+    "material_code": "FLP12G01",
+    "print_setting": "DEFAULT"
+  }
+}

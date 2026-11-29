@@ -1,0 +1,54 @@
+{
+  "items": 97,
+  "bins": 1,
+  "total_volume": 2669950.9782025847,
+  "min": [
+    0.2192535400390705,
+    0.886444091796875,
+    0.0
+  ],
+  "max": [
+    329.8130840908222,
+    329.8130896898675,
+    112.04562289982675
+  ],
+  "extents": [
+    329.59383055078314,
+    328.92664559807065,
+    112.04562289982675
+  ],
+  "box_volume": 12147111.705028933,
+  "box_density": 0.21980130281482624,
+  "bounds_violation": -0.0,
+  "tolerance": 0.0032959383055078317,
+  "checked_pairs": 201,
+  "colliding_pairs": 2,
+  "overlapping_pairs": 2,
+  "contained_pairs": 0,
+  "max_penetration": 0.4557504698071284,
+  "min_distance": null,
+  "nonrigid": 0,
+  "violations": [
+    {
+      "kind": "overlap",
+      "i": 35,
+      "j": 19,
+      "a": "compressor_mount.obj",
+      "b": "22RE_block_no_support.obj",
+      "depth": 0.4557504698071284
+    },
+    {
+      "kind": "overlap",
+      "i": 89,
+      "j": 11,
+      "a": "head_ported.obj",
+      "b": "stand.obj",
+      "depth": 0.272311096441514
+    }
+  ],
+  "height": 112.04562289982675,
+  "strip_density": 0.21881672436023225,
+  "overlap_free": false,
+  "spacing_ok": true,
+  "valid": false
+}

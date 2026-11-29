@@ -1,0 +1,41 @@
+--- a/src/Packing.cpp
++++ b/src/Packing.cpp
+@@ -4,12 +4,17 @@
+ #include <chrono>
+ #include <cmath>
+ #include <numeric>
++#include <cstdlib>
+ #include <random>
+ #include <stdexcept>
+ #include <string>
+ 
+ namespace {
+ using Clock = std::chrono::steady_clock;
++double tuning(const char *name, double fallback) {
++    const char *value = std::getenv(name);
++    return value && *value ? std::strtod(value, nullptr) : fallback;
++}
+ struct Oriented {
+     Vec3 rotation;
+     Mat3 matrix;
+@@ -452,7 +457,10 @@
+         }
+         State partial = state;
+         Conflicts partialConflicts = conflicts;
+-        const size_t phaseLength = std::max<size_t>(1000, 500 * n);
++        static const double startTemperature = tuning("PACKER_T0", 0.5);
++        static const double endTemperature = tuning("PACKER_T_END", 0.001);
++        static const double phasePerItem = tuning("PACKER_PHASE_PER_ITEM", 500);
++        const size_t phaseLength = std::max<size_t>(1000, static_cast<size_t>(phasePerItem * n));
+         size_t step = 0;
+         while (true) {
+             if (conflicts.total == 0) {
+@@ -543,7 +551,7 @@
+                     delta += row[j] - conflicts.pairs[i][j];
+                 }
+             const double change = delta + cornerCost(state, i, o.size) - oldCost;
+-            const double temperature = 0.5 * std::pow(0.002, p);
++            const double temperature = startTemperature * std::pow(endTemperature / startTemperature, p);
+             if (change <= 0 || unit(rng) < std::exp(-change / temperature)) {
+                 replaceConflictRow(conflicts, i, row);
+                 if (conflicts.total < partialConflicts.total) {

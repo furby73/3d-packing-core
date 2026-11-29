@@ -1,0 +1,18 @@
+2026-11-28T17:50:26+01:00 start packer jobs=16 lanes=['2', '4', '6', '8', '10', '12', '14'] budget=120.0
+2026-11-28T17:52:22+01:00 lane=2 packer LAMAS_2022_ENGINE seed=0 exit=0 wall=116.719s
+2026-11-28T17:52:25+01:00 lane=6 packer EGEBLAD_2009_MERGED5 seed=0 exit=0 wall=119.047s
+2026-11-28T17:52:26+01:00 lane=10 packer STOYAN_2004_EX5 seed=0 exit=0 wall=120.406s
+2026-11-28T17:52:27+01:00 lane=8 packer LAMAS_2022_CHESS seed=0 exit=0 wall=121.375s
+2026-11-28T17:52:27+01:00 lane=14 packer STOYAN_2005_EX2 seed=0 exit=0 wall=121.593s
+2026-11-28T17:52:27+01:00 lane=4 packer LIU_2015_EX1 seed=0 exit=0 wall=121.813s
+2026-11-28T17:52:28+01:00 lane=12 packer STOYAN_2005_EX3 seed=0 exit=0 wall=122.531s
+2026-11-28T17:54:21+01:00 lane=6 packer STOYAN_2004_EX4 seed=0 exit=0 wall=115.921s
+2026-11-28T17:54:24+01:00 lane=2 packer EGEBLAD_2009_MERGED4 seed=0 exit=0 wall=121.281s
+2026-11-28T17:54:27+01:00 lane=10 packer EGEBLAD_2009_MERGED1 seed=0 exit=0 wall=120.797s
+2026-11-28T17:54:28+01:00 lane=4 packer STOYAN_2004_EX2 seed=0 exit=0 wall=121.0s
+2026-11-28T17:54:28+01:00 lane=8 packer EGEBLAD_2009_MERGED3 seed=0 exit=0 wall=121.531s
+2026-11-28T17:54:29+01:00 lane=14 packer EGEBLAD_2009_MERGED2 seed=0 exit=0 wall=121.625s
+2026-11-28T17:54:29+01:00 lane=12 packer STOYAN_2005_EX1 seed=0 exit=0 wall=120.828s
+2026-11-28T17:56:19+01:00 lane=6 packer STOYAN_2004_EX1 seed=0 exit=0 wall=118.641s
+2026-11-28T17:56:24+01:00 lane=2 packer STOYAN_2004_EX3 seed=0 exit=0 wall=120.766s
+2026-11-28T17:56:24+01:00 done packer

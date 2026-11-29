@@ -1,0 +1,36 @@
+{
+  "id": "tune/round1/release/STOYAN_2004_EX4/seed4",
+  "binary": "release",
+  "env": {},
+  "script": "probe_once.py",
+  "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2004_EX4.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "70.24493846542873",
+    "--seconds",
+    "99.000",
+    "--seed",
+    "4",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.00035000000000000005"
+  ],
+  "meta": {
+    "instance": "STOYAN_2004_EX4",
+    "seed": 4,
+    "env": null,
+    "target_height": 70.24493846542873,
+    "seconds": 99.00000000000001
+  },
+  "config": "release",
+  "cpu": 0,
+  "exit": 0,
+  "wall_s": 99.248,
+  "kernel": "packer-bench-r1-3",
+  "started": "2026-11-28T22:06:10+0000",
+  "finished": "2026-11-28T22:07:49+0000"
+}

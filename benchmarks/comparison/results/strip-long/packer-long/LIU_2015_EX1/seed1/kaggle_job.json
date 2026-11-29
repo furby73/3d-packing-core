@@ -1,0 +1,50 @@
+{
+  "id": "strip-long/packer-long/LIU_2015_EX1/seed1",
+  "binary": "tune",
+  "env": {
+    "PACKER_T0": 0.15,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+  },
+  "script": "strip_packer.py",
+  "args": [
+    "--instance",
+    "{data}/strip/LIU_2015_EX1.json",
+    "--data-root",
+    "{data}",
+    "--budget",
+    "3960.0",
+    "--seed",
+    "1",
+    "--out",
+    "{out}",
+    "--algorithm",
+    "anneal",
+    "--probe-fraction",
+    "0.15",
+    "--max-probe",
+    "132.0",
+    "--min-probe",
+    "5.50",
+    "--kill-grace",
+    "60",
+    "--gap",
+    "0.0002"
+  ],
+  "meta": {
+    "instance": "LIU_2015_EX1",
+    "seed": 1,
+    "env": {
+      "PACKER_T0": 0.15,
+      "PACKER_T_END": 0.001,
+      "PACKER_PHASE_PER_ITEM": 500
+    },
+    "selected": "t0-0.15"
+  },
+  "cpu": 0,
+  "exit": 0,
+  "wall_s": 3959.452,
+  "kernel": "packer-bench-long-2",
+  "started": "2026-11-28T23:47:33+0000",
+  "finished": "2026-11-29T00:53:32+0000"
+}

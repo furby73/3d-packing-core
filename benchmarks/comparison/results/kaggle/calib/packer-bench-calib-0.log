@@ -1,0 +1,19 @@
+[{"stream_name":"stdout","time":3.744844511,"data":"{\"allowed_cpus\": [0, 1, 2, 3], \"lanes\": [0, 1], \"packer_release\": \"3D Packing Solver v0.0.5\", \"packer_tune\": \"3D Packing Solver v0.0.5-tunable\", \"jobs\": 10}\n"}
+,{"stream_name":"stdout","time":18.597757388,"data":"2026-11-28T21:37:38+0000 cpu=0 calibrate/release/LAMAS_2022_CHESS exit=0 wall=14.848\n"}
+,{"stream_name":"stdout","time":28.897417927,"data":"2026-11-28T21:37:48+0000 cpu=0 calibrate/default/EGEBLAD_2009_MERGED3 exit=0 wall=10.299\n"}
+,{"stream_name":"stdout","time":44.14467707,"data":"2026-11-28T21:38:03+0000 cpu=1 calibrate/default/STOYAN_2004_EX4 exit=0 wall=40.397\n"}
+,{"stream_name":"stdout","time":69.138206118,"data":"2026-11-28T21:38:28+0000 cpu=0 calibrate/default/LIU_2015_EX1 exit=0 wall=40.24\n"}
+,{"stream_name":"stdout","time":79.693345432,"data":"2026-11-28T21:38:39+0000 cpu=0 calibrate/release/EGEBLAD_2009_MERGED3 exit=0 wall=10.554\n"}
+,{"stream_name":"stdout","time":84.383490447,"data":"2026-11-28T21:38:43+0000 cpu=1 calibrate/default/STOYAN_2005_EX3 exit=0 wall=40.237\n"}
+,{"stream_name":"stdout","time":94.406596522,"data":"2026-11-28T21:38:53+0000 cpu=0 calibrate/default/LAMAS_2022_CHESS exit=0 wall=14.712\n"}
+,{"stream_name":"stdout","time":124.62679241,"data":"2026-11-28T21:39:24+0000 cpu=1 calibrate/release/LIU_2015_EX1 exit=0 wall=40.241\n"}
+,{"stream_name":"stdout","time":134.645212689,"data":"2026-11-28T21:39:34+0000 cpu=0 calibrate/release/STOYAN_2005_EX3 exit=0 wall=40.237\n"}
+,{"stream_name":"stdout","time":164.865305304,"data":"2026-11-28T21:40:04+0000 cpu=1 calibrate/release/STOYAN_2004_EX4 exit=0 wall=40.239\n"}
+,{"stream_name":"stdout","time":164.944830256,"data":"done packer-bench-calib-0\n"}
+,{"stream_name":"stderr","time":167.764241778,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":167.764278351,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":168.059894784,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":168.059925623,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":169.702417218,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":170.869174171,"data":"[NbConvertApp] Writing 308560 bytes to __results__.html\n"}
+]

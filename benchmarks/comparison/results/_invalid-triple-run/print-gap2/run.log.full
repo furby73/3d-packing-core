@@ -1,0 +1,56 @@
+2026-11-28T18:12:23+01:00 start preform jobs=12 lanes=['host'] budget=0.0
+2026-11-28T18:20:00+01:00 lane=host preform FUSEX1_ENGINE seed=2 exit=0 wall=457.234s
+2026-11-28T18:27:37+01:00 lane=host preform FUSEX1_ENGINE seed=1 exit=0 wall=456.984s
+2026-11-28T18:28:40+01:00 lane=host preform FUSE_FIGURINES seed=2 exit=0 wall=63.422s
+2026-11-28T18:30:14+01:00 lane=host preform FUSE_CHESS_2SETS seed=1 exit=0 wall=93.953s
+2026-11-28T18:31:18+01:00 lane=host preform FUSE_FIGURINES seed=1 exit=0 wall=63.125s
+2026-11-28T18:38:54+01:00 lane=host preform FUSEX1_ENGINE seed=0 exit=0 wall=456.157s
+2026-11-28T18:40:27+01:00 lane=host preform FUSE_CHESS_2SETS seed=2 exit=0 wall=93.797s
+2026-11-28T18:42:09+01:00 lane=host preform FUSE_CHESS_6SETS seed=0 exit=0 wall=102.015s
+2026-11-28T18:43:51+01:00 lane=host preform FUSE_CHESS_6SETS seed=2 exit=0 wall=101.938s
+2026-11-28T18:45:34+01:00 lane=host preform FUSE_CHESS_6SETS seed=1 exit=0 wall=102.875s
+2026-11-28T18:47:09+01:00 lane=host preform FUSE_CHESS_2SETS seed=0 exit=0 wall=94.265s
+2026-11-28T18:48:12+01:00 lane=host preform FUSE_FIGURINES seed=0 exit=0 wall=63.313s
+2026-11-28T18:48:12+01:00 done preform
+2026-11-28T22:41:13+01:00 start packer jobs=12 lanes=['8', '10', '12'] budget=600.0
+2026-11-28T22:41:16+01:00 start packer jobs=12 lanes=['8', '10', '12'] budget=600.0
+2026-11-28T22:41:27+01:00 start packer jobs=12 lanes=['8', '10', '12'] budget=600.0
+2026-11-28T22:51:07+01:00 lane=12 packer FUSE_FIGURINES seed=2 exit=0 wall=594.781s
+2026-11-28T22:51:11+01:00 lane=12 packer FUSE_FIGURINES seed=2 exit=1 wall=594.281s
+2026-11-28T22:51:15+01:00 lane=8 packer FUSEX1_ENGINE seed=2 exit=0 wall=601.922s
+2026-11-28T22:51:15+01:00 lane=10 packer FUSEX1_ENGINE seed=1 exit=0 wall=602.5s
+2026-11-28T22:51:18+01:00 lane=8 packer FUSEX1_ENGINE seed=2 exit=0 wall=601.953s
+2026-11-28T22:51:21+01:00 lane=10 packer FUSEX1_ENGINE seed=1 exit=0 wall=604.172s
+2026-11-28T22:51:27+01:00 lane=12 packer FUSE_FIGURINES seed=2 exit=1 wall=599.875s
+2026-11-28T22:51:32+01:00 lane=10 packer FUSEX1_ENGINE seed=1 exit=0 wall=604.265s
+2026-11-28T22:51:33+01:00 lane=8 packer FUSEX1_ENGINE seed=2 exit=0 wall=605.25s
+2026-11-28T22:52:11+01:00 lane=12 packer FUSE_CHESS_2SETS seed=1 exit=1 wall=44.078s
+2026-11-28T23:01:07+01:00 lane=12 packer FUSE_CHESS_2SETS seed=1 exit=0 wall=599.36s
+2026-11-28T23:01:11+01:00 lane=12 packer FUSE_CHESS_2SETS seed=1 exit=1 wall=599.828s
+2026-11-28T23:01:15+01:00 lane=8 packer FUSE_FIGURINES seed=1 exit=0 wall=600.046s
+2026-11-28T23:01:15+01:00 lane=10 packer FUSEX1_ENGINE seed=0 exit=0 wall=599.656s
+2026-11-28T23:01:19+01:00 lane=8 packer FUSE_FIGURINES seed=1 exit=1 wall=600.109s
+2026-11-28T23:01:21+01:00 lane=10 packer FUSEX1_ENGINE seed=0 exit=0 wall=599.969s
+2026-11-28T23:01:29+01:00 lane=10 packer FUSE_FIGURINES seed=1 exit=1 wall=597.61s
+2026-11-28T23:01:35+01:00 lane=8 packer FUSEX1_ENGINE seed=0 exit=0 wall=602.5s
+2026-11-28T23:02:11+01:00 lane=12 packer FUSE_CHESS_2SETS seed=2 exit=0 wall=599.594s
+2026-11-28T23:11:08+01:00 lane=12 packer FUSE_CHESS_2SETS seed=2 exit=1 wall=600.797s
+2026-11-28T23:11:11+01:00 lane=12 packer FUSE_CHESS_2SETS seed=2 exit=1 wall=600.594s
+2026-11-28T23:11:11+01:00 lane=12 packer FUSE_CHESS_6SETS seed=1 exit=3221225794 wall=0.031s
+2026-11-28T23:11:11+01:00 lane=12 packer FUSE_CHESS_2SETS seed=0 exit=3221225794 wall=0.031s
+2026-11-28T23:11:11+01:00 lane=12 packer FUSE_FIGURINES seed=0 exit=3221225794 wall=0.031s
+2026-11-28T23:11:14+01:00 lane=8 packer FUSE_CHESS_6SETS seed=0 exit=1 wall=599.563s
+2026-11-28T23:11:18+01:00 lane=10 packer FUSE_CHESS_6SETS seed=2 exit=0 wall=603.187s
+2026-11-28T23:11:19+01:00 lane=8 packer FUSE_CHESS_6SETS seed=0 exit=0 wall=600.781s
+2026-11-28T23:11:24+01:00 lane=10 packer FUSE_CHESS_6SETS seed=2 exit=1 wall=603.015s
+2026-11-28T23:11:24+01:00 done packer
+2026-11-28T23:11:28+01:00 lane=10 packer FUSE_CHESS_6SETS seed=0 exit=1 wall=598.375s
+2026-11-28T23:11:35+01:00 lane=8 packer FUSE_CHESS_6SETS seed=2 exit=1 wall=599.672s
+2026-11-28T23:12:07+01:00 lane=12 packer FUSE_CHESS_6SETS seed=1 exit=0 wall=596.484s
+2026-11-28T23:21:07+01:00 lane=12 packer FUSE_CHESS_6SETS seed=1 exit=0 wall=599.562s
+2026-11-28T23:21:14+01:00 lane=8 packer FUSE_CHESS_2SETS seed=0 exit=0 wall=599.688s
+2026-11-28T23:21:15+01:00 lane=10 packer FUSE_FIGURINES seed=0 exit=0 wall=597.203s
+2026-11-28T23:21:15+01:00 done packer
+2026-11-28T23:21:28+01:00 lane=10 packer FUSE_CHESS_2SETS seed=0 exit=1 wall=600.703s
+2026-11-28T23:21:34+01:00 lane=8 packer FUSE_FIGURINES seed=0 exit=1 wall=599.0s
+2026-11-28T23:21:34+01:00 done packer

@@ -1,0 +1,35 @@
+{
+  "host": "kaggle",
+  "kernel": "packer-bench-r1-5",
+  "cpu": 1,
+  "exit": 0,
+  "wall_s": 99.162,
+  "started": "2026-11-28T22:21:31+0000",
+  "finished": "2026-11-28T22:23:10+0000",
+  "speed_ratio": 1.1,
+  "binary": "tune",
+  "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2005_EX3.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "30.801635447776533",
+    "--seconds",
+    "99.000",
+    "--seed",
+    "7",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.00016"
+  ],
+  "env": {
+    "PACKER_T0": 1.5,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 500
+  },
+  "instance": "STOYAN_2005_EX3",
+  "seed": 7,
+  "config": "t0-1.5"
+}

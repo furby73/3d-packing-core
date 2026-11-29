@@ -1,0 +1,4 @@
+solver,instance,seed,budget_s,valid,error
+packer,LAMAS_2022_ENGINE,0,600.0,False,no layout
+packer,LAMAS_2022_ENGINE,1,600.0,False,no layout
+packer,LAMAS_2022_ENGINE,2,600.0,False,no layout

@@ -1,0 +1,2395 @@
+{
+  "build_volume": {
+    "dimensions_mm": {
+      "x": 165,
+      "y": 165,
+      "z": 300
+    },
+    "fillet_radius_mm": 16
+  },
+  "id": "54ff8573-deff-46b3-99ad-829f77ead04d",
+  "layer_count": 348,
+  "material_usage": {
+    "mass_packing_density": 0.2230901057001998,
+    "total_powder_kg": 0.8230523935851317,
+    "total_powder_ml": 1870.5736217843905,
+    "total_sintered_powder_kg": 0.18361484548170948,
+    "total_sintered_powder_ml": 191.2654640434474
+  },
+  "models": [
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 4.995639324188232,
+          "y": 23.91541290283203,
+          "z": 33.92472457885742
+        },
+        "min_corner": {
+          "x": -15.351436614990234,
+          "y": -7.343494415283203,
+          "z": 13.565025329589844
+        }
+      },
+      "canonical_model_hash": "82e897212c437a36d366b2d1ae0d1e227e4dcf354ff86b23df25fdd1",
+      "has_supports": false,
+      "id": "b793c7ca-d3fb-4c2d-ab8a-89491649d50c",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_rook",
+      "orientation": {
+        "x": 88.16783905029297,
+        "y": 7.014150619506836,
+        "z": 142.0176239013672
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_rook.obj",
+      "position": {
+        "x": 9.384788513183594,
+        "y": 23.643234252929688,
+        "z": 23.73169708251953
+      },
+      "raw_mesh_hash": "33b410bf1cdb85e9f0de54f2d2d3b6528b76c7822a3ee97855e9927c",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 38.36732864379883,
+          "y": 63.93345260620117,
+          "z": 37.71316146850586
+        },
+        "min_corner": {
+          "x": 11.369598388671875,
+          "y": 47.98377990722656,
+          "z": 21.77659034729004
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "29f5771e-9c86-42fc-98e1-e143e7969b30",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -1.783491611480713,
+        "y": 90,
+        "z": -101.25000762939453
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 11.320269584655762,
+        "y": 65.4968490600586,
+        "z": 36.12816619873047
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 54.55778121948242,
+          "y": -33.061100006103516,
+          "z": 24.826648712158203
+        },
+        "min_corner": {
+          "x": 30.39422607421875,
+          "y": -80.89889526367188,
+          "z": 0.6630935668945312
+        }
+      },
+      "canonical_model_hash": "b49a7279d9565e05047b43338879210834336674a58542d9b631cafc",
+      "has_supports": false,
+      "id": "3a1493b2-198d-44c1-b47c-ac121fcaa2c2",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_queen",
+      "orientation": {
+        "x": 90,
+        "y": 157.5,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_queen.obj",
+      "position": {
+        "x": 49.07101821899414,
+        "y": -33.061100006103516,
+        "z": 28.666648864746094
+      },
+      "raw_mesh_hash": "dc7588e30850a754d5d01d7ec73bc887517e6c067e43508d8d667bd8",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -54.87267303466797,
+          "y": -46.93971633911133,
+          "z": 32.71970748901367
+        },
+        "min_corner": {
+          "x": -81.87039947509766,
+          "y": -62.876285552978516,
+          "z": 16.770034790039062
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "bae9de20-24ef-4a9a-94e2-0d749721d792",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -1.2806605127479997e-06,
+        "y": 88.21649169921875,
+        "z": -11.250008583068848
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -81.91973114013672,
+        "y": -61.29129409790039,
+        "z": 34.283103942871094
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 10.391499519348145,
+          "y": -2.6871280670166016,
+          "z": 19.341705322265625
+        },
+        "min_corner": {
+          "x": -29.039501190185547,
+          "y": -22.176868438720703,
+          "z": 0.14804458618164062
+        }
+      },
+      "canonical_model_hash": "0a39befd72be0acd8f6208a6f3f1201ce3625e6a7e4a6d37461643ee",
+      "has_supports": false,
+      "id": "26e33188-d984-4bf8-b90b-1c3ff0a04401",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_bishop",
+      "orientation": {
+        "x": 0,
+        "y": -90,
+        "z": 90
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_bishop.obj",
+      "position": {
+        "x": 10.391499519348145,
+        "y": -22.176868438720703,
+        "z": 19.341705322265625
+      },
+      "raw_mesh_hash": "2efa6baf75ef84d7b15f824ad78781989b6da4dd189a63ddcf6a649b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 68.2009506225586,
+          "y": 9.135793685913086,
+          "z": 34.916664123535156
+        },
+        "min_corner": {
+          "x": 37.47105026245117,
+          "y": -11.207794189453125,
+          "z": 14.573076248168945
+        }
+      },
+      "canonical_model_hash": "82e897212c437a36d366b2d1ae0d1e227e4dcf354ff86b23df25fdd1",
+      "has_supports": false,
+      "id": "0a523d21-40d2-4df0-88af-e12b38ae8780",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_rook",
+      "orientation": {
+        "x": 5.122642050991999e-06,
+        "y": 90,
+        "z": 135.00001525878906
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_rook.obj",
+      "position": {
+        "x": 37.47105026245117,
+        "y": -1.0360000133514404,
+        "z": 10.180450439453125
+      },
+      "raw_mesh_hash": "33b410bf1cdb85e9f0de54f2d2d3b6528b76c7822a3ee97855e9927c",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 18.34549903869629,
+          "y": 42.564002990722656,
+          "z": 21.034164428710938
+        },
+        "min_corner": {
+          "x": -16.273500442504883,
+          "y": 21.667997360229492,
+          "z": 0.45558929443359375
+        }
+      },
+      "canonical_model_hash": "97c78a2d8f59ad609971ca1b39c02957c2123c0c70ea42500c5dd8c0",
+      "has_supports": false,
+      "id": "9e6fa5e4-257f-499d-a790-93f551dbb6a3",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_knight",
+      "orientation": {
+        "x": -1.7075473124350538e-06,
+        "y": -90.00000762939453,
+        "z": 69.9993896484375
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_knight.obj",
+      "position": {
+        "x": 18.34549903869629,
+        "y": 18.778879165649414,
+        "z": 16.840087890625
+      },
+      "raw_mesh_hash": "05745b27444db1d30a83eaebce7f4edbfd1a2b5b25d3c92903d60f33",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -54.17054748535156,
+          "y": 73.5823974609375,
+          "z": 34.713157653808594
+        },
+        "min_corner": {
+          "x": -70.12022399902344,
+          "y": 46.58467102050781,
+          "z": 18.77659034729004
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "94a1d399-e3b4-450a-8277-892b5cef0c72",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": 88.21644592285156,
+        "y": 90.0002212524414,
+        "z": -101.24954223632812
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -52.60715103149414,
+        "y": 73.63172912597656,
+        "z": 33.12816619873047
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -33.340206146240234,
+          "y": 81.66895294189453,
+          "z": 34.91667175292969
+        },
+        "min_corner": {
+          "x": -53.68379592895508,
+          "y": 50.93905258178711,
+          "z": 14.573081970214844
+        }
+      },
+      "canonical_model_hash": "82e897212c437a36d366b2d1ae0d1e227e4dcf354ff86b23df25fdd1",
+      "has_supports": false,
+      "id": "63279183-b849-43bc-9056-25c1dbf90e3c",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_rook",
+      "orientation": {
+        "x": 90,
+        "y": 135,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_rook.obj",
+      "position": {
+        "x": -43.512001037597656,
+        "y": 81.66895294189453,
+        "z": 39.309295654296875
+      },
+      "raw_mesh_hash": "33b410bf1cdb85e9f0de54f2d2d3b6528b76c7822a3ee97855e9927c",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -35.54371643066406,
+          "y": -4.230649948120117,
+          "z": 36.71315002441406
+        },
+        "min_corner": {
+          "x": -51.48028564453125,
+          "y": -30.993349075317383,
+          "z": 20.776582717895508
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "9d693832-c905-48a7-90ca-633aaafccf3c",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -90,
+        "y": 213.75,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -41.27048873901367,
+        "y": -30.993349075317383,
+        "z": 17.47601318359375
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -44.7362060546875,
+          "y": 9.148950576782227,
+          "z": 29.916667938232422
+        },
+        "min_corner": {
+          "x": -65.07979583740234,
+          "y": -21.580949783325195,
+          "z": 9.573079109191895
+        }
+      },
+      "canonical_model_hash": "82e897212c437a36d366b2d1ae0d1e227e4dcf354ff86b23df25fdd1",
+      "has_supports": false,
+      "id": "056517ce-b324-4fc7-86da-78e7d42ac2d8",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_rook",
+      "orientation": {
+        "x": 90,
+        "y": 225,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_rook.obj",
+      "position": {
+        "x": -40.34358215332031,
+        "y": 9.148950576782227,
+        "z": 19.744873046875
+      },
+      "raw_mesh_hash": "33b410bf1cdb85e9f0de54f2d2d3b6528b76c7822a3ee97855e9927c",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -61.7391357421875,
+          "y": 13.499500274658203,
+          "z": 19.341705322265625
+        },
+        "min_corner": {
+          "x": -81.22887420654297,
+          "y": -25.931499481201172,
+          "z": 0.14804458618164062
+        }
+      },
+      "canonical_model_hash": "0a39befd72be0acd8f6208a6f3f1201ce3625e6a7e4a6d37461643ee",
+      "has_supports": false,
+      "id": "712bdc7d-e300-41eb-bdf2-a2615bf2cfc7",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_bishop",
+      "orientation": {
+        "x": -90,
+        "y": 0,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_bishop.obj",
+      "position": {
+        "x": -81.22887420654297,
+        "y": -25.931499481201172,
+        "z": 19.341705322265625
+      },
+      "raw_mesh_hash": "2efa6baf75ef84d7b15f824ad78781989b6da4dd189a63ddcf6a649b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 80.83440399169922,
+          "y": -34.50771713256836,
+          "z": 32.71970748901367
+        },
+        "min_corner": {
+          "x": 53.83667755126953,
+          "y": -50.44428634643555,
+          "z": 16.770034790039062
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "43ee6769-f9df-44c3-a869-4327bf83b29f",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": 3.841981651930837e-06,
+        "y": -88.21651458740234,
+        "z": 168.75
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 80.88373565673828,
+        "y": -36.092708587646484,
+        "z": 34.283103942871094
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 52.927494049072266,
+          "y": 50.57963943481445,
+          "z": 31.92472267150879
+        },
+        "min_corner": {
+          "x": 21.668588638305664,
+          "y": 30.232563018798828,
+          "z": 11.565023422241211
+        }
+      },
+      "canonical_model_hash": "82e897212c437a36d366b2d1ae0d1e227e4dcf354ff86b23df25fdd1",
+      "has_supports": false,
+      "id": "ee1b604f-85b3-4cd2-ba72-08864fee796c",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_rook",
+      "orientation": {
+        "x": -0.22369268536567688,
+        "y": 88.18152618408203,
+        "z": -134.99288940429688
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_rook.obj",
+      "position": {
+        "x": 21.940767288208008,
+        "y": 54.968788146972656,
+        "z": 21.73169708251953
+      },
+      "raw_mesh_hash": "33b410bf1cdb85e9f0de54f2d2d3b6528b76c7822a3ee97855e9927c",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 6.247499465942383,
+          "y": 20.104869842529297,
+          "z": 19.341705322265625
+        },
+        "min_corner": {
+          "x": -33.183502197265625,
+          "y": 0.6151299476623535,
+          "z": 0.14804458618164062
+        }
+      },
+      "canonical_model_hash": "0a39befd72be0acd8f6208a6f3f1201ce3625e6a7e4a6d37461643ee",
+      "has_supports": false,
+      "id": "f83b4a6f-c410-4adc-9212-79297774f598",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_bishop",
+      "orientation": {
+        "x": 0,
+        "y": -90,
+        "z": 90
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_bishop.obj",
+      "position": {
+        "x": 6.247499465942383,
+        "y": 0.6151299476623535,
+        "z": 19.341705322265625
+      },
+      "raw_mesh_hash": "2efa6baf75ef84d7b15f824ad78781989b6da4dd189a63ddcf6a649b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 50.000831604003906,
+          "y": 53.903499603271484,
+          "z": 19.48974609375
+        },
+        "min_corner": {
+          "x": 30.807170867919922,
+          "y": 14.47249984741211,
+          "z": 5.7220458984375e-06
+        }
+      },
+      "canonical_model_hash": "0a39befd72be0acd8f6208a6f3f1201ce3625e6a7e4a6d37461643ee",
+      "has_supports": false,
+      "id": "8aa282ec-72fd-4274-b6d8-6bf18869a967",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_bishop",
+      "orientation": {
+        "x": 90,
+        "y": 90,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_bishop.obj",
+      "position": {
+        "x": 30.807170867919922,
+        "y": 53.903499603271484,
+        "z": 19.48974609375
+      },
+      "raw_mesh_hash": "2efa6baf75ef84d7b15f824ad78781989b6da4dd189a63ddcf6a649b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 79.93643951416016,
+          "y": 16.835256576538086,
+          "z": 19.48974609375
+        },
+        "min_corner": {
+          "x": 40.22892761230469,
+          "y": -2.3740234375,
+          "z": 5.7220458984375e-06
+        }
+      },
+      "canonical_model_hash": "0a39befd72be0acd8f6208a6f3f1201ce3625e6a7e4a6d37461643ee",
+      "has_supports": false,
+      "id": "0fa4b0bb-96e0-4e9d-a893-c5a2fbf6100f",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_bishop",
+      "orientation": {
+        "x": 1.7625139951705933,
+        "y": -90,
+        "z": 180
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_bishop.obj",
+      "position": {
+        "x": 79.34610748291016,
+        "y": 16.835256576538086,
+        "z": 19.48974609375
+      },
+      "raw_mesh_hash": "2efa6baf75ef84d7b15f824ad78781989b6da4dd189a63ddcf6a649b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 26.633499145507812,
+          "y": 73.64399719238281,
+          "z": 21.034156799316406
+        },
+        "min_corner": {
+          "x": -7.985500335693359,
+          "y": 52.74799346923828,
+          "z": 0.4555807113647461
+        }
+      },
+      "canonical_model_hash": "97c78a2d8f59ad609971ca1b39c02957c2123c0c70ea42500c5dd8c0",
+      "has_supports": false,
+      "id": "7333af49-0e47-41eb-8dbc-8335fabc2d51",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_knight",
+      "orientation": {
+        "x": 8.537736903235782e-06,
+        "y": -90,
+        "z": -110.00061798095703
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_knight.obj",
+      "position": {
+        "x": 26.633499145507812,
+        "y": 76.53311920166016,
+        "z": 4.649658203125
+      },
+      "raw_mesh_hash": "05745b27444db1d30a83eaebce7f4edbfd1a2b5b25d3c92903d60f33",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 60.804283142089844,
+          "y": -45.903717041015625,
+          "z": 27.126224517822266
+        },
+        "min_corner": {
+          "x": 44.867713928222656,
+          "y": -61.84028625488281,
+          "z": 0.363525390625
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "7afd1d9d-81b1-4bd4-bbb2-832a32771b20",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": 1.505922341493715e-06,
+        "y": -8.049321422731737e-07,
+        "z": 123.75000762939453
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 64.10485076904297,
+        "y": -56.1135139465332,
+        "z": 0.363525390625
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -26.088207244873047,
+          "y": -53.02420425415039,
+          "z": 31.10982894897461
+        },
+        "min_corner": {
+          "x": -46.431793212890625,
+          "y": -73.36779022216797,
+          "z": 0.3799285888671875
+        }
+      },
+      "canonical_model_hash": "82e897212c437a36d366b2d1ae0d1e227e4dcf354ff86b23df25fdd1",
+      "has_supports": false,
+      "id": "1329d0ac-4a22-4606-aa13-63243aa52304",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_rook",
+      "orientation": {
+        "x": -3.1551362553727813e-06,
+        "y": 1.3069002307020128e-06,
+        "z": 135
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_rook.obj",
+      "position": {
+        "x": -21.695581436157227,
+        "y": -63.19599914550781,
+        "z": 0.3799285888671875
+      },
+      "raw_mesh_hash": "33b410bf1cdb85e9f0de54f2d2d3b6528b76c7822a3ee97855e9927c",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 3.143329620361328,
+          "y": 40.10545349121094,
+          "z": 33.71316146850586
+        },
+        "min_corner": {
+          "x": -23.854402542114258,
+          "y": 24.155780792236328,
+          "z": 17.77659034729004
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "5c31b274-596d-4680-aa1b-8edeb536943f",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -1.783491611480713,
+        "y": 90,
+        "z": -101.25000762939453
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -23.903730392456055,
+        "y": 41.66884994506836,
+        "z": 32.12816619873047
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 81.7573471069336,
+          "y": -8.60771656036377,
+          "z": 34.71316146850586
+        },
+        "min_corner": {
+          "x": 54.99464797973633,
+          "y": -24.54428482055664,
+          "z": 18.776592254638672
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "24a57ed8-ea1b-4c22-8062-6cbeab9d1cb8",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": 0,
+        "y": -90,
+        "z": -146.25
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 81.7573471069336,
+        "y": -5.307147979736328,
+        "z": 28.98638916015625
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 81.87039947509766,
+          "y": 38.01228332519531,
+          "z": 36.71970748901367
+        },
+        "min_corner": {
+          "x": 54.87267303466797,
+          "y": 22.075714111328125,
+          "z": 20.770034790039062
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "5669a9ae-d5ae-4ab7-b49e-46f89e49588d",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": 3.841981651930837e-06,
+        "y": -88.21651458740234,
+        "z": 168.75
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 81.91973114013672,
+        "y": 36.42729187011719,
+        "z": 38.283103942871094
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -37.38165283203125,
+          "y": -30.747955322265625,
+          "z": 25.091224670410156
+        },
+        "min_corner": {
+          "x": -62.07434844970703,
+          "y": -81.14004516601562,
+          "z": 0.3985328674316406
+        }
+      },
+      "canonical_model_hash": "4783d2497064dda8d8a434a4ff09b995ab9bf9629ec12cd40bb48145",
+      "has_supports": false,
+      "id": "dde05b21-c1c0-4de6-8e11-d3c53c94152d",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_king",
+      "orientation": {
+        "x": -90,
+        "y": 225.00001525878906,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_king.obj",
+      "position": {
+        "x": -49.72800064086914,
+        "y": -81.14004516601562,
+        "z": -4.933135986328125
+      },
+      "raw_mesh_hash": "3a57bb8b8026f2ebafa4af6104d09f10a4bc587b6d735377f44bc9af",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -29.30654525756836,
+          "y": 39.40332794189453,
+          "z": 30.713163375854492
+        },
+        "min_corner": {
+          "x": -45.25621795654297,
+          "y": 12.405597686767578,
+          "z": 14.776594161987305
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "e9c8fb34-784b-4b59-a457-15a03072ccd6",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -88.21644592285156,
+        "y": 89.99955749511719,
+        "z": 78.75035095214844
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -27.743148803710938,
+        "y": 12.356269836425781,
+        "z": 16.361587524414062
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -25.868499755859375,
+          "y": 32.388832092285156,
+          "z": 19.4897403717041
+        },
+        "min_corner": {
+          "x": -65.29949951171875,
+          "y": 13.195171356201172,
+          "z": 0
+        }
+      },
+      "canonical_model_hash": "0a39befd72be0acd8f6208a6f3f1201ce3625e6a7e4a6d37461643ee",
+      "has_supports": false,
+      "id": "8349bc6f-300b-4ccb-b78a-32b9a9022b5f",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_bishop",
+      "orientation": {
+        "x": 0,
+        "y": 90,
+        "z": 180
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_bishop.obj",
+      "position": {
+        "x": -65.29949951171875,
+        "y": 32.388832092285156,
+        "z": 0
+      },
+      "raw_mesh_hash": "2efa6baf75ef84d7b15f824ad78781989b6da4dd189a63ddcf6a649b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -45.670654296875,
+          "y": 38.01228332519531,
+          "z": 35.71316146850586
+        },
+        "min_corner": {
+          "x": -72.433349609375,
+          "y": 22.075714111328125,
+          "z": 19.776592254638672
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "0b6deeba-46eb-4d3a-a130-ea0f101f7fc1",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": 0,
+        "y": -90,
+        "z": -146.25
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -45.670654296875,
+        "y": 41.31285095214844,
+        "z": 29.98638916015625
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 21.4362850189209,
+          "y": 24.7773494720459,
+          "z": 33.71315383911133
+        },
+        "min_corner": {
+          "x": 5.499715805053711,
+          "y": -1.985349416732788,
+          "z": 17.776586532592773
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "2e67f74a-310d-463f-92aa-dafab16e89a0",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -90,
+        "y": -56.25,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 2.199147939682007,
+        "y": -1.985349416732788,
+        "z": 23.50335693359375
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 80.45777893066406,
+          "y": -26.84510040283203,
+          "z": 24.826650619506836
+        },
+        "min_corner": {
+          "x": 56.294219970703125,
+          "y": -74.68289947509766,
+          "z": 0.6630945205688477
+        }
+      },
+      "canonical_model_hash": "b49a7279d9565e05047b43338879210834336674a58542d9b631cafc",
+      "has_supports": false,
+      "id": "10af49bb-587c-49d7-a2ab-13c74ddfbd0f",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_queen",
+      "orientation": {
+        "x": 90,
+        "y": 247.5,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_queen.obj",
+      "position": {
+        "x": 84.29777526855469,
+        "y": -26.84510040283203,
+        "z": 6.1498565673828125
+      },
+      "raw_mesh_hash": "dc7588e30850a754d5d01d7ec73bc887517e6c067e43508d8d667bd8",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 81.65579223632812,
+          "y": 72.33179473876953,
+          "z": 31.109825134277344
+        },
+        "min_corner": {
+          "x": 61.31220626831055,
+          "y": 51.98820495605469,
+          "z": 0.3799247741699219
+        }
+      },
+      "canonical_model_hash": "82e897212c437a36d366b2d1ae0d1e227e4dcf354ff86b23df25fdd1",
+      "has_supports": false,
+      "id": "9ff37443-e84d-4f6c-a7bb-58d9750ccf06",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_rook",
+      "orientation": {
+        "x": -5.003371370548848e-06,
+        "y": 180,
+        "z": 45.000003814697266
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_rook.obj",
+      "position": {
+        "x": 71.48400115966797,
+        "y": 47.5955810546875,
+        "z": 31.109825134277344
+      },
+      "raw_mesh_hash": "33b410bf1cdb85e9f0de54f2d2d3b6528b76c7822a3ee97855e9927c",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 36.976280212402344,
+          "y": 25.926401138305664,
+          "z": 35.71970748901367
+        },
+        "min_corner": {
+          "x": 21.03971290588379,
+          "y": -1.071329116821289,
+          "z": 19.77003288269043
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "1c2e0b87-e22f-4f16-82eb-f6c4fa5473b0",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": 88.21644592285156,
+        "y": 5.4864616686245427e-05,
+        "z": -101.2500228881836
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 22.624706268310547,
+        "y": 25.975730895996094,
+        "z": 37.283103942871094
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 19.719329833984375,
+          "y": -10.658546447753906,
+          "z": 34.71316146850586
+        },
+        "min_corner": {
+          "x": -7.278402328491211,
+          "y": -26.608219146728516,
+          "z": 18.77659034729004
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "56824320-5673-47d9-895b-8b1cd60ec70d",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -1.783491611480713,
+        "y": 90,
+        "z": -101.25000762939453
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -7.327731132507324,
+        "y": -9.095149993896484,
+        "z": 33.12816619873047
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -7.338650703430176,
+          "y": 75.30828857421875,
+          "z": 36.71315002441406
+        },
+        "min_corner": {
+          "x": -34.101348876953125,
+          "y": 59.37171936035156,
+          "z": 20.776580810546875
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "2265a98b-9e74-4c99-9db3-1f65014bde02",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": 0,
+        "y": -90,
+        "z": -56.249996185302734
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -7.338650703430176,
+        "y": 69.5815200805664,
+        "z": 17.47601318359375
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -8.25267219543457,
+          "y": -35.54371643066406,
+          "z": 33.71970748901367
+        },
+        "min_corner": {
+          "x": -35.250404357910156,
+          "y": -51.48028564453125,
+          "z": 17.770034790039062
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "14e209c7-c9d4-4ef6-8137-fb446e9771cb",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -1.2806605127479997e-06,
+        "y": 88.21649169921875,
+        "z": -11.250008583068848
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -35.29973220825195,
+        "y": -49.895294189453125,
+        "z": 35.283103942871094
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -6.180669784545898,
+          "y": 58.73228454589844,
+          "z": 34.71970748901367
+        },
+        "min_corner": {
+          "x": -33.178401947021484,
+          "y": 42.79571533203125,
+          "z": 18.770034790039062
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "8960023b-a4fc-4488-b1ba-294903079835",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -1.2806605127479997e-06,
+        "y": 88.21649169921875,
+        "z": -11.250008583068848
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -33.22772979736328,
+        "y": 44.380706787109375,
+        "z": 36.283103942871094
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -9.409651756286621,
+          "y": -30.747955322265625,
+          "z": 25.09122085571289
+        },
+        "min_corner": {
+          "x": -34.10234451293945,
+          "y": -81.14004516601562,
+          "z": 0.3985271453857422
+        }
+      },
+      "canonical_model_hash": "4783d2497064dda8d8a434a4ff09b995ab9bf9629ec12cd40bb48145",
+      "has_supports": false,
+      "id": "04e16228-af6d-4e73-9875-a196d61ae9b3",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_king",
+      "orientation": {
+        "x": -90,
+        "y": 44.999996185302734,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_king.obj",
+      "position": {
+        "x": -21.756000518798828,
+        "y": -81.14004516601562,
+        "z": 30.422889709472656
+      },
+      "raw_mesh_hash": "3a57bb8b8026f2ebafa4af6104d09f10a4bc587b6d735377f44bc9af",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 75.663330078125,
+          "y": 26.616283416748047,
+          "z": 29.719707489013672
+        },
+        "min_corner": {
+          "x": 48.66559600830078,
+          "y": 10.67971420288086,
+          "z": 13.770034790039062
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "31693eb5-271d-4ded-a209-9fceb2f8b0ee",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -1.2806605127479997e-06,
+        "y": 88.21649169921875,
+        "z": -11.250008583068848
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 48.616268157958984,
+        "y": 12.264707565307617,
+        "z": 31.283103942871094
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 36.98167037963867,
+          "y": 19.958209991455078,
+          "z": 24.827184677124023
+        },
+        "min_corner": {
+          "x": 12.79859733581543,
+          "y": -28.232669830322266,
+          "z": 0.6625652313232422
+        }
+      },
+      "canonical_model_hash": "b49a7279d9565e05047b43338879210834336674a58542d9b631cafc",
+      "has_supports": false,
+      "id": "ab76cdba-d50f-454f-b4f3-697d03faf618",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_queen",
+      "orientation": {
+        "x": -88.22260284423828,
+        "y": 88.19648742675781,
+        "z": -20.69561195373535
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_queen.obj",
+      "position": {
+        "x": 31.466415405273438,
+        "y": -28.07657241821289,
+        "z": 28.66595458984375
+      },
+      "raw_mesh_hash": "dc7588e30850a754d5d01d7ec73bc887517e6c067e43508d8d667bd8",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 36.17334747314453,
+          "y": -34.50771713256836,
+          "z": 33.71315002441406
+        },
+        "min_corner": {
+          "x": 9.410650253295898,
+          "y": -50.44428634643555,
+          "z": 17.776580810546875
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "10cbfe17-be3a-4b71-a31e-50dc7bd4f7c3",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": 6.830189249740215e-06,
+        "y": 90,
+        "z": 123.75000762939453
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 9.410650253295898,
+        "y": -44.71751403808594,
+        "z": 14.47601318359375
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -56.02965545654297,
+          "y": -30.747955322265625,
+          "z": 25.09122085571289
+        },
+        "min_corner": {
+          "x": -80.72234344482422,
+          "y": -81.14004516601562,
+          "z": 0.398529052734375
+        }
+      },
+      "canonical_model_hash": "4783d2497064dda8d8a434a4ff09b995ab9bf9629ec12cd40bb48145",
+      "has_supports": false,
+      "id": "58e4ae4f-c19c-4b7a-89e4-886b98fa4b15",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_king",
+      "orientation": {
+        "x": 90,
+        "y": 135,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_king.obj",
+      "position": {
+        "x": -68.3759994506836,
+        "y": -30.747955322265625,
+        "z": 30.422889709472656
+      },
+      "raw_mesh_hash": "3a57bb8b8026f2ebafa4af6104d09f10a4bc587b6d735377f44bc9af",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 11.076286315917969,
+          "y": 68.28935241699219,
+          "z": 33.71315002441406
+        },
+        "min_corner": {
+          "x": -4.860283374786377,
+          "y": 41.52665328979492,
+          "z": 17.776582717895508
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "d185a9ad-14a7-4cf8-abdb-a47afeaa83e9",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -90,
+        "y": 213.75,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 5.349513530731201,
+        "y": 41.52665328979492,
+        "z": 14.47601318359375
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -61.0359992980957,
+          "y": 67.03750610351562,
+          "z": 21.034156799316406
+        },
+        "min_corner": {
+          "x": -81.93199920654297,
+          "y": 32.41850662231445,
+          "z": 0.4555816650390625
+        }
+      },
+      "canonical_model_hash": "97c78a2d8f59ad609971ca1b39c02957c2123c0c70ea42500c5dd8c0",
+      "has_supports": false,
+      "id": "0bf4909a-3f85-4faf-a782-32db4114c4bd",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_knight",
+      "orientation": {
+        "x": 90,
+        "y": 20.000621795654297,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_knight.obj",
+      "position": {
+        "x": -84.82112121582031,
+        "y": 67.03750610351562,
+        "z": 4.649658203125
+      },
+      "raw_mesh_hash": "05745b27444db1d30a83eaebce7f4edbfd1a2b5b25d3c92903d60f33",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 46.533348083496094,
+          "y": 81.52428436279297,
+          "z": 35.71316146850586
+        },
+        "min_corner": {
+          "x": 19.77065086364746,
+          "y": 65.58771514892578,
+          "z": 19.776592254638672
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "cc7fd0d5-2991-4e64-b7c4-00b3cbfe83e0",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": 0,
+        "y": 90,
+        "z": 33.75000762939453
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 19.77065086364746,
+        "y": 62.287147521972656,
+        "z": 29.98638916015625
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 50.7904052734375,
+          "y": -10.65854549407959,
+          "z": 35.713157653808594
+        },
+        "min_corner": {
+          "x": 23.79267120361328,
+          "y": -26.608219146728516,
+          "z": 19.776588439941406
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "d0dcf1a6-7c5e-494b-9cad-439502fb6ffc",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -1.7835001945495605,
+        "y": -90.00001525878906,
+        "z": -101.25000762939453
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 50.8397331237793,
+        "y": -9.095149040222168,
+        "z": 21.36157989501953
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 63.912288665771484,
+          "y": 81.87039947509766,
+          "z": 29.71970558166504
+        },
+        "min_corner": {
+          "x": 47.97571563720703,
+          "y": 54.87267303466797,
+          "z": 13.770031929016113
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "8d75f2e4-396c-473a-a179-14ec1cb00eb1",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": 88.21665954589844,
+        "y": -179.99989318847656,
+        "z": -101.25009155273438
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 62.327293395996094,
+        "y": 81.91973114013672,
+        "z": 12.206634521484375
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -24.025699615478516,
+          "y": 75.5459976196289,
+          "z": 21.194229125976562
+        },
+        "min_corner": {
+          "x": -58.869529724121094,
+          "y": 54.9514045715332,
+          "z": 0.29551470279693604
+        }
+      },
+      "canonical_model_hash": "97c78a2d8f59ad609971ca1b39c02957c2123c0c70ea42500c5dd8c0",
+      "has_supports": false,
+      "id": "c82b0ab2-923a-4fc5-9f21-516ef583e384",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_knight",
+      "orientation": {
+        "x": 1.8184674978256226,
+        "y": -90.19583892822266,
+        "z": -4.16424381910474e-06
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_knight.obj",
+      "position": {
+        "x": -23.996191024780273,
+        "y": 54.977760314941406,
+        "z": 0.299468994140625
+      },
+      "raw_mesh_hash": "05745b27444db1d30a83eaebce7f4edbfd1a2b5b25d3c92903d60f33",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 76.58200073242188,
+          "y": 51.602298736572266,
+          "z": 21.194231033325195
+        },
+        "min_corner": {
+          "x": 55.987403869628906,
+          "y": 16.758468627929688,
+          "z": 0.2955150604248047
+        }
+      },
+      "canonical_model_hash": "97c78a2d8f59ad609971ca1b39c02957c2123c0c70ea42500c5dd8c0",
+      "has_supports": false,
+      "id": "9474af19-279d-44ce-ad0a-c53fe84ae205",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_knight",
+      "orientation": {
+        "x": 88.17115020751953,
+        "y": -83.85553741455078,
+        "z": -173.8521728515625
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_knight.obj",
+      "position": {
+        "x": 56.01375961303711,
+        "y": 51.63180923461914,
+        "z": 21.190277099609375
+      },
+      "raw_mesh_hash": "05745b27444db1d30a83eaebce7f4edbfd1a2b5b25d3c92903d60f33",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -26.5151309967041,
+          "y": 1.200441837310791,
+          "z": 19.349517822265625
+        },
+        "min_corner": {
+          "x": -46.0048713684082,
+          "y": -38.50707244873047,
+          "z": 0.14023780822753906
+        }
+      },
+      "canonical_model_hash": "0a39befd72be0acd8f6208a6f3f1201ce3625e6a7e4a6d37461643ee",
+      "has_supports": false,
+      "id": "8c570be6-487a-4369-825a-b2d234a3e33b",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_bishop",
+      "orientation": {
+        "x": 88.23751831054688,
+        "y": -179.99981689453125,
+        "z": 0.00018697699124459177
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_bishop.obj",
+      "position": {
+        "x": -26.5151309967041,
+        "y": 0.6101068258285522,
+        "z": 19.349517822265625
+      },
+      "raw_mesh_hash": "2efa6baf75ef84d7b15f824ad78781989b6da4dd189a63ddcf6a649b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 30.993349075317383,
+          "y": -55.22771453857422,
+          "z": 31.71316146850586
+        },
+        "min_corner": {
+          "x": 4.230649948120117,
+          "y": -71.1642837524414,
+          "z": 15.776592254638672
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "7c9ae689-9e05-4ca6-9230-ac0616267b38",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": 0,
+        "y": -90,
+        "z": -146.25
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 30.993349075317383,
+        "y": -51.927146911621094,
+        "z": 25.98638916015625
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 9.238346099853516,
+          "y": -30.747955322265625,
+          "z": 25.091224670410156
+        },
+        "min_corner": {
+          "x": -15.454345703125,
+          "y": -81.14004516601562,
+          "z": 0.3985328674316406
+        }
+      },
+      "canonical_model_hash": "4783d2497064dda8d8a434a4ff09b995ab9bf9629ec12cd40bb48145",
+      "has_supports": false,
+      "id": "3610e590-1556-4c9c-bbff-08c54251f7fc",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_king",
+      "orientation": {
+        "x": 90,
+        "y": -45.00000762939453,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_king.obj",
+      "position": {
+        "x": -3.1080000400543213,
+        "y": -30.747955322265625,
+        "z": -4.933135986328125
+      },
+      "raw_mesh_hash": "3a57bb8b8026f2ebafa4af6104d09f10a4bc587b6d735377f44bc9af",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 31.765775680541992,
+          "y": -33.06110382080078,
+          "z": 24.826648712158203
+        },
+        "min_corner": {
+          "x": 7.602221488952637,
+          "y": -80.8989028930664,
+          "z": 0.6630935668945312
+        }
+      },
+      "canonical_model_hash": "b49a7279d9565e05047b43338879210834336674a58542d9b631cafc",
+      "has_supports": false,
+      "id": "00e759ba-5cf5-40d7-a2f0-d05c92c1ae8b",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_queen",
+      "orientation": {
+        "x": -90,
+        "y": 22.5,
+        "z": 0
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_queen.obj",
+      "position": {
+        "x": 13.088983535766602,
+        "y": -80.8989028930664,
+        "z": 28.666648864746094
+      },
+      "raw_mesh_hash": "dc7588e30850a754d5d01d7ec73bc887517e6c067e43508d8d667bd8",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 78.76239776611328,
+          "y": -58.335716247558594,
+          "z": 33.719703674316406
+        },
+        "min_corner": {
+          "x": 51.764671325683594,
+          "y": -74.27228546142578,
+          "z": 17.770030975341797
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "59e38a12-fe3c-4688-8308-b93a22465d20",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -5.976415650366107e-06,
+        "y": -91.78351593017578,
+        "z": -11.250003814697266
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": 78.81172943115234,
+        "y": -72.68729400634766,
+        "z": 16.206634521484375
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 14.201499938964844,
+          "y": 59.14000701904297,
+          "z": 21.034156799316406
+        },
+        "min_corner": {
+          "x": -20.417499542236328,
+          "y": 38.24399948120117,
+          "z": 0.4555807113647461
+        }
+      },
+      "canonical_model_hash": "97c78a2d8f59ad609971ca1b39c02957c2123c0c70ea42500c5dd8c0",
+      "has_supports": false,
+      "id": "c4ce2e69-8228-4f28-af69-ca9e30f446c4",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_knight",
+      "orientation": {
+        "x": 5.122642050991999e-06,
+        "y": 90.00000762939453,
+        "z": 69.99939727783203
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_knight.obj",
+      "position": {
+        "x": -20.417499542236328,
+        "y": 35.354881286621094,
+        "z": 4.649658203125
+      },
+      "raw_mesh_hash": "05745b27444db1d30a83eaebce7f4edbfd1a2b5b25d3c92903d60f33",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -50.728675842285156,
+          "y": 25.580284118652344,
+          "z": 31.719707489013672
+        },
+        "min_corner": {
+          "x": -77.72640228271484,
+          "y": 9.643714904785156,
+          "z": 15.770034790039062
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "8d049273-8e35-4d8f-bbac-7a52cad56731",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -1.2806605127479997e-06,
+        "y": 88.21649169921875,
+        "z": -11.250008583068848
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -77.7757339477539,
+        "y": 11.228708267211914,
+        "z": 33.283103942871094
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 65.08553314208984,
+          "y": 78.69259643554688,
+          "z": 21.194229125976562
+        },
+        "min_corner": {
+          "x": 30.241701126098633,
+          "y": 58.09800720214844,
+          "z": 0.2955142557621002
+        }
+      },
+      "canonical_model_hash": "97c78a2d8f59ad609971ca1b39c02957c2123c0c70ea42500c5dd8c0",
+      "has_supports": false,
+      "id": "66ec273b-faf5-485c-9524-0f08bea6f58b",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_knight",
+      "orientation": {
+        "x": -1.8184632062911987,
+        "y": 90.19583892822266,
+        "z": 180
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_knight.obj",
+      "position": {
+        "x": 30.212190628051758,
+        "y": 78.66624450683594,
+        "z": 0.299468994140625
+      },
+      "raw_mesh_hash": "05745b27444db1d30a83eaebce7f4edbfd1a2b5b25d3c92903d60f33",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -24.130504608154297,
+          "y": 52.765289306640625,
+          "z": 21.192874908447266
+        },
+        "min_corner": {
+          "x": -58.74950408935547,
+          "y": 32.18671417236328,
+          "z": 0.2968711853027344
+        }
+      },
+      "canonical_model_hash": "97c78a2d8f59ad609971ca1b39c02957c2123c0c70ea42500c5dd8c0",
+      "has_supports": false,
+      "id": "e09483e6-8aa7-4386-a9c2-7b1e133d3e93",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_knight",
+      "orientation": {
+        "x": 8.537736562175269e-07,
+        "y": 90,
+        "z": -20.000619888305664
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_knight.obj",
+      "position": {
+        "x": -58.74950408935547,
+        "y": 36.38079071044922,
+        "z": 24.081993103027344
+      },
+      "raw_mesh_hash": "05745b27444db1d30a83eaebce7f4edbfd1a2b5b25d3c92903d60f33",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -39.34159851074219,
+          "y": -34.48654556274414,
+          "z": 34.713157653808594
+        },
+        "min_corner": {
+          "x": -66.3393325805664,
+          "y": -50.43621826171875,
+          "z": 18.776588439941406
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "a62f2fad-6de3-46aa-afbc-470f74da27ab",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -1.7835001945495605,
+        "y": -90.00001525878906,
+        "z": -101.25000762939453
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -39.29227066040039,
+        "y": -32.92314910888672,
+        "z": 20.36157989501953
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 73.5875015258789,
+          "y": -2.8351707458496094,
+          "z": 19.4897403717041
+        },
+        "min_corner": {
+          "x": 34.15650177001953,
+          "y": -22.028831481933594,
+          "z": 0
+        }
+      },
+      "canonical_model_hash": "0a39befd72be0acd8f6208a6f3f1201ce3625e6a7e4a6d37461643ee",
+      "has_supports": false,
+      "id": "7ec173f6-b5c4-489d-9294-45061c271bc8",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_bishop",
+      "orientation": {
+        "x": -8.537744520253909e-07,
+        "y": -90.00000762939453,
+        "z": -8.80557308846619e-06
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_bishop.obj",
+      "position": {
+        "x": 73.5875015258789,
+        "y": -22.028831481933594,
+        "z": 0
+      },
+      "raw_mesh_hash": "2efa6baf75ef84d7b15f824ad78781989b6da4dd189a63ddcf6a649b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -0.32778167724609375,
+          "y": -52.80959701538086,
+          "z": 35.713157653808594
+        },
+        "min_corner": {
+          "x": -16.277454376220703,
+          "y": -79.80732727050781,
+          "z": 19.776586532592773
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "a0e34009-a43b-40aa-94d6-26ec78ffd1a7",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": 88.21644592285156,
+        "y": -89.99945068359375,
+        "z": -101.24954223632812
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -17.840850830078125,
+        "y": -52.76026916503906,
+        "z": 21.36157989501953
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -12.620563507080078,
+          "y": 4.235494613647461,
+          "z": 33.92472457885742
+        },
+        "min_corner": {
+          "x": -32.9676399230957,
+          "y": -27.023412704467773,
+          "z": 13.565025329589844
+        }
+      },
+      "canonical_model_hash": "82e897212c437a36d366b2d1ae0d1e227e4dcf354ff86b23df25fdd1",
+      "has_supports": false,
+      "id": "bb6d11bb-b350-40f2-820c-9e1add10d991",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_rook",
+      "orientation": {
+        "x": -88.1679458618164,
+        "y": -7.014123916625977,
+        "z": -37.98247146606445
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_rook.obj",
+      "position": {
+        "x": -37.356788635253906,
+        "y": -26.75123405456543,
+        "z": 23.73169708251953
+      },
+      "raw_mesh_hash": "33b410bf1cdb85e9f0de54f2d2d3b6528b76c7822a3ee97855e9927c",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -64.53054809570312,
+          "y": 7.287326812744141,
+          "z": 34.713157653808594
+        },
+        "min_corner": {
+          "x": -80.480224609375,
+          "y": -19.710403442382812,
+          "z": 18.776586532592773
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "1729fe66-fa65-41b0-bfba-86f6889ddc21",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -88.21644592285156,
+        "y": 89.99955749511719,
+        "z": 78.75035095214844
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -62.9671516418457,
+        "y": -19.75973129272461,
+        "z": 20.36157989501953
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": 6.25132942199707,
+          "y": 81.52428436279297,
+          "z": 22.719707489013672
+        },
+        "min_corner": {
+          "x": -20.746400833129883,
+          "y": 65.58771514892578,
+          "z": 6.7700347900390625
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "85da9c7a-3259-471d-8aae-d778e3d6ec5c",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -1.2806605127479997e-06,
+        "y": 88.21649169921875,
+        "z": -11.250008583068848
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -20.795730590820312,
+        "y": 67.1727066040039,
+        "z": 24.283103942871094
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -48.66559600830078,
+          "y": -58.343780517578125,
+          "z": 37.713157653808594
+        },
+        "min_corner": {
+          "x": -75.663330078125,
+          "y": -74.29345703125,
+          "z": 21.776588439941406
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "59d51066-9c1b-409d-8a7a-e5933e931a0e",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": 1.7834985256195068,
+        "y": -90,
+        "z": 78.75000762939453
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -48.616268157958984,
+        "y": -75.85684967041016,
+        "z": 36.12816619873047
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    },
+    {
+      "bounding_box": {
+        "max_corner": {
+          "x": -65.59577941894531,
+          "y": 67.37532806396484,
+          "z": 37.71316146850586
+        },
+        "min_corner": {
+          "x": -81.54544830322266,
+          "y": 40.37759780883789,
+          "z": 21.77659034729004
+        }
+      },
+      "canonical_model_hash": "5e5db3f44fe860b6e86492b28ab30aabdd4e9e324f80e2609e61c7d3",
+      "has_supports": false,
+      "id": "770052ee-40b2-4a44-9c25-092be0866b70",
+      "in_bounds": true,
+      "is_cage": false,
+      "is_group": false,
+      "lock": "FREE",
+      "name": "classic_pawn",
+      "orientation": {
+        "x": -88.21665954589844,
+        "y": -90.0002212524414,
+        "z": 78.75022888183594
+      },
+      "original_file": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\items\\Lamas-Fernandez, C. et al. 2022\\Chess\\classic_pawn.obj",
+      "position": {
+        "x": -83.10884857177734,
+        "y": 40.328269958496094,
+        "z": 36.12816619873047
+      },
+      "raw_mesh_hash": "d847e9502d5a31c0d2b3aa6c731f78b7bf4efee20a1d11c8e41c137b",
+      "scale": 1,
+      "units": "MILLIMETERS",
+      "visible": true
+    }
+  ],
+  "scene_settings": {
+    "layer_thickness_mm": "0.11",
+    "machine_type": "PILK-1-0",
+    "material_code": "FLP12G01",
+    "print_setting": "DEFAULT"
+  }
+}

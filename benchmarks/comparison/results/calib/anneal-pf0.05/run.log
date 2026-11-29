@@ -1,0 +1,5 @@
+2026-11-28T17:34:40+01:00 start packer jobs=3 lanes=['4'] budget=300.0
+2026-11-28T17:39:41+01:00 lane=4 packer STOYAN_2004_EX4 seed=7 exit=0 wall=300.813s
+2026-11-28T17:44:42+01:00 lane=4 packer LIU_2015_EX1 seed=7 exit=0 wall=301.093s
+2026-11-28T17:49:42+01:00 lane=4 packer EGEBLAD_2009_MERGED3 seed=7 exit=0 wall=299.781s
+2026-11-28T17:49:42+01:00 done packer

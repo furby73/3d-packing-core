@@ -1,0 +1,15 @@
+2026-11-28T22:41:13+01:00 start packer jobs=3 lanes=['14'] budget=600.0
+2026-11-28T22:41:16+01:00 start packer jobs=3 lanes=['14'] budget=600.0
+2026-11-28T22:41:27+01:00 start packer jobs=3 lanes=['14'] budget=600.0
+2026-11-28T22:51:13+01:00 lane=14 packer LAMAS_2022_ENGINE seed=2 exit=0 wall=600.594s
+2026-11-28T22:51:15+01:00 lane=14 packer LAMAS_2022_ENGINE seed=2 exit=0 wall=598.844s
+2026-11-28T22:51:24+01:00 lane=14 packer LAMAS_2022_ENGINE seed=2 exit=0 wall=597.282s
+2026-11-28T23:01:05+01:00 lane=14 packer LAMAS_2022_ENGINE seed=0 exit=0 wall=591.5s
+2026-11-28T23:01:09+01:00 lane=14 packer LAMAS_2022_ENGINE seed=0 exit=0 wall=593.219s
+2026-11-28T23:01:14+01:00 lane=14 packer LAMAS_2022_ENGINE seed=0 exit=0 wall=589.5s
+2026-11-28T23:10:58+01:00 lane=14 packer LAMAS_2022_ENGINE seed=1 exit=0 wall=592.797s
+2026-11-28T23:10:58+01:00 done packer
+2026-11-28T23:11:15+01:00 lane=14 packer LAMAS_2022_ENGINE seed=1 exit=0 wall=606.797s
+2026-11-28T23:11:15+01:00 done packer
+2026-11-28T23:11:20+01:00 lane=14 packer LAMAS_2022_ENGINE seed=1 exit=0 wall=605.594s
+2026-11-28T23:11:20+01:00 done packer

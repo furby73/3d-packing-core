@@ -1,0 +1,31 @@
+{
+  "solver": "preform",
+  "instance": "FUSE_CHESS_2SETS",
+  "seed": 2,
+  "budget_s": 0.0,
+  "workers": 4,
+  "extra": [
+    "--spacing",
+    "0"
+  ],
+  "gap_rel": null,
+  "lane": "host",
+  "command": [
+    "D:\\3d-packing-core\\benchmarks\\comparison\\.venv\\Scripts\\python.exe",
+    "D:\\3d-packing-core\\benchmarks\\comparison\\harness\\preform_run.py",
+    "--instance",
+    "print/FUSE_CHESS_2SETS.json",
+    "--machine",
+    "Fuse 1",
+    "--seed",
+    "2",
+    "--out",
+    "D:\\3d-packing-core\\benchmarks\\comparison\\results\\print-gap0\\preform\\FUSE_CHESS_2SETS\\seed2",
+    "--spacing",
+    "0"
+  ],
+  "started": "2026-11-28T18:03:08+01:00",
+  "wall_s": 93.922,
+  "finished": "2026-11-28T18:04:42+01:00",
+  "exit": 0
+}

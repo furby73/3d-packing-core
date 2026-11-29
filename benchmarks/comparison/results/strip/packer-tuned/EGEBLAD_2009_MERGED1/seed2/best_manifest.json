@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "width": 14.999485015869141, "height": 17.097164870372445, "length": 14.999485015869141, "gap": 0.00014999485015869141,
+  "bin_count": 1,
+  "algorithm": "anneal",
+  "baseline_bin_count": 2,
+  "baseline_timed_out": false,
+  "baseline_seconds": 0.743773358,
+  "iterations": 76526, "restarts": 10,
+  "search_seconds": 15.439484449, "preparation_seconds": 0.00023254600000000001,
+  "used_fallback": false,
+  "attempted_bin_counts": [1],
+  "bins": [
+    {"id": 0, "display_offset": [0, 0, 0], "obj": null}
+  ],
+  "placements": [
+    {"input_index": 0, "input": "/data/items/Egeblad et al. 2009/Merged/Block1.obj", "bin": 0, "matrix": [-1, -1.2246467991473532e-16, 0, 4.0000000000000009, 7.498798913309288e-33, -6.123233995736766e-17, -1, 10.70094176371175, 1.2246467991473532e-16, -1, 6.123233995736766e-17, 8.644262998688756]},
+    {"input_index": 1, "input": "/data/items/Egeblad et al. 2009/Merged/Part2.obj", "bin": 0, "matrix": [-1.8369701987210297e-16, 0, -1, 14.836607232836625, 0, 1, 0, 0, 1, 0, -1.8369701987210297e-16, 8.6471624543766623]},
+    {"input_index": 2, "input": "/data/items/Egeblad et al. 2009/Merged/Part3.obj", "bin": 0, "matrix": [1, -0, 0, 4.0001499948501591, 0, 1, -0, 8.537953021018982, 0, 0, 1, 0]},
+    {"input_index": 3, "input": "/data/items/Egeblad et al. 2009/Merged/Part4.obj", "bin": 0, "matrix": [1, -0, 0, 8.4934400158691403, 0, 1, -0, 1.5241922108172226, 0, 0, 1, 0.56434825177762349]},
+    {"input_index": 4, "input": "/data/items/Egeblad et al. 2009/Merged/Part5.obj", "bin": 0, "matrix": [-6.123233995736766e-17, 1, 1.2246467991473532e-16, 9.7683630210189829, 6.1232339957367673e-17, -1.2246467991473532e-16, 1, 13.245315289802599, 1, 6.1232339957367673e-17, -6.123233995736766e-17, 1.6179420071366173]},
+    {"input_index": 5, "input": "/data/items/Egeblad et al. 2009/Merged/Part6.obj", "bin": 0, "matrix": [3.749399456654644e-33, -6.123233995736766e-17, 1, 4.9994850158691406, 1, 6.123233995736766e-17, -0, 0, -6.123233995736766e-17, 1, 6.123233995736766e-17, 1.1102230246251565e-16]},
+    {"input_index": 6, "input": "/data/items/Egeblad et al. 2009/Merged/Stick2.obj", "bin": 0, "matrix": [-1.8369701987210297e-16, 0, -1, 1.581420205762855, 0, 1, 0, 12.332038411039687, 1, 0, -1.8369701987210297e-16, 0]},
+    {"input_index": 7, "input": "/data/items/Egeblad et al. 2009/Merged/Thin.obj", "bin": 0, "matrix": [1, -0, 0, 0, 0, 1, -0, 0, 0, 0, 1, 0]},
+    {"input_index": 8, "input": "/data/items/Egeblad et al. 2009/Merged/Convex1.obj", "bin": 0, "matrix": [1.8369701987210297e-16, 2.2496396739927864e-32, -1, 14.241793366620005, 1.2246467991473532e-16, -1, 0, 6, -1, -1.2246467991473532e-16, -1.8369701987210297e-16, 17.097164870372445]},
+    {"input_index": 9, "input": "/data/items/Egeblad et al. 2009/Merged/Convex2.obj", "bin": 0, "matrix": [1, -0, 0, 1.8117291746649995, 0, 1, -0, 10.999485015869141, 0, 0, 1, 0.097014875522286825]},
+    {"input_index": 10, "input": "/data/items/Egeblad et al. 2009/Merged/Convex3.obj", "bin": 0, "matrix": [6.123233995736766e-17, -1, 0, 4, 6.123233995736766e-17, 3.749399456654644e-33, -1, 13.146252540546405, 1, 6.123233995736766e-17, 6.123233995736766e-17, 14.097164870372445]},
+    {"input_index": 11, "input": "/data/items/Egeblad et al. 2009/Merged/Convex4.obj", "bin": 0, "matrix": [-1, 0, 1.2246467991473532e-16, 14.999485015869141, 0, 1, 0, 10.935748630646865, -1.2246467991473532e-16, 0, -1, 17.097164870372445]},
+    {"input_index": 12, "input": "/data/items/Egeblad et al. 2009/Merged/Convex5.obj", "bin": 0, "matrix": [-1, -1.2246467991473532e-16, 0, 8.2418950044583994, 1.2246467991473532e-16, -1, -0, 14.999485015869141, 0, 0, 1, 7.0971648703724464]},
+    {"input_index": 13, "input": "/data/items/Egeblad et al. 2009/Merged/Convex6.obj", "bin": 0, "matrix": [-1.1248198369963932e-32, 6.123233995736766e-17, 1, 7.9994850158691406, -1, -1.8369701987210297e-16, -0, 12.331888416189528, 1.8369701987210297e-16, -1, 6.123233995736766e-17, 17.097164870372445]},
+    {"input_index": 14, "input": "/data/items/Egeblad et al. 2009/Merged/Convex7.obj", "bin": 0, "matrix": [1, -0, 0, 4.0502970348626146, 0, 1, -0, 0.28162884212237138, 0, 0, 1, 0]}
+  ]
+}

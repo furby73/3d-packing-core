@@ -1,0 +1,44 @@
+{
+  "id": "tune/round1/phase-8000/STOYAN_2005_EX3/seed3",
+  "binary": "tune",
+  "env": {
+    "PACKER_T0": 0.5,
+    "PACKER_T_END": 0.001,
+    "PACKER_PHASE_PER_ITEM": 8000
+  },
+  "script": "probe_once.py",
+  "args": [
+    "--instance",
+    "{data}/strip/STOYAN_2005_EX3.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "30.801635447776533",
+    "--seconds",
+    "99.000",
+    "--seed",
+    "3",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.00016"
+  ],
+  "meta": {
+    "instance": "STOYAN_2005_EX3",
+    "seed": 3,
+    "env": {
+      "PACKER_T0": 0.5,
+      "PACKER_T_END": 0.001,
+      "PACKER_PHASE_PER_ITEM": 8000
+    },
+    "target_height": 30.801635447776533,
+    "seconds": 99.00000000000001
+  },
+  "config": "phase-8000",
+  "cpu": 0,
+  "exit": 0,
+  "wall_s": 28.132,
+  "kernel": "packer-bench-r1-5",
+  "started": "2026-11-28T22:41:34+0000",
+  "finished": "2026-11-28T22:42:02+0000"
+}

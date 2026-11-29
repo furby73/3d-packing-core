@@ -1,0 +1,36 @@
+{
+  "id": "tune/round1/release/LAMAS_2022_CHESS/seed10",
+  "binary": "release",
+  "env": {},
+  "script": "probe_once.py",
+  "args": [
+    "--instance",
+    "{data}/strip/LAMAS_2022_CHESS.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "159.7884852796515",
+    "--seconds",
+    "99.000",
+    "--seed",
+    "10",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.0005"
+  ],
+  "meta": {
+    "instance": "LAMAS_2022_CHESS",
+    "seed": 10,
+    "env": null,
+    "target_height": 159.7884852796515,
+    "seconds": 99.00000000000001
+  },
+  "config": "release",
+  "cpu": 1,
+  "exit": 0,
+  "wall_s": 28.708,
+  "kernel": "packer-bench-r1-7",
+  "started": "2026-11-28T22:43:06+0000",
+  "finished": "2026-11-28T22:43:35+0000"
+}

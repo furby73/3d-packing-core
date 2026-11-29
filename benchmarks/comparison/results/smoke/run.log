@@ -1,0 +1,8 @@
+2026-11-28T17:20:48+01:00 start sparrow jobs=2 lanes=['0,2,4,6', '8,10,12,14'] budget=30.0
+2026-11-28T17:21:20+01:00 lane=8,10,12,14 sparrow STOYAN_2004_EX2 seed=0 exit=0 wall=31.953s
+2026-11-28T17:21:21+01:00 lane=0,2,4,6 sparrow LIU_2015_EX1 seed=0 exit=0 wall=32.328s
+2026-11-28T17:21:21+01:00 done sparrow
+2026-11-28T17:21:24+01:00 start packer jobs=2 lanes=['2', '4'] budget=30.0
+2026-11-28T17:21:55+01:00 lane=2 packer LIU_2015_EX1 seed=0 exit=0 wall=30.75s
+2026-11-28T17:21:55+01:00 lane=4 packer STOYAN_2004_EX2 seed=0 exit=0 wall=30.937s
+2026-11-28T17:21:55+01:00 done packer

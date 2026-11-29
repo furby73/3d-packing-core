@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "width": 12, "height": 17.295141125518146, "length": 10, "gap": 0.00012000000000000002,
+  "bin_count": 1,
+  "algorithm": "anneal",
+  "baseline_bin_count": 2,
+  "baseline_timed_out": false,
+  "baseline_seconds": 0.030152107000000001,
+  "iterations": 33467, "restarts": 10,
+  "search_seconds": 3.4975689650000001, "preparation_seconds": 0.000116414,
+  "used_fallback": false,
+  "attempted_bin_counts": [1],
+  "bins": [
+    {"id": 0, "display_offset": [0, 0, 0], "obj": null}
+  ],
+  "placements": [
+    {"input_index": 0, "input": "/data/items/Stoyan et al. 2005/polytope1.obj", "bin": 0, "matrix": [1, 1.2246467991473532e-16, 1.2246467991473532e-16, 3.3697257707940547, 1.2246467991473532e-16, -1, 0, 9.7994133107547512, 1.2246467991473532e-16, 1.4997597826618576e-32, -1, 8]},
+    {"input_index": 1, "input": "/data/items/Stoyan et al. 2005/polytope2.obj", "bin": 0, "matrix": [1, -0, 0, 1, 0, 1, -0, 0, 0, 0, 1, 1.1510148325252878]},
+    {"input_index": 2, "input": "/data/items/Stoyan et al. 2005/polytope3.obj", "bin": 0, "matrix": [1, -0, 0, 0, 0, 1, -0, 4.5693324609805099, 0, 0, 1, 0]},
+    {"input_index": 3, "input": "/data/items/Stoyan et al. 2005/polytope4.obj", "bin": 0, "matrix": [-1, 0, 1.2246467991473532e-16, 2.9999999999999996, 0, 1, 0, 0, -1.2246467991473532e-16, 0, -1, 17.295141125518146]},
+    {"input_index": 4, "input": "/data/items/Stoyan et al. 2005/polytope5.obj", "bin": 0, "matrix": [1, 1.2246467991473532e-16, 1.2246467991473532e-16, 8, 1.2246467991473532e-16, -1, 0, 10, 1.2246467991473532e-16, 1.4997597826618576e-32, -1, 10]},
+    {"input_index": 5, "input": "/data/items/Stoyan et al. 2005/polytope6.obj", "bin": 0, "matrix": [1, 1.2246467991473532e-16, 1.2246467991473532e-16, 5.9999999999999982, -1.2246467991473532e-16, -6.1232339957367673e-17, 1, 2.6794650520473202, 1.2246467991473532e-16, -1, -6.123233995736766e-17, 17.295141125518146]},
+    {"input_index": 6, "input": "/data/items/Stoyan et al. 2005/polytope7.obj", "bin": 0, "matrix": [-1, -1.2246467991473532e-16, 0, 7.9955488242298509, 1.2246467991473532e-16, -1, -0, 10, 0, 0, 1, 8.2951411255181462]}
+  ]
+}

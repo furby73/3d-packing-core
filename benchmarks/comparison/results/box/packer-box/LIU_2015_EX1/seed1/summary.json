@@ -1,0 +1,38 @@
+{
+  "solver": "packer-box",
+  "mode": "box",
+  "instance": "/data/strip/LIU_2015_EX1.json",
+  "seed": 1,
+  "budget_s": 600.0,
+  "items": 36,
+  "total_volume": 3930.706666666667,
+  "elapsed_s": 599.4992815799997,
+  "probes": 23,
+  "successful_probes": 18,
+  "overhead_s_estimate": 1.2252985749994751,
+  "best_box_volume": 13701.806260383166,
+  "best_extents": [
+    23.92907664836001,
+    23.92907664836001,
+    23.929076648360013
+  ],
+  "best_found_s": 532.6799026219996,
+  "box_density": 0.28687507267065576,
+  "settings": {
+    "instance": "/data/strip/LIU_2015_EX1.json",
+    "data_root": "/data",
+    "budget": 600.0,
+    "seed": 1,
+    "out": "/out",
+    "gap": 0.0002,
+    "algorithm": "anneal",
+    "initial_step": 0.05,
+    "min_step": 0.002,
+    "reset_step": 0.02,
+    "probe_fraction": 0.15,
+    "min_probe": 5.0,
+    "max_probe": 120.0,
+    "kill_grace": 30.0
+  },
+  "packer_version": "3D Packing Solver v0.0.5"
+}

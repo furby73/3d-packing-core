@@ -1,0 +1,47 @@
+{
+  "recorded": "2026-11-28T17:21:21+01:00",
+  "host": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.6",
+  "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+  "memory_bytes": "33738129408",
+  "docker": "{\"Client\":{\"Version\":\"28.5.1\",\"ApiVersion\":\"1.51\",\"DefaultAPIVersion\":\"1.51\",\"GitCommit\":\"e180ab8\",\"GoVersion\":\"go1.24.8\",\"Os\":\"windows\",\"Arch\":\"amd64\",\"BuildTime\":\"Wed Oct  8 12:19:16 2025\",\"Context\":\"desktop-linux\"},\"Server\":{\"Platform\":{\"Name\":\"Docker Desktop 4.49.0 (208700)\"},\"Components\":[{\"Name\":\"Engine\",\"Version\":\"28.5.1\",\"Details\":{\"ApiVersion\":\"1.51\",\"Arch\":\"amd64\",\"BuildTime\":\"Wed Oct  8 12:17:24 2025\",\"Experimental\":\"false\",\"GitCommit\":\"f8215cc\",\"GoVersion\":\"go1.24.8\",\"KernelVersion\":\"6.6.87.2-microsoft-standard-WSL2\",\"MinAPIVersion\":\"1.24\",\"Os\":\"linux\"}},{\"Name\":\"containerd\",\"Version\":\"1.7.27\",\"Details\":{\"GitCommit\":\"05044ec0a9a75232cad458027ca83437aae3f4da\"}},{\"Name\":\"runc\",\"Version\":\"1.2.5\",\"Details\":{\"GitCommit\":\"v1.2.5-0-g59923ef\"}},{\"Name\":\"docker-init\",\"Version\":\"0.19.0\",\"Details\":{\"GitCommit\":\"de40ad0\"}}],\"Version\":\"28.5.1\",\"ApiVersion\":\"1.51\",\"MinAPIVersion\":\"1.24\",\"GitCommit\":\"f8215cc\",\"GoVersion\":\"go1.24.8\",\"Os\":\"linux\",\"Arch\":\"amd64\",\"KernelVersion\":\"6.6.87.2-microsoft-standard-WSL2\",\"BuildTime\":\"2025-10-08T12:17:24.000000000+00:00\"}}",
+  "docker_info": "6.6.87.2-microsoft-standard-WSL2 | Docker Desktop | CPUs 16 | Mem 16460734464",
+  "images": {
+    "sparrow": "sha256:213d4da530a4b29844013fbf44fae098b4c0e0b5814e6b7e003d0ba895c6126c",
+    "runner": "sha256:eea590e75f1f8a36d845526da75565b29876504dd10e1704bcfe193588c6ebed"
+  },
+  "packer_sha256": "c33087c76fae952a423e510e3048aa1cacaf8ff459e30e4928bfc4ac3505aba0",
+  "sources": {
+    "sparrow-3d": "bf9babfe7adc953cb41f7b1e4196566139873afe",
+    "MeshCore": "c62230c1ddc6bf50e4e2c87c261910006e2561eb"
+  },
+  "pack3d_upstream": "4c6f72b19a7688cfc90e933fd7d4a5c3ed30a5a0",
+  "engine_repo_head": "77400b1dad7128657a49221286baf8401fab02ef",
+  "harness": {
+    "common.py": "92a5b27e06e2752050454ffc5c6d98db8e22af16692d7edc6833d4656bac57cf",
+    "evaluate.py": "caf4a181c0083fbb29509fed8f6bedbb49c6738db615bc22065ea11187d32dfc",
+    "prepare.py": "1a4f2ed50caebe7a7ac09fb22411e91d5b9674354b5bd9d0fae2868bfb69adf0",
+    "run_suite.py": "3adde06ca368f0a2fd21f4879c41f717376d0152da02e63944ff5a2acc37e201",
+    "strip_packer.py": "6efaa64b2bd56b0a5d2cccf4cdf5f6af79c3b7ab117d085dee20c8359971d579"
+  },
+  "args": {
+    "suite": "smoke",
+    "solver": "packer",
+    "instances": [
+      "LIU_2015_EX1",
+      "STOYAN_2004_EX2"
+    ],
+    "seeds": [
+      0
+    ],
+    "budget": 30.0,
+    "lanes": [
+      "2",
+      "4"
+    ],
+    "workers": 4,
+    "catalog": "D:\\3d-packing-core\\benchmarks\\comparison\\data\\normalized\\catalog.json",
+    "order_seed": 12345
+  },
+  "jobs": 2
+}

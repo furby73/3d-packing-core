@@ -1,0 +1,31 @@
+{
+  "host": "kaggle",
+  "kernel": "packer-bench-r1-5",
+  "cpu": 1,
+  "exit": 0,
+  "wall_s": 52.784,
+  "started": "2026-11-28T22:28:43+0000",
+  "finished": "2026-11-28T22:29:36+0000",
+  "speed_ratio": 1.1,
+  "binary": "release",
+  "args": [
+    "--instance",
+    "{data}/strip/EGEBLAD_2009_MERGED3.json",
+    "--data-root",
+    "{data}",
+    "--height",
+    "26.371439676445732",
+    "--seconds",
+    "99.000",
+    "--seed",
+    "5",
+    "--out",
+    "{out}",
+    "--gap",
+    "0.00021632999420166018"
+  ],
+  "env": null,
+  "instance": "EGEBLAD_2009_MERGED3",
+  "seed": 5,
+  "config": "release"
+}
