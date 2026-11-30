@@ -7,12 +7,15 @@
 
 enum class PackingAlgorithm { Anneal, Constructive };
 
+enum class PackingObjective { BinCount, Height };
+
 struct PackingOptions {
     Vec3 size; // X = width, Y = length, Z = height, in input coordinate units.
     double gap = 0;
     double seconds = 60;
     uint32_t seed = 42;
     PackingAlgorithm algorithm = PackingAlgorithm::Anneal;
+    PackingObjective objective = PackingObjective::BinCount; // Height uses a fixed XY footprint and open Z (size.z = 0).
 };
 struct Placement {
     Transform transform; // Centered mesh -> bin-local coordinates.
@@ -30,6 +33,8 @@ struct PackingResult {
     size_t restarts = 0;
     double searchSeconds = 0;
     double preparationSeconds = 0;
+    double occupiedHeight = 0; // Height objective: highest transformed vertex above the floor.
+    double baselineHeight = 0;
 };
 // Progress percent, best known feasible count, count currently being attempted.
 using ProgressCallback = std::function<void(int, size_t, size_t)>;

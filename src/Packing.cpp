@@ -48,6 +48,17 @@ bool conflict(const std::vector<Mesh> &meshes, const State &s, size_t i, size_t 
                           s.placements[j].transform.pos, s.boxes[j], gap);
 }
 
+double height(const AABB &box) {
+    return box.max.z - box.min.z;
+}
+
+double top(const State &state) {
+    double z = 0;
+    for (const auto &box : state.boxes)
+        z = std::max(z, box.max.z);
+    return z;
+}
+
 size_t normalizeBins(std::vector<Placement> &placements) {
     std::vector<size_t> ids;
     for (const auto &p : placements)
@@ -133,10 +144,11 @@ bool constructAttempt(const std::vector<Mesh> &meshes, const PackingOptions &o,
                       const std::function<void()> &report) {
     struct Candidate {
         size_t bin;
-        Oriented orientation;
+        size_t rotation;
         Vec3 minimum;
     };
     struct Frame {
+        std::vector<Oriented> rotations;
         std::vector<Candidate> candidates;
         size_t next = 0;
     };
@@ -157,15 +169,14 @@ bool constructAttempt(const std::vector<Mesh> &meshes, const PackingOptions &o,
         std::vector<Frame> frames(n);
         size_t depth = 0, furthest = 0, backtracks = 0;
         while (!expired()) {
-            if (depth == n)
-                return true;
             const size_t i = order[depth];
             auto &frame = frames[depth];
             if (frame.candidates.empty()) {
-                auto rotations = orientations[i];
+                auto &rotations = frame.rotations;
+                rotations = orientations[i];
                 // Like annealing, allow free rotations as well as the shared 24
                 // axis orientations. Tight bounds are computed on the actual mesh.
-                for (int j = 0; j < 2 && !expired(); ++j) {
+                for (int j = 0; o.objective == PackingObjective::BinCount && j < 2 && !expired(); ++j) {
                     auto r = orient(meshes[i], {angle(rng), angle(rng), angle(rng)});
                     if (fits(r.box, o.size))
                         rotations.push_back(r);
@@ -177,7 +188,8 @@ bool constructAttempt(const std::vector<Mesh> &meshes, const PackingOptions &o,
                 // Empty containers are interchangeable: try only the first empty one.
                 const size_t allowedBins = std::min(target, usedBins + 1);
                 for (size_t bin = 0; bin < allowedBins && !expired(); ++bin) {
-                    for (const auto &r : rotations) {
+                    for (size_t k = 0; k < rotations.size(); ++k) {
+                        const auto &r = rotations[k];
                         if (expired())
                             break;
                         const Vec3 e = r.box.max - r.box.min;
@@ -208,16 +220,19 @@ bool constructAttempt(const std::vector<Mesh> &meshes, const PackingOptions &o,
                                  std::clamp(p.z + (unit(rng) - 0.5) * e.z, 0.0, std::max(0.0, o.size.z - e.z))});
                         }
                         for (const auto &p : points)
-                            frame.candidates.push_back({bin, r, p});
+                            if (o.objective == PackingObjective::BinCount || p.z + e.z < o.size.z)
+                                frame.candidates.push_back({bin, k, p});
                     }
                 }
                 // Greedy compactness with seeded perturbation: different restarts
                 // try different corners, orientations and container assignments.
                 std::shuffle(frame.candidates.begin(), frame.candidates.end(), rng);
-                if (stats.restarts % 3 != 0)
+                if (o.objective == PackingObjective::Height || stats.restarts % 3 != 0)
                     std::stable_sort(frame.candidates.begin(), frame.candidates.end(),
                                      [&](const Candidate &a, const Candidate &b) {
                                          auto score = [&](const Candidate &c) {
+                                             if (o.objective == PackingObjective::Height)
+                                                 return c.minimum.z + height(rotations[c.rotation].box);
                                              return c.bin * 3.0 + c.minimum.x / o.size.x + c.minimum.y / o.size.y +
                                                     c.minimum.z / o.size.z;
                                          };
@@ -227,7 +242,7 @@ bool constructAttempt(const std::vector<Mesh> &meshes, const PackingOptions &o,
             bool found = false;
             while (frame.next < frame.candidates.size() && !expired()) {
                 const auto &candidate = frame.candidates[frame.next++];
-                place(state, i, candidate.bin, candidate.orientation, candidate.minimum);
+                place(state, i, candidate.bin, frame.rotations[candidate.rotation], candidate.minimum);
                 ++stats.iterations;
                 found = true;
                 for (size_t j : placed)
@@ -240,7 +255,8 @@ bool constructAttempt(const std::vector<Mesh> &meshes, const PackingOptions &o,
             }
             if (found) {
                 placed.push_back(i);
-                ++depth;
+                if (++depth == n)
+                    return true;
                 furthest = std::max(furthest, depth);
                 if (depth < n)
                     frames[depth] = {};
@@ -257,6 +273,145 @@ bool constructAttempt(const std::vector<Mesh> &meshes, const PackingOptions &o,
     return false;
 }
 
+// A linear-time shelf layout gives both height searches the same complete incumbent.
+// Rows and layers use enclosing boxes. The searches can subsequently interlock actual meshes.
+double heightSeed(State &state, const PackingOptions &o, const std::vector<std::vector<Oriented>> &poses) {
+    Vec3 next{0, 0, 0};
+    double rowEnd = 0, layerTop = 0, lowerBound = 0;
+    // Coincident sheets are collisions even at zero gap. Separate their seed boxes by roundoff.
+    double spacing = o.gap;
+    if (spacing == 0)
+        for (const auto &part : poses)
+            if (part.front().box.volume() == 0) {
+                spacing = 1e-12 * std::max(o.size.x, o.size.y);
+                break;
+            }
+    for (size_t i = 0; i < poses.size(); ++i) {
+        const auto &pose = poses[i].front();
+        const Vec3 e = pose.box.max - pose.box.min;
+        lowerBound = std::max(lowerBound, e.z);
+        if (next.x > 0 && next.x + e.x > o.size.x * (1 + 1e-10)) {
+            next.x = 0;
+            next.y = rowEnd + spacing;
+        }
+        if (next.y > 0 && next.y + e.y > o.size.y * (1 + 1e-10)) {
+            next = {0, 0, layerTop + spacing};
+            rowEnd = 0;
+        }
+        place(state, i, 0, pose, next);
+        rowEnd = std::max(rowEnd, state.boxes[i].max.y);
+        layerTop = std::max(layerTop, state.boxes[i].max.z);
+        next.x += e.x + spacing;
+    }
+    return lowerBound;
+}
+
+void annealHeight(const std::vector<Mesh> &meshes, const PackingOptions &o,
+                  const std::vector<std::vector<Oriented>> &poses, State &state, std::mt19937 &rng,
+                  double lowerBound, const std::function<double()> &elapsed, const std::function<void()> &report,
+                  PackingResult &best) {
+    std::uniform_real_distribution<double> unit(0, 1);
+    const size_t n = meshes.size();
+    const double scale = std::max({lowerBound, o.gap, best.baselineHeight / n});
+    std::vector<Oriented> currentPoses;
+    for (const auto &part : poses)
+        currentPoses.push_back(part.front());
+    while (best.occupiedHeight > lowerBound && elapsed() < o.seconds) {
+        ++best.iterations;
+        report();
+        const auto highest = std::max_element(state.boxes.begin(), state.boxes.end(),
+                                              [](const AABB &a, const AABB &b) { return a.max.z < b.max.z; });
+        const size_t i = unit(rng) < 0.4 ? static_cast<size_t>(highest - state.boxes.begin()) : rng() % n;
+        const double currentTop = highest->max.z;
+        const AABB oldBox = state.boxes[i];
+        const Placement old = state.placements[i];
+        const Mat3 oldMatrix = state.matrices[i];
+        const Oriented &pose = unit(rng) < 0.35 ? poses[i][rng() % poses[i].size()] : currentPoses[i];
+        const Vec3 e = pose.box.max - pose.box.min;
+        const auto &anchor = state.boxes[rng() % n];
+        // Sample wall, face, arbitrary and current coordinates independently, including below overhangs.
+        auto coordinate = [&](double limit, double extent, double current, double lo, double hi) {
+            const double available = std::max(0.0, limit - extent);
+            const double choices[] = {0, available, current, lo, hi + o.gap, lo - extent - o.gap, unit(rng) * available};
+            return std::clamp(choices[rng() % 7], 0.0, available);
+        };
+        Vec3 pos{coordinate(o.size.x, e.x, oldBox.min.x, anchor.min.x, anchor.max.x),
+                 coordinate(o.size.y, e.y, oldBox.min.y, anchor.min.y, anchor.max.y), 0};
+        if (unit(rng) < 0.7)
+            pos.z = coordinate(currentTop + scale, e.z, oldBox.min.z, anchor.min.z, anchor.max.z);
+        place(state, i, 0, pose, pos);
+        double otherTop = 0;
+        bool valid = true;
+        for (size_t j = 0; j < n; ++j) {
+            if (j == i)
+                continue;
+            if (conflict(meshes, state, i, j, o.gap)) {
+                valid = false;
+                break;
+            }
+            otherTop = std::max(otherTop, state.boxes[j].max.z);
+        }
+        const double newTop = std::max(otherTop, state.boxes[i].max.z);
+        double change = newTop - currentTop;
+        if (change == 0)
+            change = (state.boxes[i].max.z - oldBox.max.z) / n;
+        const double temperature = scale * 0.25 * std::pow(0.01, elapsed() / o.seconds);
+        if (valid && (change <= 0 || unit(rng) < std::exp(-change / temperature))) {
+            currentPoses[i] = pose;
+            if (newTop < best.occupiedHeight) {
+                best.occupiedHeight = newTop;
+                best.placements = state.placements;
+            }
+        } else {
+            state.boxes[i] = oldBox;
+            state.placements[i] = old;
+            state.matrices[i] = oldMatrix;
+        }
+    }
+}
+
+PackingResult minimizeHeight(const std::vector<Mesh> &meshes, const PackingOptions &o,
+                             const std::vector<std::vector<Oriented>> &poses, State &state, std::mt19937 &rng,
+                             const ProgressCallback &progress, Clock::time_point preparationStart) {
+    const auto start = Clock::now();
+    auto elapsed = [&]() { return std::chrono::duration<double>(Clock::now() - start).count(); };
+    const double lowerBound = heightSeed(state, o, poses);
+    PackingResult best;
+    best.placements = state.placements;
+    best.binCount = best.baselineBinCount = 1;
+    best.attemptedBinCounts = {1};
+    best.occupiedHeight = best.baselineHeight = top(state);
+    best.baselineSeconds = elapsed();
+    best.preparationSeconds = std::chrono::duration<double>(start - preparationStart).count();
+    int lastPercent = -1;
+    auto report = [&]() {
+        const int percent = static_cast<int>(std::min(99.0, 100 * elapsed() / o.seconds));
+        if (progress && percent != lastPercent) {
+            lastPercent = percent;
+            progress(percent, 1, 1);
+        }
+    };
+    if (o.algorithm == PackingAlgorithm::Anneal) {
+        annealHeight(meshes, o, poses, state, rng, lowerBound, elapsed, report, best);
+    } else {
+        PackingOptions search = o;
+        auto expired = [&]() { return elapsed() >= o.seconds; };
+        while (best.occupiedHeight > lowerBound && !expired()) {
+            search.size.z = best.occupiedHeight;
+            if (!constructAttempt(meshes, search, poses, state, 1, rng, expired, best, report))
+                break;
+            best.occupiedHeight = top(state);
+            best.placements = state.placements;
+        }
+    }
+    best.searchSeconds = elapsed();
+    best.usedFallback = best.occupiedHeight == best.baselineHeight && best.occupiedHeight > lowerBound;
+    validatePacking(meshes, o, best);
+    if (progress)
+        progress(100, 1, 1);
+    return best;
+}
+
 // Tie-breaker within a fixed bin count. Normalization keeps the search independent
 // of coordinate units (apart from floating-point tolerances).
 double cornerCost(const State &s, size_t i, const Vec3 &size) {
@@ -268,9 +423,10 @@ double cornerCost(const State &s, size_t i, const Vec3 &size) {
 PackingResult packMeshes(const std::vector<Mesh> &meshes, const PackingOptions &o, const ProgressCallback &progress) {
     if (meshes.empty())
         throw std::invalid_argument("At least one mesh is required");
+    const bool heightMode = o.objective == PackingObjective::Height;
     if (!std::isfinite(o.size.x) || !std::isfinite(o.size.y) || !std::isfinite(o.size.z) || o.size.x <= 0 ||
-        o.size.y <= 0 || o.size.z <= 0 || !std::isfinite(o.gap) || o.gap < 0 || !std::isfinite(o.seconds) ||
-        o.seconds <= 0)
+        o.size.y <= 0 || (heightMode ? o.size.z != 0 : o.size.z <= 0) || !std::isfinite(o.gap) || o.gap < 0 ||
+        !std::isfinite(o.seconds) || o.seconds <= 0)
         throw std::invalid_argument("Invalid container dimensions, gap or time limit");
     const auto preparationStart = Clock::now();
     const size_t n = meshes.size();
@@ -278,7 +434,7 @@ PackingResult packMeshes(const std::vector<Mesh> &meshes, const PackingOptions &
     std::uniform_real_distribution<double> unit(0, 1), angle(-180, 180);
     auto randomRotation = [&]() { return Vec3{angle(rng), angle(rng), angle(rng)}; };
     std::vector<std::vector<Oriented>> orientations(n);
-    // Find a guaranteed feasible starting state: one fitted item per bin.
+    // Prepare fitting orientations and the initial state for the selected objective.
     // Preprocessing is outside the improvement time budget, like loading/BVH building.
     State baseline;
     baseline.placements.resize(n);
@@ -289,7 +445,9 @@ PackingResult packMeshes(const std::vector<Mesh> &meshes, const PackingOptions &
             for (int y = 0; y < 4; ++y)
                 for (int z = 0; z < 4; ++z) {
                     Oriented candidate = orient(meshes[i], {90.0 * x, 90.0 * y, 90.0 * z});
-                    if (!fits(candidate.box, o.size))
+                    const Vec3 e = candidate.box.max - candidate.box.min;
+                    if (heightMode ? (e.x > o.size.x * (1 + 1e-10) || e.y > o.size.y * (1 + 1e-10))
+                                   : !fits(candidate.box, o.size))
                         continue;
                     bool duplicate = false;
                     for (const auto &old : orientations[i]) {
@@ -305,7 +463,7 @@ PackingResult packMeshes(const std::vector<Mesh> &meshes, const PackingOptions &
                     if (!duplicate)
                         orientations[i].push_back(candidate);
                 }
-        if (orientations[i].empty()) {
+        if (orientations[i].empty() && !heightMode) {
             for (int attempt = 0; attempt < 1024; ++attempt) {
                 auto candidate = orient(meshes[i], randomRotation());
                 if (fits(candidate.box, o.size)) {
@@ -317,8 +475,18 @@ PackingResult packMeshes(const std::vector<Mesh> &meshes, const PackingOptions &
         if (orientations[i].empty())
             throw std::runtime_error("No fitting orientation found for input " + std::to_string(i + 1) +
                                      "; increase the container dimensions or pre-orient the model");
-        place(baseline, i, i, orientations[i][0], {0, 0, 0});
+        if (heightMode) {
+            auto &poses = orientations[i];
+            auto lowest = std::min_element(poses.begin(), poses.end(), [](const Oriented &a, const Oriented &b) {
+                return height(a.box) < height(b.box);
+            });
+            std::iter_swap(poses.begin(), lowest);
+        } else {
+            place(baseline, i, i, orientations[i][0], {0, 0, 0});
+        }
     }
+    if (heightMode)
+        return minimizeHeight(meshes, o, orientations, baseline, rng, progress, preparationStart);
     const auto start = Clock::now();
     auto elapsed = [&]() { return std::chrono::duration<double>(Clock::now() - start).count(); };
     auto expired = [&]() { return elapsed() >= o.seconds; };
@@ -575,11 +743,17 @@ void validatePacking(const std::vector<Mesh> &meshes, const PackingOptions &o, c
     if (result.placements.size() != meshes.size())
         throw std::runtime_error("Invalid placement count");
     State state = makeState(meshes, result.placements);
-    const double eps = 1e-9 * std::max({o.size.x, o.size.y, o.size.z});
+    const bool heightMode = o.objective == PackingObjective::Height;
+    const double ceiling = heightMode ? result.occupiedHeight : o.size.z;
+    const double eps = 1e-9 * std::max({o.size.x, o.size.y, ceiling});
+    if (heightMode && (result.binCount != 1 || !std::isfinite(ceiling) || std::abs(top(state) - ceiling) > eps))
+        throw std::runtime_error("Internal error: incorrect occupied height");
+    const double epsX = heightMode ? 1e-9 * o.size.x : eps;
+    const double epsY = heightMode ? 1e-9 * o.size.y : eps;
     for (size_t i = 0; i < meshes.size(); ++i) {
         const auto &b = state.boxes[i];
-        if (result.placements[i].bin >= result.binCount || b.min.x < -eps || b.min.y < -eps || b.min.z < -eps ||
-            b.max.x > o.size.x + eps || b.max.y > o.size.y + eps || b.max.z > o.size.z + eps)
+        if (result.placements[i].bin >= result.binCount || b.min.x < -epsX || b.min.y < -epsY || b.min.z < -eps ||
+            b.max.x > o.size.x + epsX || b.max.y > o.size.y + epsY || b.max.z > ceiling + eps)
             throw std::runtime_error("Internal error: placement outside container");
         for (size_t j = 0; j < i; ++j)
             if (conflict(meshes, state, i, j, o.gap))

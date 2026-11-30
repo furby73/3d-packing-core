@@ -16,21 +16,22 @@
 namespace {
 namespace fs = std::filesystem;
 void usage() {
-    std::cout << "Usage: packer --width W --height H --length L [--gap G] [options] input.obj ...\n"
+    std::cout << "Usage: packer --width W --length L [--height H] [--gap G] [options] input.obj ...\n"
               << "  --width,  -w W    Container width (X)\n"
-              << "  --height, -H H    Container height (Z)\n"
+              << "  --height, -H H    Container height (Z) for the bin-count objective\n"
               << "  --length, -l L    Container length (Y)\n"
               << "  --gap,    -g G    Minimum surface clearance between models (default 0)\n"
               << "  -t seconds        Improvement time budget, excluding preparation and I/O (default 60)\n"
               << "  -o output.obj     Preview OBJ; also writes one local OBJ per bin for multiple bins\n"
               << "  -m transforms.txt One display placement matrix per input (12 values per row)\n"
               << "  --manifest path   JSON with bin membership and local matrices (default <output>.json)\n"
+              << "  --objective NAME  bins (default) or height (one box, open Z, 90-degree rotations)\n"
               << "  --algorithm NAME  anneal (default) or constructive (randomized backtracking)\n"
               << "  --seed N          Random seed (default 42)\n"
               << "  -h, --help        Show help\n"
               << "  -v, --version     Show version\n"
               << "All dimensions and clearance use input coordinate units. Walls need no extra gap.\n"
-              << "The heuristic minimizes bin count; it does not certify global optimality.\n";
+              << "Both objectives return the best feasible layout found.\n";
 }
 
 double number(const std::string &text) {
@@ -120,7 +121,7 @@ int main(int argc, char **argv) {
         PackingOptions options{{0, 0, 0}};
         std::string objFile, transformsFile, manifestFile;
         std::vector<std::string> inputs;
-        bool positional = false;
+        bool positional = false, heightProvided = false;
         for (int i = 1; i < argc; ++i) {
             const std::string arg = argv[i];
             auto value = [&]() {
@@ -146,9 +147,10 @@ int main(int argc, char **argv) {
             }
             if (arg == "--width" || arg == "-w")
                 options.size.x = number(value());
-            else if (arg == "--height" || arg == "-H")
+            else if (arg == "--height" || arg == "-H") {
                 options.size.z = number(value());
-            else if (arg == "--length" || arg == "-l")
+                heightProvided = true;
+            } else if (arg == "--length" || arg == "-l")
                 options.size.y = number(value());
             else if (arg == "--gap" || arg == "-g")
                 options.gap = number(value());
@@ -160,7 +162,15 @@ int main(int argc, char **argv) {
                 transformsFile = value();
             else if (arg == "--manifest")
                 manifestFile = value();
-            else if (arg == "--algorithm") {
+            else if (arg == "--objective") {
+                const auto name = value();
+                if (name == "height")
+                    options.objective = PackingObjective::Height;
+                else if (name == "bins")
+                    options.objective = PackingObjective::BinCount;
+                else
+                    throw std::invalid_argument("Unknown objective: " + name);
+            } else if (arg == "--algorithm") {
                 const auto name = value();
                 if (name == "anneal")
                     options.algorithm = PackingAlgorithm::Anneal;
@@ -182,7 +192,12 @@ int main(int argc, char **argv) {
             else
                 inputs.push_back(arg);
         }
-        if (options.size.x <= 0 || options.size.y <= 0 || options.size.z <= 0)
+        const bool heightMode = options.objective == PackingObjective::Height;
+        if (heightMode && heightProvided)
+            throw std::invalid_argument("Omit --height for the open-height objective");
+        if (options.size.x <= 0 || options.size.y <= 0)
+            throw std::invalid_argument("Specify positive --width and --length");
+        if (!heightMode && options.size.z <= 0)
             throw std::invalid_argument("Specify positive --width, --height and --length");
         if (options.gap < 0 || options.seconds <= 0)
             throw std::invalid_argument("Gap must be nonnegative and time positive");
@@ -197,7 +212,11 @@ int main(int argc, char **argv) {
             std::cout << "Loading " << input << "...\n";
             loadAndPrepareMesh(input, meshes);
         }
-        const PackingResult result = packMeshes(meshes, options, [](int percent, size_t bins, size_t target) {
+        const PackingResult result = packMeshes(meshes, options, [heightMode](int percent, size_t bins, size_t target) {
+            if (heightMode) {
+                std::cout << "Prog: " << percent << "%" << std::endl;
+                return;
+            }
             std::cout << "Prog: " << percent << "% | Trying: " << target << " | BestBins: " << bins << std::endl;
         });
         const double stride = binDisplayStride(options);
@@ -248,9 +267,12 @@ int main(int argc, char **argv) {
             out.close();
         }
         auto out = output(manifestFile);
-        out << "{\n  \"schema_version\": 1,\n  \"width\": " << options.size.x << ", \"height\": " << options.size.z
-            << ", \"length\": " << options.size.y << ", \"gap\": " << options.gap
-            << ",\n  \"bin_count\": " << result.binCount << ",\n  \"algorithm\": "
+        out << "{\n  \"schema_version\": 1,\n  \"width\": " << options.size.x
+            << ", \"height\": " << (heightMode ? result.occupiedHeight : options.size.z)
+            << ", \"length\": " << options.size.y << ", \"gap\": " << options.gap;
+        if (heightMode)
+            out << ",\n  \"objective\": \"height\", \"baseline_height\": " << result.baselineHeight;
+        out << ",\n  \"bin_count\": " << result.binCount << ",\n  \"algorithm\": "
             << jsonString(options.algorithm == PackingAlgorithm::Anneal ? "anneal" : "constructive")
             << ",\n  \"baseline_bin_count\": " << result.baselineBinCount
             << ",\n  \"baseline_timed_out\": " << (result.baselineTimedOut ? "true" : "false")
@@ -281,7 +303,9 @@ int main(int argc, char **argv) {
         }
         out << "  ]\n}\n";
         out.close();
-        if (result.usedFallback)
+        if (heightMode)
+            std::cout << "Best occupied height: " << std::setprecision(12) << result.occupiedHeight << '\n';
+        else if (result.usedFallback)
             std::cout << "Search budget exhausted; returning the validated greedy fallback.\n";
         std::cout << "Done! Packed " << meshes.size() << " meshes into " << result.binCount << " container(s), gap "
                   << options.gap

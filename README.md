@@ -44,7 +44,7 @@ ctest --test-dir build -C Release --output-on-failure
 On Linux/macOS the executable is `build/packer`. With Visual Studio it is
 `build/Release/packer.exe`.
 
-## Packing
+## Fixed-size packing
 
 ```sh
 ./build/packer --width 200 --length 200 --height 150 --gap 2 \
@@ -82,6 +82,29 @@ The initial fit search considers the 24 axis-aligned rotations, then samples fre
 rotations if necessary. Both search algorithms also try free rotations. Failure to find a fitting
 orientation reports an error; it is not a mathematical proof that no orientation fits.
 No colliding fallback is exported.
+
+## Minimum-height packing
+
+Use `--objective height` to place all parts in one box with a fixed XY footprint
+and an open top. Omit `--height`. For a 210 × 220 mm base and 2 mm between parts:
+
+```sh
+./build/packer --objective height --algorithm anneal --width 210 --length 220 --gap 2 \
+    -t 600 --seed 42 -m layout.txt model-a.obj model-b.obj
+```
+
+Both algorithms start with the same shelf layout and use the 24 right-angle
+orientations that fit the footprint. Annealing directly scores changes in the
+highest occupied Z, using the moved part’s height to break ties. Constructive
+search prioritizes low placements and backtracks when a partial layout cannot
+improve the best height. Each returns the shortest complete, clearance-checked
+layout it found. This geometry objective permits suspended parts.
+
+In the JSON manifest, `objective` is `height`, `height` is the final occupied
+height in input units, and `baseline_height` is the starting shelf height.
+`used_fallback` is true if the search timed out with the starting height above
+the single-part lower bound. To run the constructive solver, replace
+`--algorithm anneal` with `--algorithm constructive`.
 
 ## Output containers and transforms
 
