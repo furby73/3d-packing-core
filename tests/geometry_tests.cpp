@@ -74,6 +74,20 @@ int main() {
         auto middle = box({-.2, .3, .3}, {.2, .7, .7});
         require(!collision(concave, middle, {0, 0, 0}, .2),
                 "Interlocking bounding boxes with clear surfaces must pass");
+        // Two L-shaped plates span more than half the bed on both axes. Their
+        // bounding boxes must overlap to attain the certified one-layer height.
+        std::vector<Mesh> plates(2);
+        for (auto &plate : plates) {
+            addBox(plate, {0, 0, 0}, {12, 2, 1});
+            addBox(plate, {0, 2, 0}, {2, 12, 1});
+            buildMeshAcceleration(plate);
+        }
+        for (auto method : {PackingAlgorithm::Constructive, PackingAlgorithm::Anneal}) {
+            PackingOptions sheetOptions{{18, 18, 0}, .25, .2, 42, method, PackingObjective::Height};
+            const auto layer = packMeshes(plates, sheetOptions);
+            require(std::abs(layer.occupiedHeight - 1) < 1e-8, "Broad plates can share one layer with clearance");
+            validatePacking(plates, sheetOptions, layer);
+        }
         std::vector<Mesh> cubes;
         for (int i = 0; i < 8; ++i)
             cubes.push_back(box({0, 0, 0}, {1, 1, 1}));

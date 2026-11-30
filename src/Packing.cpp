@@ -7,6 +7,7 @@
 #include <random>
 #include <stdexcept>
 #include <string>
+#include <tuple>
 
 namespace {
 using Clock = std::chrono::steady_clock;
@@ -306,16 +307,141 @@ double heightSeed(State &state, const PackingOptions &o, const std::vector<std::
     return lowerBound;
 }
 
+// Split every intersected empty cuboid. The six possible residuals overlap:
+// this retains holes spanning more than one previous cut. Keep only maximal boxes.
+void occupy(std::vector<AABB> &spaces, const AABB &used) {
+    std::vector<AABB> remaining, cut;
+    for (const AABB &s : spaces) {
+        if (s.max.x <= used.min.x || used.max.x <= s.min.x || s.max.y <= used.min.y || used.max.y <= s.min.y ||
+            s.max.z <= used.min.z || used.max.z <= s.min.z) {
+            remaining.push_back(s);
+            continue;
+        }
+        for (double Vec3::*axis : {&Vec3::x, &Vec3::y, &Vec3::z}) {
+            if (used.min.*axis > s.min.*axis) {
+                AABB part = s;
+                part.max.*axis = used.min.*axis;
+                cut.push_back(part);
+            }
+            if (used.max.*axis < s.max.*axis) {
+                AABB part = s;
+                part.min.*axis = used.max.*axis;
+                cut.push_back(part);
+            }
+        }
+    }
+    // An old, untouched maximal box cannot be contained by a newly cut box.
+    std::sort(cut.begin(), cut.end(), [](const AABB &a, const AABB &b) { return a.volume() > b.volume(); });
+    for (const AABB &s : cut) {
+        if (std::none_of(remaining.begin(), remaining.end(),
+                         [&](const AABB &r) { return r.contains(s.min) && r.contains(s.max); }))
+            remaining.push_back(s);
+    }
+    spaces = std::move(remaining);
+}
+
+// Select the lowest placement certified by the current empty cuboids.
+const Oriented *lowestSpace(const std::vector<AABB> &spaces, const std::vector<Oriented> &poses, double gap, Vec3 &at) {
+    const Vec3 padding{gap, gap, gap};
+    const Oriented *chosen = nullptr;
+    std::tuple<double, double, double, double> bestScore;
+    for (const auto &space : spaces) {
+        const Vec3 room = space.max - space.min;
+        for (const auto &pose : poses) {
+            const Vec3 e = pose.box.max - pose.box.min + padding;
+            if (e.x > room.x || e.y > room.y || e.z > room.z)
+                continue;
+            auto score = std::make_tuple(space.min.z + e.z, space.min.y, space.min.x, room.x - e.x);
+            if (!chosen || score < bestScore) {
+                chosen = &pose;
+                bestScore = score;
+                at = space.min;
+            }
+        }
+    }
+    return chosen;
+}
+
+// Build a feasible incumbent from actual empty spaces before the mesh search.
+// Inflating the positive sides of every box and of the container gives part-to-part
+// clearance while still allowing an original part to touch either wall.
+void packEmptySpaces(const std::vector<Mesh> &meshes, const PackingOptions &o,
+                     const std::vector<std::vector<Oriented>> &poses, const std::vector<size_t> &order, State &state,
+                     PackingResult &best, const std::function<bool()> &expired) {
+    const Vec3 padding{o.gap, o.gap, o.gap};
+    std::vector<AABB> spaces{{{0, 0, 0}, Vec3{o.size.x, o.size.y, best.occupiedHeight} + padding}};
+    State trial = state;
+    std::vector<size_t> placed;
+    for (size_t i : order) {
+        if (expired())
+            return;
+        Vec3 at{};
+        const Oriented *chosen = lowestSpace(spaces, poses[i], o.gap, at);
+        double lowestTop = chosen ? at.z + height(chosen->box) : best.occupiedHeight;
+        // For broad parts, rectangular envelopes may overlap at every possible XY
+        // position. Try actual meshes at opposing bed walls before accepting a new layer.
+        // Examine all floor/face levels in order, including the floor at every orientation.
+        const Vec3 flat = poses[i].front().box.max - poses[i].front().box.min;
+        if (flat.x > o.size.x / 2 && flat.y > o.size.y / 2) {
+            std::vector<double> levels{0};
+            for (size_t j : placed)
+                levels.push_back(trial.boxes[j].max.z + o.gap);
+            std::sort(levels.begin(), levels.end());
+            levels.erase(std::unique(levels.begin(), levels.end()), levels.end());
+            for (double z : levels) {
+                if (expired())
+                    return;
+                if (z + flat.z >= lowestTop)
+                    break;
+                for (const auto &pose : poses[i]) {
+                    const Vec3 e = pose.box.max - pose.box.min;
+                    if (z + e.z >= lowestTop)
+                        continue;
+                    for (double y : {0., std::max(0., o.size.y - e.y)}) {
+                        for (double x : {0., std::max(0., o.size.x - e.x)}) {
+                            place(trial, i, 0, pose, {x, y, z});
+                            if (std::any_of(placed.begin(), placed.end(),
+                                            [&](size_t j) { return conflict(meshes, trial, i, j, o.gap); }))
+                                continue;
+                            at = {x, y, z};
+                            chosen = &pose;
+                            lowestTop = z + e.z;
+                            break;
+                        }
+                        if (chosen == &pose && at.z == z)
+                            break;
+                    }
+                }
+            }
+        }
+        if (!chosen)
+            return;
+        place(trial, i, 0, *chosen, at);
+        placed.push_back(i);
+        const AABB &box = trial.boxes[i];
+        occupy(spaces, {box.min, box.max + padding});
+    }
+    const double z = top(trial);
+    if (z < best.occupiedHeight) {
+        best.occupiedHeight = z;
+        state = std::move(trial);
+        best.placements = state.placements;
+    }
+}
+
 void annealHeight(const std::vector<Mesh> &meshes, const PackingOptions &o,
-                  const std::vector<std::vector<Oriented>> &poses, State &state, std::mt19937 &rng,
-                  double lowerBound, const std::function<double()> &elapsed, const std::function<void()> &report,
-                  PackingResult &best) {
+                  const std::vector<std::vector<Oriented>> &poses, State &state, std::mt19937 &rng, double lowerBound,
+                  const std::function<double()> &elapsed, const std::function<void()> &report, PackingResult &best) {
     std::uniform_real_distribution<double> unit(0, 1);
     const size_t n = meshes.size();
     const double scale = std::max({lowerBound, o.gap, best.baselineHeight / n});
     std::vector<Oriented> currentPoses;
-    for (const auto &part : poses)
-        currentPoses.push_back(part.front());
+    currentPoses.reserve(n);
+    for (size_t i = 0; i < n; ++i) {
+        const auto &t = state.placements[i].transform;
+        currentPoses.push_back({t.rot, state.matrices[i], {state.boxes[i].min - t.pos, state.boxes[i].max - t.pos}});
+    }
+
     while (best.occupiedHeight > lowerBound && elapsed() < o.seconds) {
         ++best.iterations;
         report();
@@ -332,7 +458,8 @@ void annealHeight(const std::vector<Mesh> &meshes, const PackingOptions &o,
         // Sample wall, face, arbitrary and current coordinates independently, including below overhangs.
         auto coordinate = [&](double limit, double extent, double current, double lo, double hi) {
             const double available = std::max(0.0, limit - extent);
-            const double choices[] = {0, available, current, lo, hi + o.gap, lo - extent - o.gap, unit(rng) * available};
+            const double choices[] = {
+                0, available, current, lo, hi + o.gap, lo - extent - o.gap, unit(rng) * available};
             return std::clamp(choices[rng() % 7], 0.0, available);
         };
         Vec3 pos{coordinate(o.size.x, e.x, oldBox.min.x, anchor.min.x, anchor.max.x),
@@ -370,6 +497,89 @@ void annealHeight(const std::vector<Mesh> &meshes, const PackingOptions &o,
     }
 }
 
+// Lower pieces even when another piece pins the maximum height. Reconstruct from
+// the best complete placement: the search may have ended on a rejected candidate.
+void compactHeight(const std::vector<Mesh> &meshes, const PackingOptions &o,
+                   const std::vector<std::vector<Oriented>> &poses, PackingResult &best,
+                   const std::function<double()> &elapsed) {
+    const double gap = o.gap;
+    auto expired = [&] { return elapsed() >= o.seconds; };
+    State state = makeState(meshes, best.placements);
+    std::vector<size_t> order(meshes.size());
+    std::iota(order.begin(), order.end(), 0);
+    // Remove one high part at a time and search every maximal empty cuboid
+    // left by the others. This can lower the incumbent without rebuilding it.
+    std::stable_sort(order.begin(), order.end(),
+                     [&](size_t a, size_t b) { return state.boxes[a].max.z > state.boxes[b].max.z; });
+    const Vec3 padding{gap, gap, gap};
+    for (size_t i : order) {
+        if (elapsed() >= 0.98 * o.seconds)
+            break;
+        const AABB previous = state.boxes[i];
+        if (previous.max.z <= height(poses[i].front().box) || previous.volume() == 0)
+            continue;
+        std::vector<AABB> spaces{{{0, 0, 0}, Vec3{o.size.x, o.size.y, previous.max.z} + padding}};
+        for (size_t j = 0; j < meshes.size(); ++j) {
+            if (j != i)
+                occupy(spaces, {state.boxes[j].min, state.boxes[j].max + padding});
+            if (elapsed() >= 0.98 * o.seconds)
+                break;
+        }
+        if (elapsed() >= 0.98 * o.seconds)
+            break;
+        Vec3 at;
+        const Oriented *choice = lowestSpace(spaces, poses[i], gap, at);
+        if (choice && at.z + height(choice->box) < previous.max.z - 1e-10 * previous.max.z) {
+            const Placement saved = state.placements[i];
+            const Mat3 matrix = state.matrices[i];
+            place(state, i, 0, *choice, at);
+            if (std::any_of(order.begin(), order.end(),
+                            [&](size_t j) { return i != j && conflict(meshes, state, i, j, gap); })) {
+                state.boxes[i] = previous;
+                state.placements[i] = saved;
+                state.matrices[i] = matrix;
+            }
+        }
+    }
+    std::stable_sort(order.begin(), order.end(),
+                     [&](size_t a, size_t b) { return state.boxes[a].min.z < state.boxes[b].min.z; });
+    for (size_t i : order) {
+        if (expired())
+            break;
+        const AABB old = state.boxes[i];
+        if (old.min.z <= 0)
+            continue;
+        const double originalZ = state.placements[i].transform.pos.z;
+        std::vector<size_t> near;
+        std::vector<double> levels{0};
+        for (size_t j = 0; j < meshes.size(); ++j) {
+            const AABB &b = state.boxes[j];
+            if (i == j || b.min.x > old.max.x + gap || old.min.x > b.max.x + gap || b.min.y > old.max.y + gap ||
+                old.min.y > b.max.y + gap || b.min.z > old.max.z + gap)
+                continue;
+            near.push_back(j);
+            if (b.max.z + gap < old.min.z)
+                levels.push_back(b.max.z + gap);
+        }
+        std::sort(levels.begin(), levels.end());
+        levels.erase(std::unique(levels.begin(), levels.end()), levels.end());
+        for (double z : levels) {
+            if (expired())
+                break;
+            const double drop = old.min.z - z;
+            state.boxes[i].min.z = z;
+            state.boxes[i].max.z = old.max.z - drop;
+            state.placements[i].transform.pos.z = originalZ - drop;
+            if (std::none_of(near.begin(), near.end(), [&](size_t j) { return conflict(meshes, state, i, j, gap); }))
+                break;
+            state.boxes[i] = old;
+            state.placements[i].transform.pos.z = originalZ;
+        }
+    }
+    best.occupiedHeight = top(state);
+    best.placements = std::move(state.placements);
+}
+
 PackingResult minimizeHeight(const std::vector<Mesh> &meshes, const PackingOptions &o,
                              const std::vector<std::vector<Oriented>> &poses, State &state, std::mt19937 &rng,
                              const ProgressCallback &progress, Clock::time_point preparationStart) {
@@ -391,17 +601,67 @@ PackingResult minimizeHeight(const std::vector<Mesh> &meshes, const PackingOptio
             progress(percent, 1, 1);
         }
     };
-    if (o.algorithm == PackingAlgorithm::Anneal) {
-        annealHeight(meshes, o, poses, state, rng, lowerBound, elapsed, report, best);
-    } else {
+    // A shelf always supplies a complete fallback, even with a sub-millisecond budget.
+    // Flat sheets need the shelf's roundoff spacing when zero-gap contacts are ambiguous.
+    if (best.occupiedHeight > lowerBound &&
+        std::none_of(poses.begin(), poses.end(), [](const auto &part) { return part.front().box.volume() == 0; })) {
+        std::vector<size_t> order(poses.size());
+        std::iota(order.begin(), order.end(), 0);
+        const auto seedExpired = [&]() { return elapsed() >= 0.30 * o.seconds; };
+        std::vector<size_t> bestOrder = order;
+        for (int pass = 0; !seedExpired() && best.occupiedHeight > lowerBound; ++pass) {
+            if (pass < 3) {
+                auto priority = [&](size_t i) {
+                    const auto &box = poses[i].front().box;
+                    const Vec3 e = box.max - box.min;
+                    if (pass == 0)
+                        return e.x * e.y;
+                    if (pass == 1)
+                        return box.volume();
+                    return e.z;
+                };
+                std::stable_sort(order.begin(), order.end(),
+                                 [&](size_t i, size_t j) { return priority(i) > priority(j); });
+            } else {
+                order = bestOrder;
+                if (pass % 5 == 0) {
+                    std::shuffle(order.begin(), order.end(), rng);
+                } else {
+                    for (size_t k = 0; k <= order.size() / 10; ++k)
+                        std::swap(order[rng() % order.size()], order[rng() % order.size()]);
+                }
+            }
+            const double previous = best.occupiedHeight;
+            packEmptySpaces(meshes, o, poses, order, state, best, seedExpired);
+            if (best.occupiedHeight < previous)
+                bestOrder = order;
+        }
+    }
+    auto searchUntil = [&](double seconds) {
+        if (elapsed() >= seconds || best.occupiedHeight <= lowerBound)
+            return;
         PackingOptions search = o;
-        auto expired = [&]() { return elapsed() >= o.seconds; };
-        while (best.occupiedHeight > lowerBound && !expired()) {
-            search.size.z = best.occupiedHeight;
-            if (!constructAttempt(meshes, search, poses, state, 1, rng, expired, best, report))
-                break;
-            best.occupiedHeight = top(state);
-            best.placements = state.placements;
+        search.seconds = seconds;
+        if (o.algorithm == PackingAlgorithm::Anneal) {
+            annealHeight(meshes, search, poses, state, rng, lowerBound, elapsed, report, best);
+        } else {
+            auto expired = [&]() { return elapsed() >= seconds; };
+            while (best.occupiedHeight > lowerBound && !expired()) {
+                search.size.z = best.occupiedHeight;
+                if (!constructAttempt(meshes, search, poses, state, 1, rng, expired, best, report))
+                    break;
+                best.occupiedHeight = top(state);
+                best.placements = state.placements;
+            }
+        }
+    };
+    searchUntil(0.90 * o.seconds);
+    if (elapsed() < o.seconds) {
+        compactHeight(meshes, o, poses, best, elapsed);
+        if (best.occupiedHeight > lowerBound && elapsed() < o.seconds) {
+            // An early end to compaction leaves time to improve the compacted placement.
+            state = makeState(meshes, best.placements);
+            searchUntil(o.seconds);
         }
     }
     best.searchSeconds = elapsed();

@@ -93,12 +93,16 @@ and an open top. Omit `--height`. For a 210 × 220 mm base and 2 mm between part
     -t 600 --seed 42 -m layout.txt model-a.obj model-b.obj
 ```
 
-Both algorithms start with the same shelf layout and use the 24 right-angle
-orientations that fit the footprint. Annealing directly scores changes in the
+Both algorithms keep a complete shelf layout as a fallback and use the 24 right-angle
+orientations that fit the footprint. They try different insertion orders in maximal
+empty cuboids. Broad parts also get exact mesh tests at opposite bed walls, where
+two parts with overlapping bounds can share a layer. Annealing directly scores changes in the
 highest occupied Z, using the moved part’s height to break ties. Constructive
 search prioritizes low placements and backtracks when a partial layout cannot
 improve the best height. Each returns the shortest complete, clearance-checked
-layout it found. This geometry objective permits suspended parts.
+layout it found. With the remaining time it tries moving the highest parts into
+empty spaces and lowering parts in place.
+This geometry objective permits suspended parts.
 
 In the JSON manifest, `objective` is `height`, `height` is the final occupied
 height in input units, and `baseline_height` is the starting shelf height.
