@@ -365,59 +365,20 @@ const Oriented *lowestSpace(const std::vector<AABB> &spaces, const std::vector<O
 // Build a feasible incumbent from actual empty spaces before the mesh search.
 // Inflating the positive sides of every box and of the container gives part-to-part
 // clearance while still allowing an original part to touch either wall.
-void packEmptySpaces(const std::vector<Mesh> &meshes, const PackingOptions &o,
-                     const std::vector<std::vector<Oriented>> &poses, const std::vector<size_t> &order, State &state,
-                     PackingResult &best, const std::function<bool()> &expired) {
+void packEmptySpaces(const PackingOptions &o, const std::vector<std::vector<Oriented>> &poses,
+                     const std::vector<size_t> &order, State &state, PackingResult &best,
+                     const std::function<bool()> &expired) {
     const Vec3 padding{o.gap, o.gap, o.gap};
     std::vector<AABB> spaces{{{0, 0, 0}, Vec3{o.size.x, o.size.y, best.occupiedHeight} + padding}};
     State trial = state;
-    std::vector<size_t> placed;
     for (size_t i : order) {
         if (expired())
             return;
         Vec3 at{};
         const Oriented *chosen = lowestSpace(spaces, poses[i], o.gap, at);
-        double lowestTop = chosen ? at.z + height(chosen->box) : best.occupiedHeight;
-        // For broad parts, rectangular envelopes may overlap at every possible XY
-        // position. Try actual meshes at opposing bed walls before accepting a new layer.
-        // Examine all floor/face levels in order, including the floor at every orientation.
-        const Vec3 flat = poses[i].front().box.max - poses[i].front().box.min;
-        if (flat.x > o.size.x / 2 && flat.y > o.size.y / 2) {
-            std::vector<double> levels{0};
-            for (size_t j : placed)
-                levels.push_back(trial.boxes[j].max.z + o.gap);
-            std::sort(levels.begin(), levels.end());
-            levels.erase(std::unique(levels.begin(), levels.end()), levels.end());
-            for (double z : levels) {
-                if (expired())
-                    return;
-                if (z + flat.z >= lowestTop)
-                    break;
-                for (const auto &pose : poses[i]) {
-                    const Vec3 e = pose.box.max - pose.box.min;
-                    if (z + e.z >= lowestTop)
-                        continue;
-                    for (double y : {0., std::max(0., o.size.y - e.y)}) {
-                        for (double x : {0., std::max(0., o.size.x - e.x)}) {
-                            place(trial, i, 0, pose, {x, y, z});
-                            if (std::any_of(placed.begin(), placed.end(),
-                                            [&](size_t j) { return conflict(meshes, trial, i, j, o.gap); }))
-                                continue;
-                            at = {x, y, z};
-                            chosen = &pose;
-                            lowestTop = z + e.z;
-                            break;
-                        }
-                        if (chosen == &pose && at.z == z)
-                            break;
-                    }
-                }
-            }
-        }
         if (!chosen)
             return;
         place(trial, i, 0, *chosen, at);
-        placed.push_back(i);
         const AABB &box = trial.boxes[i];
         occupy(spaces, {box.min, box.max + padding});
     }
@@ -632,7 +593,7 @@ PackingResult minimizeHeight(const std::vector<Mesh> &meshes, const PackingOptio
                 }
             }
             const double previous = best.occupiedHeight;
-            packEmptySpaces(meshes, o, poses, order, state, best, seedExpired);
+            packEmptySpaces(o, poses, order, state, best, seedExpired);
             if (best.occupiedHeight < previous)
                 bestOrder = order;
         }
