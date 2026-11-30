@@ -16,7 +16,7 @@ jobs:
     strategy:
       matrix:
         include:
-          # Static runtimes so the binaries, also bundled in the Blender extension, run without extra installs
+          # Static runtimes so the binaries (also bundled by 3d-packing-extension) run without extra installs
           - os: ubuntu-latest
             artifact_name: packer-linux
             executable: packer
@@ -58,20 +58,11 @@ jobs:
           cd build
           mv ${{ matrix.executable }} ../${{ matrix.artifact_name }}
 
-      - name: Package Blender extension
-        shell: bash
-        run: |
-          version="${GITHUB_REF_NAME#v}"
-          [[ "$GITHUB_REF" == refs/tags/v* ]] || version="0.0.0-dev+${GITHUB_SHA::7}"
-          python blender/build_extension.py --binary ${{ matrix.artifact_name }} --platform ${{ matrix.platform }} --version "$version" --output-dir .
-
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.artifact_name }}
-          path: |
-            ${{ matrix.artifact_name }}
-            mesh_packer-*.zip
+          path: ${{ matrix.artifact_name }}
 
   release:
     name: Create GitHub Release

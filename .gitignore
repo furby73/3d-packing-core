@@ -8,9 +8,8 @@ out/
 
 .vscode/*.log
 
-# Blender extension builds
+# Python caches and local packaging output
 dist/
-blender/mesh_packer/bin/
 __pycache__/
 
 # Downloaded benchmark assets and local results

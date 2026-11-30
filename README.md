@@ -6,7 +6,7 @@ length and height. Parts may rotate and translate; their geometry is never scale
 inflated or simplified.
 
 The solver tries **one container, then two, then three**, stopping at the first
-feasible result. Select the search with `--algorithm` (also available in Blender):
+feasible result. Select the search with `--algorithm` (also available in the Blender extension):
 
 - `anneal` (default): simulated annealing moves and rotates parts and can transfer
   them between any of the currently allowed containers. Proposals usually target
@@ -32,8 +32,7 @@ container count is proven impossible. Global optimality is not guaranteed.
 
 ## Build and test
 
-Requires CMake 3.14+, a C++17 compiler, Git and, for the CLI and extension-protocol
-tests, Python 3. CMake downloads tinyobjloader on the first build.
+Requires CMake 3.14+, a C++17 compiler, Git and, for the CLI tests, Python 3. CMake downloads tinyobjloader on the first build.
 
 ```sh
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
@@ -131,38 +130,12 @@ BVHs are built once and queried in relative local coordinates.
 
 ## Blender extension
 
-Install the matching `mesh_packer` ZIP via **Edit > Preferences > Get Extensions >
-Install from Disk**. In the 3D Viewport sidebar (`N`), open **Packing**:
-
-1. Set **Width (X)**, **Length (Y)**, **Height (Z)** and **Part Gap**.
-2. Choose the algorithm, set the improvement time budget and click **Pack All Meshes**.
-3. Inspect the container outlines and packed models. Containers are displayed beside
-   one another; each model's `mesh_packer_bin` property identifies its container
-   (one-based). Outlines are empties in a new **Packing Containers** collection, so
-   they are not included in subsequent packing runs.
-
-The add-on exports evaluated meshes in world coordinates using Blender's scene
-units, passes those same units to the solver, and applies only rigid transforms.
-Original mesh data, parent relationships and modifiers remain in place. Progress is
-shown in the status bar together with the container count being attempted; Esc
-cancels the background process. Ctrl+Z undoes the result.
-A failed run does not apply placements. Moving or renaming an object while a job is
-running causes its result to be rejected. Update the executable and add-on together;
-old solvers do not support the required container arguments and output manifest.
-
-Build a local installable ZIP:
-
-```sh
-python blender/build_extension.py --binary build/packer --version 0.1.0 \
-    --platform linux-x64 --output-dir dist
-```
-
-Run the integration smoke test with an installed Blender executable:
-
-```sh
-blender --background --factory-startup --python-exit-code 1 \
-    --python tests/blender_smoke.py -- /absolute/path/to/build/packer
-```
+The Blender add-on lives in
+[3d-packing-extension](https://github.com/furby73/3d-packing-extension). It bundles the
+`packer-*` executables from this repository's releases, so the asset names, the command
+line above and the version 1 JSON manifest are its interface: change them together with
+the extension. Release builds keep `--width/--length/--height/--gap`, `--algorithm`,
+`-t`, `-m`, `--manifest` and the `Prog: N%` progress lines stable.
 
 ## Downloaded-model benchmarks
 
