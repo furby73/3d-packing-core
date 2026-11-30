@@ -95,8 +95,10 @@ and an open top. Omit `--height`. For a 210 × 220 mm base and 2 mm between part
 
 Both algorithms keep a complete shelf layout as a fallback and use the 24 right-angle
 orientations that fit the footprint. They try different insertion orders in maximal
-empty cuboids. Annealing moves or rotates a part in the current layout and scores
-the change in overall height, using the moved part’s height to break ties. Constructive
+empty cuboids. Annealing tries local slides along one axis as well as moves across
+the footprint and rotations. It scores the overall height plus the mean height of
+the parts’ tops, checks clearance before accepting a move, and restarts from the
+shortest legal layout after a period without improvement. Constructive
 search prioritizes low placements and backtracks when a partial layout cannot
 improve the best height. Each returns the shortest complete, clearance-checked
 layout it found. With the remaining time it tries moving the highest parts into

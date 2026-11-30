@@ -403,9 +403,21 @@ void annealHeight(const std::vector<Mesh> &meshes, const PackingOptions &o,
         currentPoses.push_back({t.rot, state.matrices[i], {state.boxes[i].min - t.pos, state.boxes[i].max - t.pos}});
     }
 
+    State incumbent = state;
+    auto incumbentPoses = currentPoses;
+    const double start = elapsed();
+    const double duration = o.seconds - start;
+    size_t stalled = 0;
     while (best.occupiedHeight > lowerBound && elapsed() < o.seconds) {
         ++best.iterations;
         report();
+        // Give each part a chance to move, then resume from the shortest feasible packing.
+        if (++stalled > 12 * n) {
+            state = incumbent;
+            currentPoses = incumbentPoses;
+            stalled = 0;
+            ++best.restarts;
+        }
         const auto highest = std::max_element(state.boxes.begin(), state.boxes.end(),
                                               [](const AABB &a, const AABB &b) { return a.max.z < b.max.z; });
         const size_t i = unit(rng) < 0.4 ? static_cast<size_t>(highest - state.boxes.begin()) : rng() % n;
@@ -413,43 +425,61 @@ void annealHeight(const std::vector<Mesh> &meshes, const PackingOptions &o,
         const AABB oldBox = state.boxes[i];
         const Placement old = state.placements[i];
         const Mat3 oldMatrix = state.matrices[i];
-        const Oriented &pose = unit(rng) < 0.35 ? poses[i][rng() % poses[i].size()] : currentPoses[i];
-        const Vec3 e = pose.box.max - pose.box.min;
-        const auto &anchor = state.boxes[rng() % n];
-        // Sample wall, face, arbitrary and current coordinates independently, including below overhangs.
-        auto coordinate = [&](double limit, double extent, double current, double lo, double hi) {
-            const double available = std::max(0.0, limit - extent);
-            const double choices[] = {
-                0, available, current, lo, hi + o.gap, lo - extent - o.gap, unit(rng) * available};
-            return std::clamp(choices[rng() % 7], 0.0, available);
-        };
-        Vec3 pos{coordinate(o.size.x, e.x, oldBox.min.x, anchor.min.x, anchor.max.x),
-                 coordinate(o.size.y, e.y, oldBox.min.y, anchor.min.y, anchor.max.y), 0};
-        if (unit(rng) < 0.7)
-            pos.z = coordinate(currentTop + scale, e.z, oldBox.min.z, anchor.min.z, anchor.max.z);
-        place(state, i, 0, pose, pos);
-        double otherTop = 0;
-        bool valid = true;
-        for (size_t j = 0; j < n; ++j) {
-            if (j == i)
-                continue;
-            if (conflict(meshes, state, i, j, o.gap)) {
-                valid = false;
-                break;
-            }
-            otherTop = std::max(otherTop, state.boxes[j].max.z);
+        const Oriented *pose = &currentPoses[i];
+        Vec3 pos = oldBox.min;
+        if (unit(rng) < 0.5) {
+            // Single-axis translations can slide an interlocked part without disturbing the other two axes.
+            const Vec3 span = oldBox.max - oldBox.min;
+            const int axis = rng() % 3;
+            const double extent[] = {span.x, span.y, span.z};
+            double step = std::max(extent[axis], scale / 10) * std::pow(0.01, unit(rng));
+            if (unit(rng) < (axis == 2 ? 0.75 : 0.5))
+                step = -step;
+            if (axis == 0)
+                pos.x = std::clamp(pos.x + step, 0.0, std::max(0.0, o.size.x - span.x));
+            else if (axis == 1)
+                pos.y = std::clamp(pos.y + step, 0.0, std::max(0.0, o.size.y - span.y));
+            else
+                pos.z = std::max(0.0, pos.z + step);
+        } else {
+            if (unit(rng) < 0.35)
+                pose = &poses[i][rng() % poses[i].size()];
+            const Vec3 e = pose->box.max - pose->box.min;
+            const auto &anchor = state.boxes[rng() % n];
+            auto coordinate = [&](double limit, double extent, double current, double lo, double hi) {
+                const double available = std::max(0.0, limit - extent);
+                const double choices[] = {0, available, current, lo, hi + o.gap, lo - extent - o.gap,
+                                          unit(rng) * available};
+                return std::clamp(choices[rng() % 7], 0.0, available);
+            };
+            pos = {coordinate(o.size.x, e.x, oldBox.min.x, anchor.min.x, anchor.max.x),
+                   coordinate(o.size.y, e.y, oldBox.min.y, anchor.min.y, anchor.max.y), 0};
+            if (unit(rng) < 0.7)
+                pos.z = coordinate(currentTop + scale, e.z, oldBox.min.z, anchor.min.z, anchor.max.z);
         }
-        const double newTop = std::max(otherTop, state.boxes[i].max.z);
-        double change = newTop - currentTop;
-        if (change == 0)
-            change = (state.boxes[i].max.z - oldBox.max.z) / n;
-        const double temperature = scale * 0.25 * std::pow(0.01, elapsed() / o.seconds);
-        if (valid && (change <= 0 || unit(rng) < std::exp(-change / temperature))) {
-            currentPoses[i] = pose;
-            if (newTop < best.occupiedHeight) {
-                best.occupiedHeight = newTop;
-                best.placements = state.placements;
-            }
+        place(state, i, 0, *pose, pos);
+        const double newTop = top(state);
+        const double progress = (elapsed() - start) / duration;
+        const double temperature = scale * 0.025 * std::pow(0.05, progress);
+        const double limit = -temperature * std::log1p(-unit(rng));
+        // Only the moved part contributes to the change in the mean top height.
+        const double change = newTop - currentTop + (state.boxes[i].max.z - oldBox.max.z) / n;
+        const bool canImprove = newTop < best.occupiedHeight;
+        bool valid = canImprove || change <= limit;
+        for (size_t j = 0; valid && j < n; ++j)
+            if (j != i && conflict(meshes, state, i, j, o.gap))
+                valid = false;
+        // Preserve a shorter legal placement even if its mean height would make the walk reject it.
+        if (valid && canImprove) {
+            best.occupiedHeight = newTop;
+            best.placements = state.placements;
+            incumbent = state;
+            incumbentPoses = currentPoses;
+            incumbentPoses[i] = *pose;
+            stalled = 0;
+        }
+        if (valid && change <= limit) {
+            currentPoses[i] = *pose;
         } else {
             state.boxes[i] = oldBox;
             state.placements[i] = old;
