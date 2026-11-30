@@ -44,6 +44,17 @@ int main() {
         addBox(disconnected, {.03, .02, .05}, {.1, .1, .1});
         buildMeshAcceleration(disconnected);
         require(collision(outer, disconnected, {0, 0, 0}, 0), "Check every connected component for containment");
+        {
+            const auto enclosing = box({-21, -16, -11}, {21, 16, 11});
+            const auto nested = box({-3, -4, -5}, {3, 4, 5});
+            const Transform a{{10, 12, 14}, {270, 90, 0}};
+            const Transform b{{std::nextafter(16.0, 0.0), 12, 14}, {90, 270, 0}};
+            const Mat3 ra = a.getMatrix(), rb = b.getMatrix();
+            const AABB ba = computeTightAABB(enclosing, ra, a.pos), bb = computeTightAABB(nested, rb, b.pos);
+            require(meshesConflict(enclosing, ra, a.pos, ba, nested, rb, b.pos, bb, 0) &&
+                        meshesConflict(nested, rb, b.pos, bb, enclosing, ra, a.pos, ba, 0),
+                    "Flush rotated containment must be detected in either input order");
+        }
         Mesh a, b;
         a.vertices = {{0, 0, 0}, {2, 0, 0}, {0, 2, 0}};
         a.indices = {0, 1, 2};
@@ -57,6 +68,10 @@ int main() {
         require(!collision(a, a, {0, 0, .11}, .1), "Sufficient parallel-face clearance must pass");
         for (double scale : {1e-4, 1.0, 1e4}) {
             auto cube = box({0, 0, 0}, {scale, scale, scale});
+            auto inner = box({0, 0, 0}, {.2 * scale, .2 * scale, .2 * scale});
+            const Vec3 nested = {(1 - 1e-12) * scale, .6 * scale, .3 * scale};
+            require(collision(cube, inner, nested, 0, {0, 0, 180}),
+                    "A nested solid with its sample vertex just inside an outer face must collide");
             require(!collision(cube, cube, {scale, 0, 0}, 0), "Zero gap allows box face contact");
             require(collision(cube, cube, {.9 * scale, 0, 0}, 0), "Overlapping cubes must collide");
             require(collision(cube, cube, {1.099 * scale, 0, 0}, .1 * scale), "Sub-threshold distance must collide");
@@ -74,6 +89,14 @@ int main() {
         auto middle = box({-.2, .3, .3}, {.2, .7, .7});
         require(!collision(concave, middle, {0, 0, 0}, .2),
                 "Interlocking bounding boxes with clear surfaces must pass");
+        Mesh shell;
+        addBox(shell, {-2, -2, -2}, {2, 2, 2});
+        const size_t cavityStart = shell.indices.size();
+        addBox(shell, {-1, -1, -1}, {1, 1, 1});
+        std::reverse(shell.indices.begin() + cavityStart, shell.indices.end());
+        buildMeshAcceleration(shell);
+        require(!collision(shell, middle, {.8 - 1e-11, 0, 0}, 0),
+                "A part inside a cavity with a small positive separation must remain legal");
         // Two L-shaped plates span more than half the bed on both axes. Their
         // bounding boxes must overlap to attain the certified one-layer height.
         std::vector<Mesh> plates(2);
