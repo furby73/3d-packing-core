@@ -44,6 +44,17 @@ int main() {
         addBox(disconnected, {.03, .02, .05}, {.1, .1, .1});
         buildMeshAcceleration(disconnected);
         require(collision(outer, disconnected, {0, 0, 0}, 0), "Check every connected component for containment");
+        {
+            const auto enclosing = box({-21, -16, -11}, {21, 16, 11});
+            const auto nested = box({-3, -4, -5}, {3, 4, 5});
+            const Transform a{{10, 12, 14}, {270, 90, 0}};
+            const Transform b{{std::nextafter(16.0, 0.0), 12, 14}, {90, 270, 0}};
+            const Mat3 ra = a.getMatrix(), rb = b.getMatrix();
+            const AABB ba = computeTightAABB(enclosing, ra, a.pos), bb = computeTightAABB(nested, rb, b.pos);
+            require(meshesConflict(enclosing, ra, a.pos, ba, nested, rb, b.pos, bb, 0) &&
+                        meshesConflict(nested, rb, b.pos, bb, enclosing, ra, a.pos, ba, 0),
+                    "Flush rotated containment must be detected in either input order");
+        }
         Mesh a, b;
         a.vertices = {{0, 0, 0}, {2, 0, 0}, {0, 2, 0}};
         a.indices = {0, 1, 2};
@@ -57,6 +68,10 @@ int main() {
         require(!collision(a, a, {0, 0, .11}, .1), "Sufficient parallel-face clearance must pass");
         for (double scale : {1e-4, 1.0, 1e4}) {
             auto cube = box({0, 0, 0}, {scale, scale, scale});
+            auto inner = box({0, 0, 0}, {.2 * scale, .2 * scale, .2 * scale});
+            const Vec3 nested = {(1 - 1e-12) * scale, .6 * scale, .3 * scale};
+            require(collision(cube, inner, nested, 0, {0, 0, 180}),
+                    "A nested solid with its sample vertex just inside an outer face must collide");
             require(!collision(cube, cube, {scale, 0, 0}, 0), "Zero gap allows box face contact");
             require(collision(cube, cube, {.9 * scale, 0, 0}, 0), "Overlapping cubes must collide");
             require(collision(cube, cube, {1.099 * scale, 0, 0}, .1 * scale), "Sub-threshold distance must collide");
@@ -74,18 +89,40 @@ int main() {
         auto middle = box({-.2, .3, .3}, {.2, .7, .7});
         require(!collision(concave, middle, {0, 0, 0}, .2),
                 "Interlocking bounding boxes with clear surfaces must pass");
+        Mesh shell;
+        addBox(shell, {-2, -2, -2}, {2, 2, 2});
+        const size_t cavityStart = shell.indices.size();
+        addBox(shell, {-1, -1, -1}, {1, 1, 1});
+        std::reverse(shell.indices.begin() + cavityStart, shell.indices.end());
+        buildMeshAcceleration(shell);
+        require(!collision(shell, middle, {.8 - 1e-11, 0, 0}, 0),
+                "A part inside a cavity with a small positive separation must remain legal");
+        // Two L-shaped plates span more than half the bed on both axes. Their
+        // bounding boxes must overlap to attain the certified one-layer height.
+        std::vector<Mesh> plates(2);
+        for (auto &plate : plates) {
+            addBox(plate, {0, 0, 0}, {12, 2, 1});
+            addBox(plate, {0, 2, 0}, {2, 12, 1});
+            buildMeshAcceleration(plate);
+        }
+        for (auto method : {PackingAlgorithm::Constructive, PackingAlgorithm::Anneal}) {
+            PackingOptions sheetOptions{{18, 18, 0}, .25, .2, 42, method, PackingObjective::Height};
+            const auto layer = packMeshes(plates, sheetOptions);
+            require(std::abs(layer.occupiedHeight - 1) < 1e-8, "Broad plates can share one layer with clearance");
+            validatePacking(plates, sheetOptions, layer);
+        }
         std::vector<Mesh> cubes;
         for (int i = 0; i < 8; ++i)
             cubes.push_back(box({0, 0, 0}, {1, 1, 1}));
         PackingOptions options{{2, 2, 2}, 0, .1};
         auto result = packMeshes(cubes, options);
         require(result.binCount == 1, "Eight unit cubes must fit exactly in one 2x2x2 bin");
-        require(result.attemptedBinCounts == std::vector<size_t>{1}, "One-bin result must try one first");
+        require(result.attemptedBinCounts == std::vector<size_t>{1}, "One greedy bin already attains the lower bound");
         validatePacking(cubes, options, result);
         cubes.push_back(box({0, 0, 0}, {1, 1, 1}));
         result = packMeshes(cubes, options);
         require(result.binCount == 2, "Nine unit cubes need two 2x2x2 bins");
-        require(result.attemptedBinCounts == std::vector<size_t>({1, 2}), "Try one before two containers");
+        require(result.attemptedBinCounts == std::vector<size_t>{2}, "Annealing starts with both greedy bins available");
         validatePacking(cubes, options, result);
         std::vector<Mesh> four;
         for (int i = 0; i < 4; ++i)
@@ -108,10 +145,9 @@ int main() {
                 reported.push_back(target);
         });
         require(result.binCount == 3, "Three full-size parts require three containers");
-        require(result.attemptedBinCounts == std::vector<size_t>({1, 2, 3}),
-                "Container counts must increase sequentially");
-        require(reported == result.attemptedBinCounts, "Progress must expose the actual ascending attempts");
-        require(!result.usedFallback, "Known feasible upper-bound attempt is a successful result");
+        require(result.attemptedBinCounts == std::vector<size_t>{3}, "Run one search over the greedy bins");
+        require(reported == result.attemptedBinCounts, "Progress must report the same bin limit as the manifest");
+        require(!result.usedFallback, "A completed walk must return its feasible incumbent");
         validatePacking(three, options, result);
         std::vector<Mesh> rectangular;
         rectangular.push_back(box({0, 0, 0}, {2, 1, 1}));

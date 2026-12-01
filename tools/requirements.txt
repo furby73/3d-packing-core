@@ -1,0 +1,6 @@
+numpy>=2
+scipy
+trimesh
+python-fcl
+rtree
+fast-simplification

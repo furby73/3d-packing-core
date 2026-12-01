@@ -2,6 +2,7 @@
 
 #include <algorithm>
 #include <cmath>
+#include <limits>
 #include <numeric>
 #include <stdexcept>
 
@@ -165,13 +166,13 @@ bool rayBox(const Vec3 &o, const Vec3 &d, const AABB &b) {
     return true;
 }
 
-void rayHits(const BVHNode &node, const Mesh &mesh, const Vec3 &o, const Vec3 &d, double eps,
+void rayHits(const BVHNode &node, const Mesh &mesh, const Vec3 &o, const Vec3 &d,
              std::vector<double> &hits) {
     if (!rayBox(o, d, node.box))
         return;
     if (!node.isLeaf()) {
-        rayHits(*node.left, mesh, o, d, eps, hits);
-        rayHits(*node.right, mesh, o, d, eps, hits);
+        rayHits(*node.left, mesh, o, d, hits);
+        rayHits(*node.right, mesh, o, d, hits);
         return;
     }
     for (int i : node.tri_indices) {
@@ -184,7 +185,7 @@ void rayHits(const BVHNode &node, const Mesh &mesh, const Vec3 &o, const Vec3 &d
         const double u = dot(s, h) / det;
         const Vec3 q = cross(s, e);
         const double v = dot(d, q) / det, t = dot(f, q) / det;
-        if (u >= -1e-12 && v >= -1e-12 && u + v <= 1 + 1e-12 && t > eps)
+        if (u >= -1e-12 && v >= -1e-12 && u + v <= 1 + 1e-12 && t > 0)
             hits.push_back(t);
     }
 }
@@ -199,7 +200,7 @@ bool inside(const Mesh &mesh, const Vec3 &point, double eps) {
     int votes = 0;
     for (const Vec3 &d : directions) {
         std::vector<double> hits;
-        rayHits(*mesh.bvh_root, mesh, point, d, eps, hits);
+        rayHits(*mesh.bvh_root, mesh, point, d, hits);
         std::sort(hits.begin(), hits.end());
         int unique = 0;
         double previous = -1e300;
@@ -211,6 +212,20 @@ bool inside(const Mesh &mesh, const Vec3 &point, double eps) {
         votes += unique % 2;
     }
     return votes >= 2;
+}
+
+bool onSurface(const BVHNode &node, const Mesh &mesh, const Vec3 &p, double toleranceSq) {
+    if (boxDistanceSq({p, p}, node.box) > toleranceSq)
+        return false;
+    if (!node.isLeaf())
+        return onSurface(*node.left, mesh, p, toleranceSq) || onSurface(*node.right, mesh, p, toleranceSq);
+    for (int face : node.tri_indices) {
+        const Vec3 tri[] = {mesh.vertices[mesh.indices[3 * face]], mesh.vertices[mesh.indices[3 * face + 1]],
+                            mesh.vertices[mesh.indices[3 * face + 2]]};
+        if (pointTriangleSq(p, tri) <= toleranceSq)
+            return true;
+    }
+    return false;
 }
 
 std::unique_ptr<BVHNode> build(const Mesh &mesh, const std::vector<Vec3> &centers, std::vector<int> &tris, size_t begin,
@@ -291,7 +306,8 @@ AABB computeTightAABB(const Mesh &mesh, const Mat3 &mat, const Vec3 &pos) {
 
 bool meshesConflict(const Mesh &a, const Mat3 &ra, const Vec3 &pa, const AABB &ba, const Mesh &b, const Mat3 &rb,
                     const Vec3 &pb, const AABB &bb, double gap) {
-    const double eps = 1e-9 * std::max({(ba.max - ba.min).length(), (bb.max - bb.min).length(), gap, 1e-12});
+    const double scale = std::max({(ba.max - ba.min).length(), (bb.max - bb.min).length(), gap, 1e-12});
+    const double eps = 1e-9 * scale;
     // Allow exact wall-to-wall box contact at zero clearance. No solid interiors
     // can overlap when their bounding boxes only touch on an axis.
     if (gap == 0 && ba.volume() > 0 && bb.volume() > 0 &&
@@ -306,11 +322,17 @@ bool meshesConflict(const Mesh &a, const Mat3 &ra, const Vec3 &pa, const AABB &b
     const Vec3 translation = ra.transposeTransform(pb - pa);
     if (surfaceConflict(*a.bvh_root, a, *b.bvh_root, b, relative, translation, effectiveGap * effectiveGap))
         return true;
+    // A contained component's sample can lie on the enclosing surface to roundoff.
+    // Ray parity alone is undefined there, especially after a relative rotation.
+    const double roundoff = 64 * std::numeric_limits<double>::epsilon() * scale;
+    auto contained = [&](const Mesh &mesh, const Vec3 &p) {
+        return inside(mesh, p, eps) || onSurface(*mesh.bvh_root, mesh, p, roundoff * roundoff);
+    };
     for (int v : a.componentVertices)
-        if (inside(b, rb.transposeTransform(ra.transform(a.vertices[v]) + pa - pb), eps))
+        if (contained(b, rb.transposeTransform(ra.transform(a.vertices[v]) + pa - pb)))
             return true;
     for (int v : b.componentVertices)
-        if (inside(a, ra.transposeTransform(rb.transform(b.vertices[v]) + pb - pa), eps))
+        if (contained(a, ra.transposeTransform(rb.transform(b.vertices[v]) + pb - pa)))
             return true;
     return false;
 }
