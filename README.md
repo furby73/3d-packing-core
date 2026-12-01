@@ -5,30 +5,33 @@ surface distance between parts. Every container has the requested maximum width,
 length and height. Parts may rotate and translate; their geometry is never scaled,
 inflated or simplified.
 
-The solver tries **one container, then two, then three**, stopping at the first
-feasible result. Select the search with `--algorithm` (also available in Blender):
+Select the search with `--algorithm` (also available in Blender).
 
-- `anneal` (default): simulated annealing moves and rotates parts and can transfer
-  them between any of the currently allowed containers. Proposals usually target
-  a part involved in a collision or clearance violation; transfers prefer less
-  populated containers.
+- `anneal` (default) starts from the greedy layout and runs one search. For fixed
+  bins, all greedy bins stay available throughout the run. A move can empty or
+  reopen a bin. Both objectives use the same temperature, collision penalty and
+  two equally likely moves. A nudge keeps the orientation and moves along one
+  random axis by up to the part’s extent, favoring short distances. A reinsertion
+  within a bin holds X or Y fixed and looks for the lowest fitting space. In
+  open-height mode its ceiling is the previous top of the part. A transfer to
+  another bin uses the greedy placement routine across that bin’s available
+  space and prepared orientations, with the proposed pose as a fallback.
+  The walk favors the highest part for height, or the highest part among the
+  least populated occupied bins for bin count. It also prioritizes conflicting
+  parts. After 12 iterations per part without an improved feasible layout, it
+  resumes from the best layout at the current temperature.
 - `constructive`: randomized insertion with bounded backtracking. Each prefix
   satisfies all constraints. It varies insertion order, tries wall/face coordinates
   and nearby jittered positions, and searches both axis and free rotations. On a
   dead end it undoes up to three insertions (at most 32 backtracks per restart),
   then starts a new order. It has no temperature or overlap-acceptance rule.
 
-A quick first-fit decreasing layout supplies a valid fallback and an upper bound on
-the number of containers. It uses at most 20% of the time budget, apart from a geometry
-query already in progress. The remaining time is shared among the smaller
-container counts that have not yet been tried; the known feasible upper bound
-needs no search time. When an attempt ends without a solution, its best partial
-annealing layout seeds the next count; the part involved in the most conflicts moves into the
-new container. At the upper bound, the already feasible greedy layout is available.
-Annealing permits temporary conflicts during search, but never exports them. If the total
-budget expires early, the valid fallback is returned and explicitly marked.
-An unsuccessful attempt means its allotted search time expired, not that that
-container count is proven impossible. Global optimality is not guaranteed.
+A shelf layout supplies a feasible fallback. The greedy initializer makes one
+pass, placing parts into empty cuboids in descending order of bounding-box volume.
+For fixed bins, constructive search tries one bin, then two, up to the greedy
+count, sharing its time among the smaller targets. Annealing uses the whole
+remaining budget to minimize the occupied bin count. Both return a validated
+feasible placement. The search budget limits what can be inferred about optimality.
 
 ## Build and test
 
@@ -59,6 +62,15 @@ On Linux/macOS the executable is `build/packer`. With Visual Studio it is
   final validation and output are additional. A single geometry query may finish
   after the budget expires.
 - `--algorithm`: `anneal` (default) or `constructive`.
+- `--start-temperature` sets the initial annealing temperature for either objective.
+  The default is 0.025 times the characteristic part size. Set the final temperature
+  with `--end-temperature`. It defaults to the smaller of the requested start and
+  the default start divided by 20 times the part count.
+- Both objectives use geometric cooling over the full annealing budget by default.
+  `--cooling reciprocal` interpolates inverse temperature instead. Both schedules
+  accept improvements and ties throughout, and accept a score increase of Δ
+  with probability `exp(-Δ/T)`.
+- `--rotations`: `free` (default) or `orthogonal` (the 24 right-angle orientations), for either objective.
 - `--seed`: unsigned 32-bit random seed; default 42. Wall-clock scheduling means the
   same seed does not guarantee identical results on different runs or machines.
 - `-o`: combined preview OBJ, default `output.obj` unless `-m` is given.
@@ -93,22 +105,27 @@ and an open top. Omit `--height`. For a 210 × 220 mm base and 2 mm between part
     -t 600 --seed 42 -m layout.txt model-a.obj model-b.obj
 ```
 
-Both algorithms keep a complete shelf layout as a fallback and use the 24 right-angle
-orientations that fit the footprint. They try different insertion orders in maximal
-empty cuboids. Annealing tries local slides along one axis as well as moves across
-the footprint and rotations. It scores the overall height plus the mean height of
-the parts’ tops, checks clearance before accepting a move, and restarts from the
-shortest legal layout after a period without improvement. Constructive
-search prioritizes low placements and backtracks when a partial layout cannot
-improve the best height. Each returns the shortest complete, clearance-checked
-layout it found. With the remaining time it tries moving the highest parts into
-empty spaces and lowering parts in place.
+The height objective ranks feasible layouts by the highest transformed vertex. Its
+annealing energy uses that maximum plus the mean height of the parts’ tops.
+Each pair of parts that overlaps or violates the requested gap contributes one
+conflict. The cost per conflict rises along a sigmoid from zero to the cube
+root of the mean part bounding-box volume. A layout is
+feasible only when the mesh collision check finds zero conflicting pairs.
+Fixed-bin annealing uses the same conflict penalty. It ranks feasible layouts
+by occupied bin count. Its geometric energy is the characteristic part size
+times the sum of that count and the fraction of all parts in the least populated
+occupied bin (zero at one bin). Moving a piece out of that bin improves the
+score before the bin becomes empty. To reproduce a right-angle benchmark, pass
+`--rotations orthogonal` explicitly.
+
+Constructive search prioritizes low placements, backtracks, and uses part of its
+budget to lower individual pieces. Both algorithms validate the final layout.
 This geometry objective permits suspended parts.
 
 In the JSON manifest, `objective` is `height`, `height` is the final occupied
 height in input units, and `baseline_height` is the starting shelf height.
-`used_fallback` is true if the search timed out with the starting height above
-the single-part lower bound. To run the constructive solver, replace
+`used_fallback` records when the shelf height remains the best result above the
+search lower bound. To run the constructive solver, replace
 `--algorithm anneal` with `--algorithm constructive`.
 
 ## Output containers and transforms
@@ -132,8 +149,10 @@ Additional diagnostics include `algorithm`, `baseline_bin_count`,
 `iterations` and `restarts`. Search time includes baseline construction but excludes
 orientation preparation, final validation and I/O. Iterations count annealing
 proposals or constructive candidate checks; these are different work units.
-`attempted_bin_counts` records the ascending search order; `used_fallback` indicates
-that the total budget ended before a successful attempt. Bin IDs and input indexes
+For fixed bins, `attempted_bin_counts` records the greedy bin limit for a direct
+annealing run or the successive bin limits for constructive attempts. If the
+budget expires before a multi-bin annealing run can start, the list is empty
+and `used_fallback` is true. Bin IDs and input indexes
 are zero-based.
 Each placement has `input_index`, `input`, `bin` and `matrix` (12 numbers, row-major
 `[R | t]`), mapping an original input vertex to **bin-local** coordinates:
@@ -172,7 +191,7 @@ Install from Disk**. In the 3D Viewport sidebar (`N`), open **Packing**:
 The add-on exports evaluated meshes in world coordinates using Blender's scene
 units, passes those same units to the solver, and applies only rigid transforms.
 Original mesh data, parent relationships and modifiers remain in place. Progress is
-shown in the status bar together with the container count being attempted; Esc
+shown in the status bar together with the current bin limit; Esc
 cancels the background process. Ctrl+Z undoes the result.
 A failed run does not apply placements. Moving or renaming an object while a job is
 running causes its result to be rejected. Update the executable and add-on together;

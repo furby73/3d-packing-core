@@ -117,12 +117,12 @@ int main() {
         PackingOptions options{{2, 2, 2}, 0, .1};
         auto result = packMeshes(cubes, options);
         require(result.binCount == 1, "Eight unit cubes must fit exactly in one 2x2x2 bin");
-        require(result.attemptedBinCounts == std::vector<size_t>{1}, "One-bin result must try one first");
+        require(result.attemptedBinCounts == std::vector<size_t>{1}, "One greedy bin already attains the lower bound");
         validatePacking(cubes, options, result);
         cubes.push_back(box({0, 0, 0}, {1, 1, 1}));
         result = packMeshes(cubes, options);
         require(result.binCount == 2, "Nine unit cubes need two 2x2x2 bins");
-        require(result.attemptedBinCounts == std::vector<size_t>({1, 2}), "Try one before two containers");
+        require(result.attemptedBinCounts == std::vector<size_t>{2}, "Annealing starts with both greedy bins available");
         validatePacking(cubes, options, result);
         std::vector<Mesh> four;
         for (int i = 0; i < 4; ++i)
@@ -145,10 +145,9 @@ int main() {
                 reported.push_back(target);
         });
         require(result.binCount == 3, "Three full-size parts require three containers");
-        require(result.attemptedBinCounts == std::vector<size_t>({1, 2, 3}),
-                "Container counts must increase sequentially");
-        require(reported == result.attemptedBinCounts, "Progress must expose the actual ascending attempts");
-        require(!result.usedFallback, "Known feasible upper-bound attempt is a successful result");
+        require(result.attemptedBinCounts == std::vector<size_t>{3}, "Run one search over the greedy bins");
+        require(reported == result.attemptedBinCounts, "Progress must report the same bin limit as the manifest");
+        require(!result.usedFallback, "A completed walk must return its feasible incumbent");
         validatePacking(three, options, result);
         std::vector<Mesh> rectangular;
         rectangular.push_back(box({0, 0, 0}, {2, 1, 1}));

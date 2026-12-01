@@ -25,8 +25,12 @@ void usage() {
               << "  -o output.obj     Preview OBJ; also writes one local OBJ per bin for multiple bins\n"
               << "  -m transforms.txt One display placement matrix per input (12 values per row)\n"
               << "  --manifest path   JSON with bin membership and local matrices (default <output>.json)\n"
-              << "  --objective NAME  bins (default) or height (one box, open Z, 90-degree rotations)\n"
+              << "  --objective NAME  bins (default) or height (one box, open Z)\n"
+              << "  --rotations MODE  free (default) or orthogonal (24 right-angle orientations)\n"
               << "  --algorithm NAME  anneal (default) or constructive (randomized backtracking)\n"
+              << "  --start-temperature T  Initial annealing temperature (default scales with the parts)\n"
+              << "  --end-temperature T    Positive minimum annealing temperature (default scales with part count)\n"
+              << "  --cooling MODE         geometric (default) or reciprocal\n"
               << "  --seed N          Random seed (default 42)\n"
               << "  -h, --help        Show help\n"
               << "  -v, --version     Show version\n"
@@ -156,7 +160,19 @@ int main(int argc, char **argv) {
                 options.gap = number(value());
             else if (arg == "-t")
                 options.seconds = number(value());
-            else if (arg == "-o")
+            else if (arg == "--start-temperature")
+                options.startTemperature = number(value());
+            else if (arg == "--end-temperature")
+                options.endTemperature = number(value());
+            else if (arg == "--cooling") {
+                const auto mode = value();
+                if (mode == "geometric")
+                    options.cooling = CoolingSchedule::Geometric;
+                else if (mode == "reciprocal")
+                    options.cooling = CoolingSchedule::Reciprocal;
+                else
+                    throw std::invalid_argument("Unknown cooling schedule: " + mode);
+            } else if (arg == "-o")
                 objFile = value();
             else if (arg == "-m")
                 transformsFile = value();
@@ -170,6 +186,14 @@ int main(int argc, char **argv) {
                     options.objective = PackingObjective::BinCount;
                 else
                     throw std::invalid_argument("Unknown objective: " + name);
+            } else if (arg == "--rotations") {
+                const auto mode = value();
+                if (mode == "orthogonal")
+                    options.orthogonalOnly = true;
+                else if (mode == "free")
+                    options.orthogonalOnly = false;
+                else
+                    throw std::invalid_argument("Unknown rotation mode: " + mode);
             } else if (arg == "--algorithm") {
                 const auto name = value();
                 if (name == "anneal")
@@ -272,7 +296,8 @@ int main(int argc, char **argv) {
             << ", \"length\": " << options.size.y << ", \"gap\": " << options.gap;
         if (heightMode)
             out << ",\n  \"objective\": \"height\", \"baseline_height\": " << result.baselineHeight;
-        out << ",\n  \"bin_count\": " << result.binCount << ",\n  \"algorithm\": "
+        out << ",\n  \"rotations\": " << jsonString(options.orthogonalOnly ? "orthogonal" : "free")
+            << ",\n  \"bin_count\": " << result.binCount << ",\n  \"algorithm\": "
             << jsonString(options.algorithm == PackingAlgorithm::Anneal ? "anneal" : "constructive")
             << ",\n  \"baseline_bin_count\": " << result.baselineBinCount
             << ",\n  \"baseline_timed_out\": " << (result.baselineTimedOut ? "true" : "false")

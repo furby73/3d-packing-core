@@ -257,7 +257,7 @@ class OBJECT_OT_pack_meshes(bpy.types.Operator):
         progress = self._job.progress
         state = "loading meshes" if progress is None else f"{progress:.0%}"
         if self._job.trying_bins:
-            state += f", trying {self._job.trying_bins} containers"
+            state += f", bin limit {self._job.trying_bins}"
         self._workspace.status_text_set(f"Packing {len(self._job.objects)} meshes: {state}  (Esc to cancel)")
 
     def stop_modal(self, context):

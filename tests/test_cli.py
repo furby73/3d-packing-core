@@ -81,7 +81,7 @@ class CLI(unittest.TestCase):
         self.run_packer('-w',2,'-H',1,'-l',1,'-t',.05,'-o','layout.obj','-m','placements.txt',*[self.model]*3)
         data = self.verify(self.root/'placements.txt.json')
         self.assertEqual(data['bin_count'],2)
-        self.assertEqual(data['attempted_bin_counts'],[1,2])
+        self.assertEqual(data['attempted_bin_counts'],[2])
         self.assertFalse(data['used_fallback'])
         self.assertEqual([p['input_index'] for p in data['placements']],[0,1,2])
         rows = [[float(x) for x in row.split()] for row in (self.root/'placements.txt').read_text().splitlines()]
@@ -101,20 +101,27 @@ class CLI(unittest.TestCase):
                         self.assertGreaterEqual(point[k],-1e-8)
                         self.assertLessEqual(point[k],limit+1e-8)
 
-    def test_ascending_attempt_order_is_visible(self):
-        run = self.run_packer('-w',1,'-H',1,'-l',1,'-t',.15,*[self.model]*3)
-        data = self.verify(self.root/'output.obj.json')
-        self.assertEqual(data['bin_count'],3)
-        self.assertEqual(data['attempted_bin_counts'],[1,2,3])
-        self.assertFalse(data['used_fallback'])
-        positions = [run.stdout.index(f'Trying: {i} |') for i in (1,2,3)]
-        self.assertEqual(positions,sorted(positions))
+    def test_annealing_empties_a_greedy_bin_in_one_search(self):
+        parts = []
+        vertices = {}
+        for length in (60, 50, 30, 20, 20, 20):
+            part = self.root / f'bar-{length}.obj'
+            vertices[str(part)] = list(itertools.product((0, length), (0, 20), (0, 20)))
+            cube_file(part, vertices[str(part)])
+            parts.append(part)
+        run = self.run_packer('-w', 100, '-l', 20, '-H', 20, '--seed', 41,
+                              '--rotations', 'orthogonal', '-t', 0.4, *parts)
+        data = self.verify(self.root / 'output.obj.json', vertices)
+        self.assertEqual(data['baseline_bin_count'], 3)
+        self.assertEqual(data['attempted_bin_counts'], [3])
+        self.assertEqual(data['bin_count'], 2)
+        self.assertIn('Trying: 3 | BestBins: 2', run.stdout)
 
     def test_total_timeout_marks_fallback_without_claiming_untried_counts(self):
         run = self.run_packer('-w',1,'-H',1,'-l',1,'-t',1e-12,*[self.model]*3)
         data = self.verify(self.root/'output.obj.json')
         self.assertEqual(data['bin_count'],3)
-        self.assertEqual(data['attempted_bin_counts'],[1])
+        self.assertEqual(data['attempted_bin_counts'],[])
         self.assertTrue(data['used_fallback'])
         self.assertIn('Search budget exhausted',run.stdout)
 
@@ -133,7 +140,8 @@ class CLI(unittest.TestCase):
     def test_invalid_arguments_and_oversized_parts_do_not_write_output(self):
         cases = [[],['-w',0,'-H',1,'-l',1],['-w',1,'-H',1,'-l',1,'--gap',-1],
                  ['-w','nan','-H',1,'-l',1],['-w','1junk','-H',1,'-l',1],
-                 ['-w',1,'-H',1,'-l',1,'--seed','1.5'],['-w',.1,'-H',.1,'-l',.1]]
+                 ['-w',1,'-H',1,'-l',1,'--seed','1.5'],['-w',.1,'-H',.1,'-l',.1],
+                 ['-w',1,'-H',1,'-l',1,'--start-temperature',0]]
         for args in cases:
             self.run_packer(*args,'-t',.01,self.model,good=False)
             self.assertFalse((self.root/'output.obj').exists())
@@ -196,6 +204,33 @@ class CLI(unittest.TestCase):
             self.run_packer(*args, '-H', 1, self.model, good=False)
             self.run_packer(*args, '-w', 0.9, self.model, good=False)
         self.run_packer('--objective', 'unknown', self.model, good=False)
+
+    def test_both_objectives_share_the_rotation_policy(self):
+        # A cube pre-rotated 180 degrees about (1,1,1) spans 5/3 on every axis.
+        tilted = self.root / 'tilted-cube.obj'
+        vertices = [tuple(2 * sum(v) / 3 - x for x in v) for v in VERTICES]
+        cube_file(tilted, vertices)
+        for objective, bounds in [('height', []), ('bins', ['-H', 1.5])]:
+            args = ['--objective', objective, '-w', 1.5, '-l', 1.5, *bounds, '-t', 0.05, '--seed', 42]
+            self.run_packer(*args, '--rotations', 'orthogonal', tilted, good=False)
+            self.run_packer(*args, tilted)
+            data = self.verify(self.root / 'output.obj.json', {str(tilted): vertices})
+            self.assertEqual(data['rotations'], 'free')
+
+    def test_height_walk_can_improve_on_all_right_angle_poses(self):
+        # A square plate tilted at 45 degrees already fits. Only the walk can improve its orientation.
+        plate = self.root / 'tilted-plate.obj'
+        vertices = [(5*x, (5*y-z)/math.sqrt(2), (5*y+z)/math.sqrt(2)) for x,y,z in VERTICES]
+        cube_file(plate, vertices)
+        args = ['--objective', 'height', '-w', 12, '-l', 12, '-t', 0.15, '--seed', 42]
+        for mode, temperature in [('orthogonal', []), ('free', []), ('free', ['--start-temperature', '1e9'])]:
+            self.run_packer(*args, '--rotations', mode, *temperature, plate)
+            data = self.verify(self.root / 'output.obj.json', {str(plate): vertices})
+            if mode == 'orthogonal':
+                self.assertAlmostEqual(data['height'], 6/math.sqrt(2))
+            else:
+                self.assertLess(data['height'], 3)
+                self.assertGreater(data['iterations'], 0)
 
     def test_help_and_version(self):
         self.assertIn('--height',self.run_packer('-h').stdout)
