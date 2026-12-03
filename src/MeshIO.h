@@ -5,4 +5,4 @@
 
 #include "Collisions.h"
 
-void loadAndPrepareMesh(const std::string& filename, std::vector<Mesh>& meshes);
+void load_mesh(const std::string &file, std::vector<Mesh> &meshes);

@@ -13,323 +13,265 @@
 #include "MeshIO.h"
 #include "Packing.h"
 
+using namespace std;
+namespace fs = filesystem;
+
 namespace {
-namespace fs = std::filesystem;
+
 void usage() {
-    std::cout << "Usage: packer --width W --length L [--height H] [--gap G] [options] input.obj ...\n"
-              << "  --width,  -w W    Container width (X)\n"
-              << "  --height, -H H    Container height (Z) for the bin-count objective\n"
-              << "  --length, -l L    Container length (Y)\n"
-              << "  --gap,    -g G    Minimum surface clearance between models (default 0)\n"
-              << "  -t seconds        Improvement time budget, excluding preparation and I/O (default 60)\n"
-              << "  -o output.obj     Preview OBJ; also writes one local OBJ per bin for multiple bins\n"
-              << "  -m transforms.txt One display placement matrix per input (12 values per row)\n"
-              << "  --manifest path   JSON with bin membership and local matrices (default <output>.json)\n"
-              << "  --objective NAME  bins (default) or height (one box, open Z)\n"
-              << "  --rotations MODE  free (default) or orthogonal (24 right-angle orientations)\n"
-              << "  --algorithm NAME  anneal (default) or constructive (randomized backtracking)\n"
-              << "  --start-temperature T  Initial annealing temperature (default scales with the parts)\n"
-              << "  --end-temperature T    Positive minimum annealing temperature (default scales with part count)\n"
-              << "  --seed N          Random seed (default 42)\n"
-              << "  -h, --help        Show help\n"
-              << "  -v, --version     Show version\n"
-              << "All dimensions and clearance use input coordinate units. Walls need no extra gap.\n"
-              << "Both objectives return the best feasible layout found.\n";
+    cout << "Usage: packer --width W --length L [--height H] [--gap G] [options] input.obj ...\n"
+         << "  --width,  -w W    Container width (X)\n"
+         << "  --height, -H H    Container height (Z) for the bin-count objective\n"
+         << "  --length, -l L    Container length (Y)\n"
+         << "  --gap,    -g G    Minimum surface clearance between models (default 0)\n"
+         << "  -t seconds        Improvement time budget, excluding preparation and I/O (default 60)\n"
+         << "  -o output.obj     Preview OBJ; also writes one local OBJ per bin for multiple bins\n"
+         << "  -m transforms.txt One display placement matrix per input (12 values per row)\n"
+         << "  --manifest path   JSON with bin membership and local matrices (default <output>.json)\n"
+         << "  --objective NAME  bins (default) or height (one box, open Z)\n"
+         << "  --rotations MODE  free (default) or orthogonal (24 right-angle orientations)\n"
+         << "  --algorithm NAME  anneal (default) or constructive (randomized backtracking)\n"
+         << "  --start-temperature T  Initial annealing temperature (default scales with the parts)\n"
+         << "  --end-temperature T    Positive minimum annealing temperature (default scales with part count)\n"
+         << "  --seed N          Random seed (default 42)\n"
+         << "  -h, --help        Show help\n"
+         << "  -v, --version     Show version\n"
+         << "All dimensions and clearance use input coordinate units. Walls need no extra gap.\n"
+         << "Both objectives return the best feasible layout found.\n";
 }
 
-double number(const std::string &text) {
+double number(const string &s) {
     size_t used = 0;
-    const double value = std::stod(text, &used);
-    if (used != text.size() || !std::isfinite(value))
-        throw std::invalid_argument("Invalid number: " + text);
-    return value;
+    const double x = stod(s, &used);
+    if(used != s.size() || !isfinite(x)) throw invalid_argument("Invalid number: " + s);
+    return x;
 }
-std::string jsonString(const std::string &value) {
-    std::ostringstream out;
+
+string json_string(const string &s) {
+    ostringstream out;
     out << '"';
-    for (unsigned char c : value) {
-        switch (c) {
-        case '"':
-            out << "\\\"";
-            break;
-        case '\\':
-            out << "\\\\";
-            break;
-        case '\n':
-            out << "\\n";
-            break;
-        case '\r':
-            out << "\\r";
-            break;
-        case '\t':
-            out << "\\t";
-            break;
-        default:
-            if (c < 32)
-                out << "\\u" << std::hex << std::setw(4) << std::setfill('0') << int(c) << std::dec;
-            else
-                out << c;
-        }
+    for(unsigned char c : s) {
+        if(c == '"') out << "\\\"";
+        else if(c == '\\') out << "\\\\";
+        else if(c == '\n') out << "\\n";
+        else if(c == '\r') out << "\\r";
+        else if(c == '\t') out << "\\t";
+        else if(c < 32) out << "\\u" << hex << setw(4) << setfill('0') << int(c) << dec;
+        else out << c;
     }
     out << '"';
     return out.str();
 }
-std::array<double, 12> matrix(const Mesh &mesh, const Placement &placement, double displayOffset = 0) {
-    const Mat3 r = placement.transform.getMatrix();
-    Vec3 t = placement.transform.pos - r.transform(mesh.centroid);
-    t.x += displayOffset;
+
+// Row-major [R | t] taking an original OBJ vertex to bin-local (+ display offset) coordinates.
+array<double, 12> matrix(const Mesh &mesh, const Placement &p, double offset = 0) {
+    const Mat3 r = p.transform.matrix();
+    Vec3 t = p.transform.pos - r.apply(mesh.centroid);
+    t.x += offset;
     const double xyz[] = {t.x, t.y, t.z};
-    std::array<double, 12> out{};
-    for (int row = 0; row < 3; ++row) {
-        for (int col = 0; col < 3; ++col)
-            out[row * 4 + col] = r.m[row][col];
-        out[row * 4 + 3] = xyz[row];
+    array<double, 12> res{};
+    for(int i = 0; i < 3; i++) {
+        for(int j = 0; j < 3; j++) res[i * 4 + j] = r.m[i][j];
+        res[i * 4 + 3] = xyz[i];
     }
-    return out;
+    return res;
 }
-std::ofstream output(const std::string &path) {
-    std::ofstream out;
-    out.exceptions(std::ios::failbit | std::ios::badbit);
+
+ofstream output(const string &path) {
+    ofstream out;
+    out.exceptions(ios::failbit | ios::badbit);
     out.open(path);
-    out << std::setprecision(17);
+    out << setprecision(17);
     return out;
 }
-void writeObj(const std::string &path, const std::vector<Mesh> &meshes, const PackingResult &result, double stride,
-              size_t onlyBin = std::numeric_limits<size_t>::max()) {
+
+const size_t all_bins = numeric_limits<size_t>::max();
+
+void write_obj(const string &path, const vector<Mesh> &meshes, const PackingResult &res, double stride,
+               size_t only = all_bins) {
     auto out = output(path);
     size_t offset = 1;
-    for (size_t i = 0; i < meshes.size(); ++i) {
-        const auto &p = result.placements[i];
-        if (onlyBin != std::numeric_limits<size_t>::max() && p.bin != onlyBin)
-            continue;
+    for(size_t i = 0; i < meshes.size(); i++) {
+        const auto &p = res.placements[i];
+        if(only != all_bins && p.bin != only) continue;
         out << "o bin_" << p.bin + 1 << "_mesh_" << i + 1 << '\n';
-        const Mat3 r = p.transform.getMatrix();
-        for (const Vec3 &v : meshes[i].vertices) {
-            Vec3 point = r.transform(v) + p.transform.pos;
-            if (onlyBin == std::numeric_limits<size_t>::max())
-                point.x += p.bin * stride;
-            out << "v " << point.x << ' ' << point.y << ' ' << point.z << '\n';
+        const Mat3 r = p.transform.matrix();
+        for(auto &v : meshes[i].vertices) {
+            Vec3 q = r.apply(v) + p.transform.pos;
+            if(only == all_bins) q.x += p.bin * stride;
+            out << "v " << q.x << ' ' << q.y << ' ' << q.z << '\n';
         }
-        for (size_t j = 0; j < meshes[i].indices.size(); j += 3)
-            out << "f " << meshes[i].indices[j] + offset << ' ' << meshes[i].indices[j + 1] + offset << ' '
-                << meshes[i].indices[j + 2] + offset << '\n';
+        const auto &f = meshes[i].indices;
+        for(size_t j = 0; j < f.size(); j += 3)
+            out << "f " << f[j] + offset << ' ' << f[j + 1] + offset << ' ' << f[j + 2] + offset << '\n';
         offset += meshes[i].vertices.size();
     }
     out.close();
 }
+
 } // namespace
 
 int main(int argc, char **argv) {
     try {
-        PackingOptions options{{0, 0, 0}};
-        std::string objFile, transformsFile, manifestFile;
-        std::vector<std::string> inputs;
-        bool positional = false, heightProvided = false;
-        for (int i = 1; i < argc; ++i) {
-            const std::string arg = argv[i];
+        PackingOptions o{{0, 0, 0}};
+        string obj_file, transforms_file, manifest_file;
+        vector<string> inputs;
+        bool positional = 0, has_height = 0;
+        for(int i = 1; i < argc; i++) {
+            const string arg = argv[i];
             auto value = [&]() {
-                if (++i >= argc)
-                    throw std::invalid_argument(arg + " requires a value");
-                return std::string(argv[i]);
+                if(++i >= argc) throw invalid_argument(arg + " requires a value");
+                return string(argv[i]);
             };
-            if (positional) {
+            if(positional) {
                 inputs.push_back(arg);
                 continue;
             }
-            if (arg == "--") {
-                positional = true;
-                continue;
-            }
-            if (arg == "-h" || arg == "--help") {
+            if(arg == "--") positional = 1;
+            else if(arg == "-h" || arg == "--help") {
                 usage();
                 return 0;
-            }
-            if (arg == "-v" || arg == "--version") {
-                std::cout << "3D Packing Solver " << PACKER_VERSION << '\n';
+            } else if(arg == "-v" || arg == "--version") {
+                cout << "3D Packing Solver " << PACKER_VERSION << '\n';
                 return 0;
-            }
-            if (arg == "--width" || arg == "-w")
-                options.size.x = number(value());
-            else if (arg == "--height" || arg == "-H") {
-                options.size.z = number(value());
-                heightProvided = true;
-            } else if (arg == "--length" || arg == "-l")
-                options.size.y = number(value());
-            else if (arg == "--gap" || arg == "-g")
-                options.gap = number(value());
-            else if (arg == "-t")
-                options.seconds = number(value());
-            else if (arg == "--start-temperature")
-                options.startTemperature = number(value());
-            else if (arg == "--end-temperature")
-                options.endTemperature = number(value());
-            else if (arg == "-o")
-                objFile = value();
-            else if (arg == "-m")
-                transformsFile = value();
-            else if (arg == "--manifest")
-                manifestFile = value();
-            else if (arg == "--objective") {
-                const auto name = value();
-                if (name == "height")
-                    options.objective = PackingObjective::Height;
-                else if (name == "bins")
-                    options.objective = PackingObjective::BinCount;
-                else
-                    throw std::invalid_argument("Unknown objective: " + name);
-            } else if (arg == "--rotations") {
-                const auto mode = value();
-                if (mode == "orthogonal")
-                    options.orthogonalOnly = true;
-                else if (mode == "free")
-                    options.orthogonalOnly = false;
-                else
-                    throw std::invalid_argument("Unknown rotation mode: " + mode);
-            } else if (arg == "--algorithm") {
-                const auto name = value();
-                if (name == "anneal")
-                    options.algorithm = PackingAlgorithm::Anneal;
-                else if (name == "constructive")
-                    options.algorithm = PackingAlgorithm::Constructive;
-                else
-                    throw std::invalid_argument("Unknown algorithm: " + name);
-            } else if (arg == "--seed") {
-                const std::string text = value();
+            } else if(arg == "--width" || arg == "-w") o.size.x = number(value());
+            else if(arg == "--height" || arg == "-H") o.size.z = number(value()), has_height = 1;
+            else if(arg == "--length" || arg == "-l") o.size.y = number(value());
+            else if(arg == "--gap" || arg == "-g") o.gap = number(value());
+            else if(arg == "-t") o.seconds = number(value());
+            else if(arg == "--start-temperature") o.start_temperature = number(value());
+            else if(arg == "--end-temperature") o.end_temperature = number(value());
+            else if(arg == "-o") obj_file = value();
+            else if(arg == "-m") transforms_file = value();
+            else if(arg == "--manifest") manifest_file = value();
+            else if(arg == "--objective") {
+                const auto s = value();
+                if(s == "height") o.objective = Objective::height;
+                else if(s == "bins") o.objective = Objective::bins;
+                else throw invalid_argument("Unknown objective: " + s);
+            } else if(arg == "--rotations") {
+                const auto s = value();
+                if(s == "orthogonal") o.orthogonal = true;
+                else if(s == "free") o.orthogonal = false;
+                else throw invalid_argument("Unknown rotation mode: " + s);
+            } else if(arg == "--algorithm") {
+                const auto s = value();
+                if(s == "anneal") o.algorithm = Algorithm::anneal;
+                else if(s == "constructive") o.algorithm = Algorithm::constructive;
+                else throw invalid_argument("Unknown algorithm: " + s);
+            } else if(arg == "--seed") {
+                const string s = value();
                 size_t used = 0;
-                if (text.empty() || text[0] == '-')
-                    throw std::invalid_argument("Invalid seed");
-                const auto seed = std::stoull(text, &used);
-                if (used != text.size() || seed > std::numeric_limits<uint32_t>::max())
-                    throw std::invalid_argument("Invalid seed");
-                options.seed = static_cast<uint32_t>(seed);
-            } else if (!arg.empty() && arg[0] == '-')
-                throw std::invalid_argument("Unknown option: " + arg);
-            else
-                inputs.push_back(arg);
+                if(s.empty() || s[0] == '-') throw invalid_argument("Invalid seed");
+                const auto seed = stoull(s, &used);
+                if(used != s.size() || seed > numeric_limits<uint32_t>::max()) throw invalid_argument("Invalid seed");
+                o.seed = uint32_t(seed);
+            } else if(!arg.empty() && arg[0] == '-') throw invalid_argument("Unknown option: " + arg);
+            else inputs.push_back(arg);
         }
-        const bool heightMode = options.objective == PackingObjective::Height;
-        if (heightMode && heightProvided)
-            throw std::invalid_argument("Omit --height for the open-height objective");
-        if (options.size.x <= 0 || options.size.y <= 0)
-            throw std::invalid_argument("Specify positive --width and --length");
-        if (!heightMode && options.size.z <= 0)
-            throw std::invalid_argument("Specify positive --width, --height and --length");
-        if (options.gap < 0 || options.seconds <= 0)
-            throw std::invalid_argument("Gap must be nonnegative and time positive");
-        if (inputs.empty())
-            throw std::invalid_argument("At least one input OBJ file is required");
-        if (objFile.empty() && transformsFile.empty())
-            objFile = "output.obj";
-        if (manifestFile.empty())
-            manifestFile = (transformsFile.empty() ? objFile : transformsFile) + ".json";
-        std::vector<Mesh> meshes;
-        for (const auto &input : inputs) {
-            std::cout << "Loading " << input << "...\n";
-            loadAndPrepareMesh(input, meshes);
+        const bool height_mode = o.objective == Objective::height;
+        if(height_mode && has_height) throw invalid_argument("Omit --height for the open-height objective");
+        if(o.size.x <= 0 || o.size.y <= 0) throw invalid_argument("Specify positive --width and --length");
+        if(!height_mode && o.size.z <= 0) throw invalid_argument("Specify positive --width, --height and --length");
+        if(o.gap < 0 || o.seconds <= 0) throw invalid_argument("Gap must be nonnegative and time positive");
+        if(inputs.empty()) throw invalid_argument("At least one input OBJ file is required");
+        if(obj_file.empty() && transforms_file.empty()) obj_file = "output.obj";
+        if(manifest_file.empty()) manifest_file = (transforms_file.empty() ? obj_file : transforms_file) + ".json";
+
+        vector<Mesh> meshes;
+        for(auto &input : inputs) {
+            cout << "Loading " << input << "...\n";
+            load_mesh(input, meshes);
         }
-        const PackingResult result = packMeshes(meshes, options, [heightMode](int percent, size_t bins, size_t target) {
-            if (heightMode) {
-                std::cout << "Prog: " << percent << "%" << std::endl;
-                return;
-            }
-            std::cout << "Prog: " << percent << "% | Trying: " << target << " | BestBins: " << bins << std::endl;
+        const PackingResult res = pack_meshes(meshes, o, [height_mode](int percent, size_t bins, size_t target) {
+            if(height_mode) cout << "Prog: " << percent << "%" << endl;
+            else cout << "Prog: " << percent << "% | Trying: " << target << " | BestBins: " << bins << endl;
         });
-        const double stride = binDisplayStride(options);
-        std::vector<std::string> binFiles(result.binCount);
-        if (!objFile.empty()) {
-            if (result.binCount == 1)
-                binFiles[0] = objFile;
+
+        const double stride = bin_stride(o);
+        vector<string> bin_files(res.bin_count);
+        if(!obj_file.empty()) {
+            if(res.bin_count == 1) bin_files[0] = obj_file;
             else
-                for (size_t b = 0; b < result.binCount; ++b) {
-                    std::ostringstream suffix;
-                    suffix << "-bin-" << std::setw(3) << std::setfill('0') << b + 1 << ".obj";
-                    const fs::path p = objFile;
-                    binFiles[b] = (p.parent_path() / (p.stem().string() + suffix.str())).string();
+                for(size_t b = 0; b < res.bin_count; b++) {
+                    ostringstream suffix;
+                    suffix << "-bin-" << setw(3) << setfill('0') << b + 1 << ".obj";
+                    const fs::path p = obj_file;
+                    bin_files[b] = (p.parent_path() / (p.stem().string() + suffix.str())).string();
                 }
         }
-        std::vector<std::string> outputs = {manifestFile};
-        if (!objFile.empty())
-            outputs.push_back(objFile);
-        if (!transformsFile.empty())
-            outputs.push_back(transformsFile);
-        if (result.binCount > 1)
-            for (const auto &file : binFiles)
-                if (!file.empty())
-                    outputs.push_back(file);
-        // Never overwrite an input mesh, or one output with another output.
-        for (size_t i = 0; i < outputs.size(); ++i) {
+        vector<string> outputs = {manifest_file};
+        if(!obj_file.empty()) outputs.push_back(obj_file);
+        if(!transforms_file.empty()) outputs.push_back(transforms_file);
+        if(res.bin_count > 1)
+            for(auto &f : bin_files)
+                if(!f.empty()) outputs.push_back(f);
+        // never overwrite an input, or one output with another
+        for(size_t i = 0; i < outputs.size(); i++) {
             const auto path = fs::weakly_canonical(outputs[i]);
-            for (const auto &input : inputs)
-                if (path == fs::weakly_canonical(input))
-                    throw std::invalid_argument("Output would overwrite input: " + outputs[i]);
-            for (size_t j = 0; j < i; ++j)
-                if (path == fs::weakly_canonical(outputs[j]))
-                    throw std::invalid_argument("Output paths must be distinct");
+            for(auto &input : inputs)
+                if(path == fs::weakly_canonical(input))
+                    throw invalid_argument("Output would overwrite input: " + outputs[i]);
+            for(size_t j = 0; j < i; j++)
+                if(path == fs::weakly_canonical(outputs[j])) throw invalid_argument("Output paths must be distinct");
         }
-        if (!objFile.empty()) {
-            writeObj(objFile, meshes, result, stride);
-            if (result.binCount > 1)
-                for (size_t b = 0; b < result.binCount; ++b)
-                    writeObj(binFiles[b], meshes, result, 0, b);
+
+        if(!obj_file.empty()) {
+            write_obj(obj_file, meshes, res, stride);
+            if(res.bin_count > 1)
+                for(size_t b = 0; b < res.bin_count; b++) write_obj(bin_files[b], meshes, res, 0, b);
         }
-        if (!transformsFile.empty()) {
-            auto out = output(transformsFile);
-            for (size_t i = 0; i < meshes.size(); ++i) {
-                const auto values = matrix(meshes[i], result.placements[i], result.placements[i].bin * stride);
-                for (size_t j = 0; j < values.size(); ++j)
-                    out << values[j] << (j + 1 == values.size() ? '\n' : ' ');
+        if(!transforms_file.empty()) {
+            auto out = output(transforms_file);
+            for(size_t i = 0; i < meshes.size(); i++) {
+                const auto m = matrix(meshes[i], res.placements[i], res.placements[i].bin * stride);
+                for(size_t j = 0; j < m.size(); j++) out << m[j] << (j + 1 == m.size() ? '\n' : ' ');
             }
             out.close();
         }
-        auto out = output(manifestFile);
-        out << "{\n  \"schema_version\": 1,\n  \"width\": " << options.size.x
-            << ", \"height\": " << (heightMode ? result.occupiedHeight : options.size.z)
-            << ", \"length\": " << options.size.y << ", \"gap\": " << options.gap;
-        if (heightMode)
-            out << ",\n  \"objective\": \"height\", \"baseline_height\": " << result.baselineHeight;
-        out << ",\n  \"rotations\": " << jsonString(options.orthogonalOnly ? "orthogonal" : "free")
-            << ",\n  \"bin_count\": " << result.binCount << ",\n  \"algorithm\": "
-            << jsonString(options.algorithm == PackingAlgorithm::Anneal ? "anneal" : "constructive")
-            << ",\n  \"baseline_bin_count\": " << result.baselineBinCount
-            << ",\n  \"baseline_timed_out\": " << (result.baselineTimedOut ? "true" : "false")
-            << ",\n  \"baseline_seconds\": " << result.baselineSeconds << ",\n  \"iterations\": " << result.iterations
-            << ", \"restarts\": " << result.restarts << ",\n  \"search_seconds\": " << result.searchSeconds
-            << ", \"preparation_seconds\": " << result.preparationSeconds
-            << ",\n  \"used_fallback\": " << (result.usedFallback ? "true" : "false")
+
+        auto out = output(manifest_file);
+        out << "{\n  \"schema_version\": 1,\n  \"width\": " << o.size.x
+            << ", \"height\": " << (height_mode ? res.height : o.size.z) << ", \"length\": " << o.size.y
+            << ", \"gap\": " << o.gap;
+        if(height_mode) out << ",\n  \"objective\": \"height\", \"baseline_height\": " << res.baseline_height;
+        out << ",\n  \"rotations\": " << json_string(o.orthogonal ? "orthogonal" : "free")
+            << ",\n  \"bin_count\": " << res.bin_count
+            << ",\n  \"algorithm\": " << json_string(o.algorithm == Algorithm::anneal ? "anneal" : "constructive")
+            << ",\n  \"baseline_bin_count\": " << res.baseline_bin_count
+            << ",\n  \"baseline_timed_out\": " << (res.baseline_timed_out ? "true" : "false")
+            << ",\n  \"baseline_seconds\": " << res.baseline_seconds << ",\n  \"iterations\": " << res.iterations
+            << ", \"restarts\": " << res.restarts << ",\n  \"search_seconds\": " << res.search_seconds
+            << ", \"preparation_seconds\": " << res.preparation_seconds
+            << ",\n  \"used_fallback\": " << (res.used_fallback ? "true" : "false")
             << ",\n  \"attempted_bin_counts\": [";
-        for (size_t i = 0; i < result.attemptedBinCounts.size(); ++i)
-            out << result.attemptedBinCounts[i] << (i + 1 == result.attemptedBinCounts.size() ? "" : ", ");
+        for(size_t i = 0; i < res.attempted_bin_counts.size(); i++)
+            out << res.attempted_bin_counts[i] << (i + 1 == res.attempted_bin_counts.size() ? "" : ", ");
         out << "],\n  \"bins\": [\n";
-        for (size_t b = 0; b < result.binCount; ++b) {
+        for(size_t b = 0; b < res.bin_count; b++) {
             out << "    {\"id\": " << b << ", \"display_offset\": [" << b * stride << ", 0, 0], \"obj\": ";
-            if (binFiles[b].empty())
-                out << "null";
-            else
-                out << jsonString(fs::absolute(binFiles[b]).lexically_normal().string());
-            out << '}' << (b + 1 == result.binCount ? "\n" : ",\n");
+            if(bin_files[b].empty()) out << "null";
+            else out << json_string(fs::absolute(bin_files[b]).lexically_normal().string());
+            out << '}' << (b + 1 == res.bin_count ? "\n" : ",\n");
         }
         out << "  ],\n  \"placements\": [\n";
-        for (size_t i = 0; i < meshes.size(); ++i) {
-            out << "    {\"input_index\": " << i << ", \"input\": " << jsonString(inputs[i])
-                << ", \"bin\": " << result.placements[i].bin << ", \"matrix\": [";
-            const auto values = matrix(meshes[i], result.placements[i]);
-            for (size_t j = 0; j < values.size(); ++j)
-                out << values[j] << (j + 1 == values.size() ? "" : ", ");
+        for(size_t i = 0; i < meshes.size(); i++) {
+            out << "    {\"input_index\": " << i << ", \"input\": " << json_string(inputs[i])
+                << ", \"bin\": " << res.placements[i].bin << ", \"matrix\": [";
+            const auto m = matrix(meshes[i], res.placements[i]);
+            for(size_t j = 0; j < m.size(); j++) out << m[j] << (j + 1 == m.size() ? "" : ", ");
             out << "]}" << (i + 1 == meshes.size() ? "\n" : ",\n");
         }
         out << "  ]\n}\n";
         out.close();
-        if (heightMode)
-            std::cout << "Best occupied height: " << std::setprecision(12) << result.occupiedHeight << '\n';
-        else if (result.usedFallback)
-            std::cout << "Search budget exhausted; returning the validated greedy fallback.\n";
-        std::cout << "Done! Packed " << meshes.size() << " meshes into " << result.binCount << " container(s), gap "
-                  << options.gap
-                  << ". Best feasible result found; global minimum is not guaranteed. Manifest: " << manifestFile
-                  << '\n';
+
+        if(height_mode) cout << "Best occupied height: " << setprecision(12) << res.height << '\n';
+        else if(res.used_fallback) cout << "Search budget exhausted; returning the validated greedy fallback.\n";
+        cout << "Done! Packed " << meshes.size() << " meshes into " << res.bin_count << " container(s), gap " << o.gap
+             << ". Best feasible result found; global minimum is not guaranteed. Manifest: " << manifest_file << '\n';
         return 0;
-    } catch (const std::exception &error) {
-        std::cerr << "Error: " << error.what() << '\n';
+    } catch(const exception &e) {
+        cerr << "Error: " << e.what() << '\n';
         return 1;
     }
 }

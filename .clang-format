@@ -4,6 +4,12 @@ TabWidth: 4
 UseTab: Never
 ColumnLimit: 120
 AccessModifierOffset: -4
-AllowShortFunctionsOnASingleLine: Inline
 BreakBeforeBraces: Attach
-SortIncludes: false
+SortIncludes: Never
+SpaceBeforeParens: Never
+AllowShortIfStatementsOnASingleLine: AllIfsAndElse
+AllowShortLoopsOnASingleLine: true
+AllowShortBlocksOnASingleLine: Always
+AllowShortFunctionsOnASingleLine: All
+AllowShortLambdasOnASingleLine: All
+AllowShortCaseLabelsOnASingleLine: true

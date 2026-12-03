@@ -1,38 +1,28 @@
 # 3D Packing Solver
 
-Pack OBJ meshes into as few containers as possible, with a configurable minimum
-surface distance between parts. Every container has the requested maximum width,
-length and height. Parts may rotate and translate; their geometry is never scaled,
-inflated or simplified.
+Packs OBJ meshes into fixed-size containers (fewest containers) or onto a fixed base
+(lowest height). Parts rotate and translate only; geometry is never scaled or simplified.
+The required gap is a distance between part surfaces, checked on the original triangles.
 
-The solver tries **one container, then two, then three**, stopping at the first
-feasible result. Select the search with `--algorithm` (also available in the Blender extension):
+## Algorithm
 
-- `anneal` (default): simulated annealing moves and rotates parts and can transfer
-  them between any of the currently allowed containers. Proposals usually target
-  a part involved in a collision or clearance violation; transfers prefer less
-  populated containers.
-- `constructive`: randomized insertion with bounded backtracking. Each prefix
-  satisfies all constraints. It varies insertion order, tries wall/face coordinates
-  and nearby jittered positions, and searches both axis and free rotations. On a
-  dead end it undoes up to three insertions (at most 32 backtracks per restart),
-  then starts a new order. It has no temperature or overlap-acceptance rule.
+1. **Poses.** Each part gets the 24 right-angle rotations that fit; if none fits, one
+   random free rotation.
+2. **Greedy start.** Shelf packing (rows, then layers, then containers), then an
+   empty-space greedy: largest parts first, each into the lowest free cuboid. The better
+   of the two is the start.
+3. **Search** (`--algorithm`):
+   - `anneal` (default): simulated annealing that slides parts, re-poses them and drops
+     them into empty space, possibly in another container. Overlaps are allowed while
+     searching with a growing penalty; only feasible layouts are kept.
+   - `constructive`: randomized insertion with bounded backtracking. Bins: tries 1, 2, …
+     containers. Height: lowers the ceiling after each complete layout.
 
-A quick first-fit decreasing layout supplies a valid fallback and an upper bound on
-the number of containers. It uses at most 20% of the time budget, apart from a geometry
-query already in progress. The remaining time is shared among the smaller
-container counts that have not yet been tried; the known feasible upper bound
-needs no search time. When an attempt ends without a solution, its best partial
-annealing layout seeds the next count; the part involved in the most conflicts moves into the
-new container. At the upper bound, the already feasible greedy layout is available.
-Annealing permits temporary conflicts during search, but never exports them. If the total
-budget expires early, the valid fallback is returned and explicitly marked.
-An unsuccessful attempt means its allotted search time expired, not that that
-container count is proven impossible. Global optimality is not guaranteed.
+The result is the best feasible layout found in the time budget, not a proven optimum.
 
 ## Build and test
 
-Requires CMake 3.14+, a C++17 compiler, Git and, for the CLI tests, Python 3. CMake downloads tinyobjloader on the first build.
+Needs CMake 3.14+, a C++17 compiler and, for the CLI tests, Python 3.
 
 ```sh
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
@@ -40,104 +30,59 @@ cmake --build build --config Release -j
 ctest --test-dir build -C Release --output-on-failure
 ```
 
-On Linux/macOS the executable is `build/packer`. With Visual Studio it is
-`build/Release/packer.exe`.
-
-## Packing
+## Usage
 
 ```sh
-./build/packer --width 200 --length 200 --height 150 --gap 2 \
-    -t 30 -o packed.obj model-a.obj model-b.obj model-b.obj
+./build/packer --width 200 --length 200 --height 150 --gap 2 -t 30 -o packed.obj a.obj b.obj b.obj
+./build/packer --objective height --width 210 --length 220 --gap 1 -t 60 -o packed.obj *.obj
 ```
 
-- `--width` / `-w`: X dimension of each container, required and positive.
-- `--length` / `-l`: Y dimension, required and positive.
-- `--height` / `-H`: Z dimension, required and positive. `-h` remains help.
-- `--gap` / `-g`: minimum distance between part surfaces, nonnegative; default 0.
-- `-t`: improvement budget in seconds; default 60. Loading, orientation preparation,
-  final validation and output are additional. A single geometry query may finish
-  after the budget expires.
-- `--algorithm`: `anneal` (default) or `constructive`.
-- `--seed`: unsigned 32-bit random seed; default 42. Wall-clock scheduling means the
-  same seed does not guarantee identical results on different runs or machines.
-- `-o`: combined preview OBJ, default `output.obj` unless `-m` is given.
-- `-m`: optional text file with one row-major 3x4 display transform per input.
-- `--manifest`: JSON output path; default `<transforms-file>.json` when `-m` is used,
-  otherwise `<output-obj>.json`.
-- `-h` / `--help` and `-v` / `--version`: help and version.
+| Option | |
+|---|---|
+| `-w`, `--width` / `-l`, `--length` | container X / Y |
+| `-H`, `--height` | container Z (bins objective only) |
+| `-g`, `--gap` | minimum surface distance between parts, default 0 |
+| `-t` | search time in seconds, default 60 (loading and output are extra) |
+| `--objective` | `bins` (default) or `height` |
+| `--algorithm` | `anneal` (default) or `constructive` |
+| `--rotations` | `free` (default) or `orthogonal` |
+| `--seed` | random seed, default 42 |
+| `--start-temperature`, `--end-temperature` | annealing temperatures; defaults scale with the parts |
+| `-o` | preview OBJ; with several containers also `<name>-bin-001.obj`, … |
+| `-m` | transforms file, one 12-value row per input |
+| `--manifest` | JSON manifest, default `<output>.json` |
 
-All sizes use the OBJ coordinate units. For models expressed in millimetres, the
-example requests a 200 x 200 x 150 mm container and 2 mm between parts. The gap is
-between **surfaces**, not centres or bounding boxes. There is no additional wall
-clearance: each part must lie inside `[0,width] x [0,length] x [0,height]`.
+Sizes are in the OBJ's units. Parts may touch the walls. At zero gap, box faces may touch.
+Closed meshes are also checked for one part inside another.
 
-At zero gap, face contact between solid bounding boxes is permitted. Other ambiguous
-surface contact is conservatively treated as a collision. Comparisons use double
-precision with a relative tolerance of about 1e-9 of the part size. Solid containment
-requires closed meshes; open meshes can be packed as surfaces, but their interior is
-not well-defined. Degenerate triangles and empty meshes are rejected.
+## Output
 
-The initial fit search considers the 24 axis-aligned rotations, then samples free
-rotations if necessary. Both search algorithms also try free rotations. Failure to find a fitting
-orientation reports an error; it is not a mathematical proof that no orientation fits.
-No colliding fallback is exported.
-
-## Output containers and transforms
-
-For one container, `packed.obj` is in container-local coordinates. For multiple
-containers, the solver writes:
-
-- `packed.obj`: a preview of all containers arranged beside one another along X.
-- `packed-bin-001.obj`, `packed-bin-002.obj`, etc.: individual container contents,
-  each in its own local coordinates, suitable for importing separately into a slicer.
-- `packed.obj.json`: container assignments and local transforms for all inputs.
-
-The preview's offset is for display only and is not part of the individual print jobs.
-Input meshes are never overwritten. A nonzero exit code indicates invalid input,
-no fitting orientation, or an I/O failure; clients must check it before using outputs.
-
-The JSON schema is version 1. It includes `width`, `length`, `height`, `gap`,
-`bin_count`, `attempted_bin_counts`, `used_fallback`, `bins` and `placements`.
-Additional diagnostics include `algorithm`, `baseline_bin_count`,
-`baseline_timed_out`, `baseline_seconds`, `search_seconds`, `preparation_seconds`,
-`iterations` and `restarts`. Search time includes baseline construction but excludes
-orientation preparation, final validation and I/O. Iterations count annealing
-proposals or constructive candidate checks; these are different work units.
-`attempted_bin_counts` records the ascending search order; `used_fallback` indicates
-that the total budget ended before a successful attempt. Bin IDs and input indexes
-are zero-based.
-Each placement has `input_index`, `input`, `bin` and `matrix` (12 numbers, row-major
-`[R | t]`), mapping an original input vertex to **bin-local** coordinates:
+`packed.obj.json` (schema version 1) has `bin_count`, `bins` and one entry per input in
+`placements` with `input_index`, `bin` and a row-major 3×4 `matrix` `[R | t]`:
 
 ```text
-local_vertex = R * original_vertex + t
-preview_vertex = local_vertex + bins[bin].display_offset
+local = R * original_vertex + t
+preview = local + bins[bin].display_offset
 ```
 
-`bins[].obj` is the absolute path of the corresponding local OBJ, or null when mesh
-output is disabled. The `-m` text matrices already include the display offset and
-retain one line per input in the original order. An OBJ client applies the matrix
-to file coordinates. A Blender client that exported world-space coordinates
-left-multiplies the original object world matrix by the display matrix.
+The `-m` rows already include the display offset. A nonzero exit code means invalid input,
+no fitting orientation or an I/O error; nothing should be used in that case.
 
-## Clearance calculation
+The [Blender add-on](https://github.com/furby73/3d-packing-extension) runs the release
+binaries: the option names, the manifest and the `Prog: N%` lines are its interface.
 
-Clearance uses triangle-to-triangle distance on the original geometry, accelerated
-by BVH distance bounds and early exit. It includes vertex-to-face and edge-to-edge
-distances, surface intersections and connected-component containment checks. This
-avoids an offset/remeshing stage and preserves concavities and small details. The
-BVHs are built once and queried in relative local coordinates.
+## FDM tools
 
-## Blender extension
+`tools/` has two Python helpers for filament printers (`pip install -r tools/requirements.txt`):
 
-The Blender add-on lives in
-[3d-packing-extension](https://github.com/furby73/3d-packing-extension). It bundles the
-`packer-*` executables from this repository's releases, so the asset names, the command
-line above and the version 1 JSON manifest are its interface: change them together with
-the extension. Release builds keep `--width/--length/--height/--gap`, `--algorithm`,
-`-t`, `-m`, `--manifest` and the `Prog: N%` progress lines stable.
+- `fdm_anneal.py recipe.json --plate W L H --gap G --output layout.json` keeps every part
+  on the bed and picks orientations that need less support.
+- `fdm_stack_refine.py recipe.json start.json out.json --size W L H` lowers the support
+  needed by a stacked single-container layout.
 
-## Downloaded-model benchmarks
+A recipe is `[{"name": "body", "path": "body.stl", "copies": 1}]`; `"up_axes": [[0, 0, 1]]`
+fixes which way a part may face up.
 
-See [benchmarks/README.md](benchmarks/README.md) for source attribution, normalization,
-independent validation, reproduction commands and the measured comparison.
+## Benchmarks
+
+See [benchmarks/README.md](benchmarks/README.md).
