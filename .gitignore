@@ -1,10 +1,10 @@
 # CMake and compiler output
 build/
+build-*/
 out/
 .cache/
 
 *.obj
-!stanford-bunny.obj
 
 .vscode/*.log
 
@@ -15,3 +15,4 @@ __pycache__/
 # Downloaded benchmark assets and local results
 benchmarks/data/
 benchmarks/results/
+benchmarks/report/
