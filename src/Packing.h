@@ -9,7 +9,6 @@
 enum class PackingAlgorithm { Anneal, Constructive };
 
 enum class PackingObjective { BinCount, Height };
-enum class CoolingSchedule { Geometric, Reciprocal };
 
 struct PackingOptions {
     Vec3 size; // X = width, Y = length, Z = height, in input coordinate units.
@@ -21,7 +20,6 @@ struct PackingOptions {
     bool orthogonalOnly = false;
     std::optional<double> startTemperature;
     std::optional<double> endTemperature;
-    CoolingSchedule cooling = CoolingSchedule::Geometric;
 };
 struct Placement {
     Transform transform; // Centered mesh -> bin-local coordinates.

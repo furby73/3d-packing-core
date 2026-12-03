@@ -30,7 +30,6 @@ void usage() {
               << "  --algorithm NAME  anneal (default) or constructive (randomized backtracking)\n"
               << "  --start-temperature T  Initial annealing temperature (default scales with the parts)\n"
               << "  --end-temperature T    Positive minimum annealing temperature (default scales with part count)\n"
-              << "  --cooling MODE         geometric (default) or reciprocal\n"
               << "  --seed N          Random seed (default 42)\n"
               << "  -h, --help        Show help\n"
               << "  -v, --version     Show version\n"
@@ -164,15 +163,7 @@ int main(int argc, char **argv) {
                 options.startTemperature = number(value());
             else if (arg == "--end-temperature")
                 options.endTemperature = number(value());
-            else if (arg == "--cooling") {
-                const auto mode = value();
-                if (mode == "geometric")
-                    options.cooling = CoolingSchedule::Geometric;
-                else if (mode == "reciprocal")
-                    options.cooling = CoolingSchedule::Reciprocal;
-                else
-                    throw std::invalid_argument("Unknown cooling schedule: " + mode);
-            } else if (arg == "-o")
+            else if (arg == "-o")
                 objFile = value();
             else if (arg == "-m")
                 transformsFile = value();

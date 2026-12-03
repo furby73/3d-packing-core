@@ -523,7 +523,6 @@ void anneal(const std::vector<Mesh> &meshes, const PackingOptions &o, const std:
     // One part's contribution to mean height scales as 1/n. Use that scale to finish cold
     // even when a caller chooses a very hot start.
     const double finalTemperature = o.endTemperature.value_or(std::min(t0, referenceTemperature / (20.0 * n)));
-    const double endToStart = finalTemperature / t0;
     const double logHot = std::log(t0), logCold = std::log(finalTemperature);
     size_t iterationsSinceBest = 0;
     while (bestCost.objective > goal && elapsed() < o.seconds) {
@@ -603,12 +602,7 @@ void anneal(const std::vector<Mesh> &meshes, const PackingOptions &o, const std:
         place(state, i, bin, pose, pos);
         const Cost next = packingCost(o, state, scale, loads);
         const double progress = std::clamp((elapsed() - start) / (o.seconds - start), 0.0, 1.0);
-        double temperature;
-        if (o.cooling == CoolingSchedule::Geometric) {
-            temperature = std::exp((1 - progress) * logHot + progress * logCold);
-        } else {
-            temperature = progress == 0 ? t0 : finalTemperature / (progress + (1 - progress) * endToStart);
-        }
+        const double temperature = std::exp((1 - progress) * logHot + progress * logCold);
         const double pairPenalty = typicalSize * ((santaCurve(progress) - low) / (high - low));
         const double limit = -temperature * std::log1p(-unit(rng));
         nextOverlaps.clear();
